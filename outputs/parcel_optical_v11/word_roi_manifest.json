@@ -1,0 +1,2190 @@
+{
+  "created_utc": "2026-11-11T16:12:59.845127+00:00",
+  "scope": "Final post-hoc oracle source-font word-region diagnostic, not automatic real-image field localization or independent validation.",
+  "method": "Arial48 getbbox(expected city), draworigin30,153; expand fixed8sourcepixels; subtract fieldorigin18,145; clip685x76; crop identical metadata bbox from four existing field PNGs. No image resizing or text regeneration.",
+  "records_count": 30,
+  "image_count": 120,
+  "conditions": [
+    "source",
+    "native_mesh",
+    "upsampled_mesh",
+    "high_mesh"
+  ],
+  "records": [
+    {
+      "family": "train_t00_s11_e000",
+      "expected": "САМАРА",
+      "word_source_path": "word_roi/train_t00_s11_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t00_s11_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t00_s11_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t00_s11_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "4e2b2e918ef4abf612f32153e5616f0ec679f23cab080aed561dd9121040e6ff",
+        "word_native_mesh_path": "6d544a42282914ec87f3708d8065942071c5aabafbd0d2711f840e810c581254",
+        "word_upsampled_mesh_path": "948a46a278bce7d7a3dc4eee6e2b2cfe89f02c48954ab3951be464017b6f802a",
+        "word_high_mesh_path": "80f97a8ffa367f209560f930e7dad29935fbe036e852fdac4cc058279c47c320"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t00_s11_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t00_s11_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t00_s11_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t00_s11_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "3c68950839b59b6b94e907aa502ad356fe73b82df2880c17a7106b1d80d1ac16",
+        "word_native_mesh_path": "59975f3c742c1f077df51012986107912b7c6f46de2df1aa7588488bb944335f",
+        "word_upsampled_mesh_path": "5fa7e773a22967305f6cb2a3b478675df1dff01c4130caaa44bf1682d3f26b01",
+        "word_high_mesh_path": "d644887b3fc9772cae9945d33b42d6ba6361295d13127e184fde21fd171d8b6e"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        199,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        229,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        237,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        219,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        219,
+        60
+      ],
+      "crop_size": [
+        215,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t05_s04_e000",
+      "expected": "ПЕРМЬ",
+      "word_source_path": "word_roi/train_t05_s04_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t05_s04_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t05_s04_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t05_s04_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "041da62b39aaa3ae2b03162ea5f4d446d777a030ffce14f8cfda71d47cf9e3c6",
+        "word_native_mesh_path": "c54423d4f6bdb259519304730181e0fe0edcd52ddb03036553e15f7e846d27b3",
+        "word_upsampled_mesh_path": "4a02a45377f629269dc6778d52df57df77e3435163dcc1b0c07af3845dd9d9f6",
+        "word_high_mesh_path": "578d5c532e2eaccd6acd6f344499d84b184e607367632e23d073549378f52990"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t05_s04_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t05_s04_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t05_s04_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t05_s04_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "3867a11b0106659e25626f9d50e23a5dcf5809f5f1250f9ec228ed5fcbb7f76e",
+        "word_native_mesh_path": "d7eeb9db75b07e410200f51a8e8dc99c1b312ef1a664d62c8e4ade43bd55db3c",
+        "word_upsampled_mesh_path": "db310b159d3ad5426b183fee2c4b0b3d45a75c24567697040aac550ec33d72ae",
+        "word_high_mesh_path": "e6746a7167cd7fe754081b140a80002b5819c41de1df9ef07d6bd19197a5c024"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        169,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        199,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        207,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        189,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        189,
+        60
+      ],
+      "crop_size": [
+        185,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t01_s14_e000",
+      "expected": "КАЗАНЬ",
+      "word_source_path": "word_roi/train_t01_s14_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t01_s14_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t01_s14_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t01_s14_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "a23165ecee468c97d3443aaabfc0821881ae76f5948c1f8581733f65a9114070",
+        "word_native_mesh_path": "e92d4479e01c2c63b6fb8a3b60849cc1e60893c7769c5f6df400fe710380a96c",
+        "word_upsampled_mesh_path": "ed643f7e85cdbb0297a956b30cc2162901b691d9ddde416f83dd389af8a502d0",
+        "word_high_mesh_path": "bc8cc6ae94892fd7212e8ed40f47e4222921536395375878232b046da2191864"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t01_s14_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t01_s14_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t01_s14_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t01_s14_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "438d620baaeddac715ec00550d4255b4387f6e4c8ea2075fe3fb9dbc9dd44cc6",
+        "word_native_mesh_path": "eed468f4368d81e1b9c7918c4bc56f096ad7a4abcbcd335a4019bc06f8b4d5ec",
+        "word_upsampled_mesh_path": "4c1c8de8fea7f9d18f23e85c3d2ece890eaf2f61d01c77582af4217adc87d9d8",
+        "word_high_mesh_path": "e87e116e1d41e90fcc875b2b2cb7eff3bc102a18628e95074ee0f6262bca0fc2"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        187,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        217,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        225,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        207,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        207,
+        60
+      ],
+      "crop_size": [
+        203,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t04_s21_e000",
+      "expected": "КАЗАНЬ",
+      "word_source_path": "word_roi/train_t04_s21_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t04_s21_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t04_s21_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t04_s21_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "a23165ecee468c97d3443aaabfc0821881ae76f5948c1f8581733f65a9114070",
+        "word_native_mesh_path": "22889c4d6fa73ac85b2a3b875846e34bb857ac39b1921caa2c326dd856372398",
+        "word_upsampled_mesh_path": "8dd22ba4715efd6e795025049ae9fcfc5937482482c37612b3ce578786f84b43",
+        "word_high_mesh_path": "cd5ba470da86805229e45392ba2b9373734545fbc5e9992b1930ccfcc7df1ad4"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t04_s21_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t04_s21_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t04_s21_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t04_s21_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "438d620baaeddac715ec00550d4255b4387f6e4c8ea2075fe3fb9dbc9dd44cc6",
+        "word_native_mesh_path": "14be7538e90759e9b30f83c08a3057158345b00a3b2f6292ddce594e2eb4b060",
+        "word_upsampled_mesh_path": "f93ff8af229c33e6a5fc1dd6516759a27150a7dbd50f4fe89e004e791ab8214a",
+        "word_high_mesh_path": "ac3b672f6bfd5a5ea259c4f89c077b21d0f2bc3dac8bc57954fca7db13157925"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        187,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        217,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        225,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        207,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        207,
+        60
+      ],
+      "crop_size": [
+        203,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t05_s06_e000",
+      "expected": "ОМСК",
+      "word_source_path": "word_roi/train_t05_s06_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t05_s06_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t05_s06_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t05_s06_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "e2077f71ce958aa6ea748d446ff92f04881312c0a171281f74b541261d972d00",
+        "word_native_mesh_path": "9d0e84cc6947cfd910a08015b6c52afaacc708dec9e379dbfafabea216e51806",
+        "word_upsampled_mesh_path": "0434d24cd69aa689d56f923dbdfd9fda4367499056557ebc01a3b4349e9daa67",
+        "word_high_mesh_path": "1ee79f29ed29aa6394a0455e956f6c4f7aab29d79138477ea0393b4c617d0698"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t05_s06_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t05_s06_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t05_s06_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t05_s06_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "82a05c4aa29ccdf31c83fb1f16d182eef28accd5f4201c28151da78041497b0e",
+        "word_native_mesh_path": "39002586737455edd0350a79d6bc9c14215472cdd3966a1a6abd355a14316240",
+        "word_upsampled_mesh_path": "cd6143f259fec288c93f923aceb1d77302fe87ce73673e85bf36c1a5bf521214",
+        "word_high_mesh_path": "5896c9de03d80e2f4c96b151c46bba5f1da7aeb9d15faf75267c69ebb8914a77"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        140,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        170,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        178,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        160,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        160,
+        60
+      ],
+      "crop_size": [
+        156,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t04_s14_e000",
+      "expected": "ТОМСК",
+      "word_source_path": "word_roi/train_t04_s14_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t04_s14_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t04_s14_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t04_s14_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "235eb95fd894116f85ab3965f9d989e0494d4513cf0a6c7c0d503409ef7121dc",
+        "word_native_mesh_path": "8e76e335181a33b25f40b20255f18264f71d82f716d76f58531e54d528efe484",
+        "word_upsampled_mesh_path": "e03137d8c1bf674731e289e7c7990191d971b25a557335cc98e0ab275b045f58",
+        "word_high_mesh_path": "c18aa085f45561694501fa90c87b20a383574a26e9ce44ed460dc6d2255ab617"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t04_s14_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t04_s14_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t04_s14_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t04_s14_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "d35af04dc017aa9c63dee6b8cc9f9e131fe7f453d1f86c13a829e87691df5ce5",
+        "word_native_mesh_path": "8cd057e6a60b4680ad37997be62c3c98594eb58bab06b2ec0ec7aa7edaf67dc6",
+        "word_upsampled_mesh_path": "e83da4f389b28674869afc48fcd218af91fc9aa2e6bffa585bce76479fe96e46",
+        "word_high_mesh_path": "27aa5f4555417d1c132d041caf6f2c043b1f0aae000dc00bc06e628ff35e9cf8"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        167,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        197,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        205,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        187,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        187,
+        60
+      ],
+      "crop_size": [
+        183,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t02_s14_e000",
+      "expected": "БАРНАУЛ",
+      "word_source_path": "word_roi/train_t02_s14_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t02_s14_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t02_s14_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t02_s14_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "6d66d6efea468b37481cf1286ad8f57e236d2ab7e6ce18a43f8a8dcf689deb3a",
+        "word_native_mesh_path": "30be0ab0918a5969221aa3df9f482b7f10ca57274452c811e3465ed819c38dc5",
+        "word_upsampled_mesh_path": "657e86c97c5e1010ff9f01c5dce4184c7b1e4e4a2ee9008988ebaf31f87d9442",
+        "word_high_mesh_path": "547095200cad94b61a2cb164d603a1795707b774dde2a6757b04e37b0ec227c3"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t02_s14_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t02_s14_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t02_s14_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t02_s14_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "b8f9b80a155848480f55755cefa1d9ae5b3c721836e868bba27ff87ed19bcd5d",
+        "word_native_mesh_path": "3383dcdd48eb8ca4132c035b74678ab8cc60cd4dde9e1971f279766bcbad43a5",
+        "word_upsampled_mesh_path": "1ccf481ce4c2e0ca24939fa2b9619a3b3f771999ea694f5769031d74a6a42cd7",
+        "word_high_mesh_path": "a586b0789b261411010c474b427f906e3e051293dcdaa22090bf73039cdd4956"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        219,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        249,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        257,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        239,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        239,
+        60
+      ],
+      "crop_size": [
+        235,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t02_s15_e000",
+      "expected": "ТОМСК",
+      "word_source_path": "word_roi/train_t02_s15_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t02_s15_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t02_s15_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t02_s15_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "235eb95fd894116f85ab3965f9d989e0494d4513cf0a6c7c0d503409ef7121dc",
+        "word_native_mesh_path": "67e76a358175d8b4598d4fa9e71df07ec78a91b5848249b0f7e92b0a342db89b",
+        "word_upsampled_mesh_path": "54892e859a00b5cd631eb57c6d68070993adacdef0ada517563bacb99fc50dc1",
+        "word_high_mesh_path": "f8333232d3a10d714440b2caf66d7df787133210c801c2021cee56008a60d6e5"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t02_s15_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t02_s15_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t02_s15_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t02_s15_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "d35af04dc017aa9c63dee6b8cc9f9e131fe7f453d1f86c13a829e87691df5ce5",
+        "word_native_mesh_path": "b37cd1c96b51cd34afe6705b11a197d2736c34bc5d49d615773216c1135f5d2b",
+        "word_upsampled_mesh_path": "e138d26952778355067201239cdeb12d4b9bbad52c55de46c9c17303fe795951",
+        "word_high_mesh_path": "d3e6f9769c0719b86cbd973286a157556a82fbdd8c147e1e88ff8baadd4356e7"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        167,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        197,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        205,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        187,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        187,
+        60
+      ],
+      "crop_size": [
+        183,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t05_s20_e000",
+      "expected": "ПЕРМЬ",
+      "word_source_path": "word_roi/train_t05_s20_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t05_s20_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t05_s20_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t05_s20_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "041da62b39aaa3ae2b03162ea5f4d446d777a030ffce14f8cfda71d47cf9e3c6",
+        "word_native_mesh_path": "2ddd22e3ee896eb3d6b0cbbef8f0f5401f0402ebb7a5ecfde0ce59901d253a1c",
+        "word_upsampled_mesh_path": "e74e080e407bd9a95ae236d54f86bd25868ae983ad95876fe5c80b211ce28a4e",
+        "word_high_mesh_path": "856f0f03e49ea776e35b725a1f9995721b578c2bde05219915a1068b491177c6"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t05_s20_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t05_s20_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t05_s20_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t05_s20_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "3867a11b0106659e25626f9d50e23a5dcf5809f5f1250f9ec228ed5fcbb7f76e",
+        "word_native_mesh_path": "51c6e46408c6bbd4993e8be9b36e95a9da5b9712c8b7ea2c774030415b9bc7c9",
+        "word_upsampled_mesh_path": "dfd7aa3ad97e3bea8bce0ea0be4f1fef4d73ce8efa00f76a1fc50436a07ad7e3",
+        "word_high_mesh_path": "3d64955040d64f70db6b41487366ec58c045efe7034a1861d3ea138c7657b367"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        169,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        199,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        207,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        189,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        189,
+        60
+      ],
+      "crop_size": [
+        185,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t07_s15_e000",
+      "expected": "ОМСК",
+      "word_source_path": "word_roi/train_t07_s15_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t07_s15_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t07_s15_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t07_s15_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "e2077f71ce958aa6ea748d446ff92f04881312c0a171281f74b541261d972d00",
+        "word_native_mesh_path": "e52cf6345a6447b86eb767157101517a618b170a4571b5469cf07adbf671b543",
+        "word_upsampled_mesh_path": "d592251f080dfb5de51003817bbd4492ee20afd69bf6184d852b6ea5e30793c6",
+        "word_high_mesh_path": "7b9988b29c2897e213be06891fd5b180f913f6f1f7cadebda5adb47622182359"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t07_s15_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t07_s15_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t07_s15_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t07_s15_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "82a05c4aa29ccdf31c83fb1f16d182eef28accd5f4201c28151da78041497b0e",
+        "word_native_mesh_path": "a26091e5c1203894db005f279b2a07e03a108aec358eca2e34b6c34426dc2fe6",
+        "word_upsampled_mesh_path": "fda592c0071eb965a154c55c63cdd2c252d59a6ad9a391bf1c255a2dc29b6145",
+        "word_high_mesh_path": "fa491aa1202623a1ac26df1a08fb042ff739d4ff85305363fc5bf14a6fff6a0b"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        140,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        170,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        178,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        160,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        160,
+        60
+      ],
+      "crop_size": [
+        156,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t06_s08_e000",
+      "expected": "ОМСК",
+      "word_source_path": "word_roi/train_t06_s08_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t06_s08_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t06_s08_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t06_s08_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "e2077f71ce958aa6ea748d446ff92f04881312c0a171281f74b541261d972d00",
+        "word_native_mesh_path": "f63bc7d448128ced72b6aede9fb898f02e537a0afe4d3cfaee5842d1496e81dc",
+        "word_upsampled_mesh_path": "6702a4f171f618e8d83b2360800d3a9da189d5c60b8124f4e9773e03221405ea",
+        "word_high_mesh_path": "666ec71bca6e83609959332db41a0de251367e5b29761689d490cee30c45075d"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t06_s08_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t06_s08_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t06_s08_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t06_s08_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "82a05c4aa29ccdf31c83fb1f16d182eef28accd5f4201c28151da78041497b0e",
+        "word_native_mesh_path": "a1ce55f617b1022f52c1a2399c7d1fd6c465cb3d0bc61b8375e23f3f5e385447",
+        "word_upsampled_mesh_path": "c936a274b4bbc02b5d4da9a004b33d78c61ced594d1c89e45208405bebadd7d6",
+        "word_high_mesh_path": "9a546c7d4a2ac00a828ac8bf34c74a6edf956d992a5d4688412eac44a21dd5bc"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        140,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        170,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        178,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        160,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        160,
+        60
+      ],
+      "crop_size": [
+        156,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t04_s03_e000",
+      "expected": "ПЕРМЬ",
+      "word_source_path": "word_roi/train_t04_s03_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t04_s03_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t04_s03_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t04_s03_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "041da62b39aaa3ae2b03162ea5f4d446d777a030ffce14f8cfda71d47cf9e3c6",
+        "word_native_mesh_path": "86d7ee6679518b00be7aa03e2142098e870199150abef0cc6c26c47e5c9ba4e2",
+        "word_upsampled_mesh_path": "b74f1b749735bbdfced15f1233a81fa5ff637e7d84c4caa517c8b53a15693e7b",
+        "word_high_mesh_path": "4a7cb7066c5e8d9ab3fc373118fe95045fe6c4240dc4e5e0fa6e707bec389992"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t04_s03_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t04_s03_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t04_s03_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t04_s03_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "3867a11b0106659e25626f9d50e23a5dcf5809f5f1250f9ec228ed5fcbb7f76e",
+        "word_native_mesh_path": "264602334b30bc6dd8975a2e40ca497586deb90c10b81d31bba15540df551058",
+        "word_upsampled_mesh_path": "bd97648b4a13b66aa2953b6b29c24f6445d938423032c5e490a86fc3126c0bb4",
+        "word_high_mesh_path": "aced7883688416ccf8a7b8e64b5c79546f7c0e27b963a229a7ffb6a1950281d5"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        169,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        199,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        207,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        189,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        189,
+        60
+      ],
+      "crop_size": [
+        185,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t00_s13_e000",
+      "expected": "САМАРА",
+      "word_source_path": "word_roi/train_t00_s13_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t00_s13_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t00_s13_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t00_s13_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "4e2b2e918ef4abf612f32153e5616f0ec679f23cab080aed561dd9121040e6ff",
+        "word_native_mesh_path": "4228e1872c5e6bf279a18c2d59b5f9555716d66f7541dd36336f6e61c92f1c87",
+        "word_upsampled_mesh_path": "a77909d1e2e0ac625e950a60700fdfeae86fbd5dad80fea39fcde208e62d8713",
+        "word_high_mesh_path": "a968cfd430c379f22d37db510ac3c28ce3c2d6f0f18ff3eba6889ddda9f1957e"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t00_s13_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t00_s13_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t00_s13_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t00_s13_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "3c68950839b59b6b94e907aa502ad356fe73b82df2880c17a7106b1d80d1ac16",
+        "word_native_mesh_path": "52831eabd5f46b364223812ec6b3d41df60df03edd5bd52d3c52126dd58436ea",
+        "word_upsampled_mesh_path": "b9e2b0c4aafb72531e579d58321f8bab80e4a50f1e396be2257c07125f24a635",
+        "word_high_mesh_path": "27759f607c428ad2af14f1a76d2e1c256644630e50fdb331a797b54ec4504afb"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        199,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        229,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        237,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        219,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        219,
+        60
+      ],
+      "crop_size": [
+        215,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t03_s11_e000",
+      "expected": "ПЕРМЬ",
+      "word_source_path": "word_roi/train_t03_s11_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t03_s11_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t03_s11_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t03_s11_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "041da62b39aaa3ae2b03162ea5f4d446d777a030ffce14f8cfda71d47cf9e3c6",
+        "word_native_mesh_path": "87776308fa24ebb5ab2d2532ac89d9b18486335241b11e751aae566e83170f7d",
+        "word_upsampled_mesh_path": "b9d7b5bbba0fcbf3f7485766d1fc17470bb17adc4f1b95f1626d62c39e11909f",
+        "word_high_mesh_path": "00a8ffe4f7a544a47fda8abfbc85d0a26a40eabf5c1b0755d72eb68dcd120b69"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t03_s11_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t03_s11_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t03_s11_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t03_s11_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "3867a11b0106659e25626f9d50e23a5dcf5809f5f1250f9ec228ed5fcbb7f76e",
+        "word_native_mesh_path": "1ecc46f1ff53258e0f781830d2e5cf5138fd5fb629932b5596fe2e5ab1ceb8fb",
+        "word_upsampled_mesh_path": "3c2c1b42eec9ee561d0fb75a37a1ebef911746acd858599dea61d1ddb3cc90f6",
+        "word_high_mesh_path": "8a2f9d40b8aa79030e668b7a617cf0276002a11b1192f777fdd7ddea6af7c5ae"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        169,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        199,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        207,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        189,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        189,
+        60
+      ],
+      "crop_size": [
+        185,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t00_s19_e000",
+      "expected": "ОМСК",
+      "word_source_path": "word_roi/train_t00_s19_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t00_s19_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t00_s19_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t00_s19_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "e2077f71ce958aa6ea748d446ff92f04881312c0a171281f74b541261d972d00",
+        "word_native_mesh_path": "d3094d2950cd8c3002f68cbbdad00f31baadc306cc77b148c5df09d363ebc16e",
+        "word_upsampled_mesh_path": "ae9788cd2d56f099c6af80c5d8552a09e4713a3f8914a22d1ca244bfaedce1c0",
+        "word_high_mesh_path": "27d5c7ee4f030e178290c031b16b0da28e7a0f1981813e0d3f15fe766ea42c07"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t00_s19_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t00_s19_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t00_s19_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t00_s19_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "82a05c4aa29ccdf31c83fb1f16d182eef28accd5f4201c28151da78041497b0e",
+        "word_native_mesh_path": "8bc441598a7fb57b8050c9bf48abc79a0914c9c93313ba9074c7b7077a31ecb8",
+        "word_upsampled_mesh_path": "2310e84f00a839eff16b4a83f983036f243f96228c9749494bcb4ce853064d8a",
+        "word_high_mesh_path": "41ceb6e9743b5919cd4b6e96fbc74e7cc0f948f048d2fb2c3c3d44e5bbed5435"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        140,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        170,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        178,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        160,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        160,
+        60
+      ],
+      "crop_size": [
+        156,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t04_s17_e000",
+      "expected": "САМАРА",
+      "word_source_path": "word_roi/train_t04_s17_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t04_s17_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t04_s17_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t04_s17_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "4e2b2e918ef4abf612f32153e5616f0ec679f23cab080aed561dd9121040e6ff",
+        "word_native_mesh_path": "91d75d01974014bd82217c0f2db14e01726a610ae9720d0c07c13061490f993d",
+        "word_upsampled_mesh_path": "8d0343523b18a410fe8f6b7bf8fa8581cfecf037a19a5a4348614b4abe67e42d",
+        "word_high_mesh_path": "8aaef5a179420f44c600dca5898215e00fef9e83aba6733169b4348168a93de3"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t04_s17_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t04_s17_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t04_s17_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t04_s17_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "3c68950839b59b6b94e907aa502ad356fe73b82df2880c17a7106b1d80d1ac16",
+        "word_native_mesh_path": "05478666eb01cb444ad1de6e15e0ccdd48dd19775a5605014646caec5d768b4e",
+        "word_upsampled_mesh_path": "afdefd428672733d5a1a6f0338de93e0594152ad8cd82ebf2bf5c4490e5c6899",
+        "word_high_mesh_path": "e4c629e2576413fff4d0a40a5722a272c6ec0e9a8f999635ad2f25b96c340109"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        199,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        229,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        237,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        219,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        219,
+        60
+      ],
+      "crop_size": [
+        215,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t03_s00_e000",
+      "expected": "ТОМСК",
+      "word_source_path": "word_roi/train_t03_s00_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t03_s00_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t03_s00_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t03_s00_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "235eb95fd894116f85ab3965f9d989e0494d4513cf0a6c7c0d503409ef7121dc",
+        "word_native_mesh_path": "d1d6d26597a5bfe0c03749e57624c36ae81c8aca45eb8b1edf054198aee62acb",
+        "word_upsampled_mesh_path": "8eee59712418252d810026f913585d1b73737bd7bc74c8d6793a30af4602bc6a",
+        "word_high_mesh_path": "630df43777921a103431bc153903af6bc61ad6a3558bf794d3b24fc0ba175a6a"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t03_s00_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t03_s00_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t03_s00_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t03_s00_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "d35af04dc017aa9c63dee6b8cc9f9e131fe7f453d1f86c13a829e87691df5ce5",
+        "word_native_mesh_path": "dd3a068c960d57d1509e6df4aa0ae018e00d7ab0161d09905fc2c5fe73fc6fd8",
+        "word_upsampled_mesh_path": "d036f2473c1856e9ef1436b12bce34ba8c2ffb84e2d40350b2c90b120b44da4a",
+        "word_high_mesh_path": "27ef3f018f5e143e44f6fadd34c0424c4a4f3c9f5efee003e587dd77068b7a21"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        167,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        197,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        205,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        187,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        187,
+        60
+      ],
+      "crop_size": [
+        183,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t04_s12_e000",
+      "expected": "САМАРА",
+      "word_source_path": "word_roi/train_t04_s12_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t04_s12_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t04_s12_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t04_s12_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "4e2b2e918ef4abf612f32153e5616f0ec679f23cab080aed561dd9121040e6ff",
+        "word_native_mesh_path": "24fe1ad01cf8096fe6bdd0db4b0e0c51d556cec3b5f5c9aeac182f209032d97f",
+        "word_upsampled_mesh_path": "0199988ad1da126913b7e3307ac107e377222c40eff44080d19972ca27fdde58",
+        "word_high_mesh_path": "09e6a62401e1848b5e23bc3fb028dd764cfd9a6d6b3fd7adccd988c334b684a4"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t04_s12_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t04_s12_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t04_s12_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t04_s12_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "3c68950839b59b6b94e907aa502ad356fe73b82df2880c17a7106b1d80d1ac16",
+        "word_native_mesh_path": "de8a7f22d24dd323f6f06a660db182a2d07e61a820cecd52c86a8bd9a1834143",
+        "word_upsampled_mesh_path": "83d79bbd55bce560928b906ad026a2bea48cd0ed2e4398ca7f425a4d13255638",
+        "word_high_mesh_path": "d49a5dfa28e6e132b6d0eb43d98d3034e4fb8e6e9a57a29a97814c51b3a11f50"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        199,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        229,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        237,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        219,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        219,
+        60
+      ],
+      "crop_size": [
+        215,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t03_s10_e000",
+      "expected": "ТОМСК",
+      "word_source_path": "word_roi/train_t03_s10_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t03_s10_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t03_s10_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t03_s10_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "235eb95fd894116f85ab3965f9d989e0494d4513cf0a6c7c0d503409ef7121dc",
+        "word_native_mesh_path": "b40fa6ecd57bddfd1df35544730fd597ca59b38593f43e3361a0f39f37516998",
+        "word_upsampled_mesh_path": "d70f5a17145fc131d1d8c9acea0fcbcd40160f083c5c55f5033beed56302cb94",
+        "word_high_mesh_path": "bf4f0656a5d2e70a2556fda60a18cc384da9c783a27422bfd8f7110bb3ac57ce"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t03_s10_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t03_s10_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t03_s10_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t03_s10_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "d35af04dc017aa9c63dee6b8cc9f9e131fe7f453d1f86c13a829e87691df5ce5",
+        "word_native_mesh_path": "aeadbc28458421d8f78832b14971b84446feb303a1947dac43e6d3955f77e636",
+        "word_upsampled_mesh_path": "b35d35d721d964bc838e70b0c9c59670cf14c05a694673a76e1efbc430a4b616",
+        "word_high_mesh_path": "4b09ea72dd6a64138e09e7c7ea19eb89820846a8b0f9eac722e0e11056ad7286"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        167,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        197,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        205,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        187,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        187,
+        60
+      ],
+      "crop_size": [
+        183,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t00_s15_e000",
+      "expected": "КАЗАНЬ",
+      "word_source_path": "word_roi/train_t00_s15_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t00_s15_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t00_s15_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t00_s15_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "a23165ecee468c97d3443aaabfc0821881ae76f5948c1f8581733f65a9114070",
+        "word_native_mesh_path": "383e7dc5324ee7271c9ded555869ec344d8f44150be9c28bced3d42ab5a0c9af",
+        "word_upsampled_mesh_path": "3a8e75e6ea0e3f39cadc2c21a89cbd4ed9d527cace1a6039f65ce6cef2f70dd2",
+        "word_high_mesh_path": "093ca3333a4610ec486a8dda1d32494f127434af87317d4b26df73ecbb58b966"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t00_s15_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t00_s15_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t00_s15_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t00_s15_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "438d620baaeddac715ec00550d4255b4387f6e4c8ea2075fe3fb9dbc9dd44cc6",
+        "word_native_mesh_path": "fabeb7fedeb33a52492cc72825e59f243ca3ab6ec18b4390e33f07607f3da6c0",
+        "word_upsampled_mesh_path": "b21a741ea131e4b00e24d0d8833644dd27a84dc186ce9fa3608a944510690b07",
+        "word_high_mesh_path": "8b678ab34073895f0b3935f4da26bf52c7fb43627771175defa00e3554164144"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        187,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        217,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        225,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        207,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        207,
+        60
+      ],
+      "crop_size": [
+        203,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t07_s05_e000",
+      "expected": "САМАРА",
+      "word_source_path": "word_roi/train_t07_s05_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t07_s05_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t07_s05_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t07_s05_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "4e2b2e918ef4abf612f32153e5616f0ec679f23cab080aed561dd9121040e6ff",
+        "word_native_mesh_path": "85ee278a6f56912c04baedd88d9022f5c512b3f5b9bf20448edea6f9d7149e5b",
+        "word_upsampled_mesh_path": "347bd101d7562c3e5a1f2819b1b918248dde5ffa5375e0c789da913a9b06093d",
+        "word_high_mesh_path": "6762a341fee44094392b8b7ffc28f5b37b95fb0ff83a058530a8797cae90b704"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t07_s05_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t07_s05_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t07_s05_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t07_s05_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "3c68950839b59b6b94e907aa502ad356fe73b82df2880c17a7106b1d80d1ac16",
+        "word_native_mesh_path": "c74c455283512dc642aa44f03a8bdd8ecead2901fa544511f4c2e21ce9851c0d",
+        "word_upsampled_mesh_path": "72b511b5d5730c37d050f0242979781a6e91cde64b050d32fb1ce3e2726cfc4e",
+        "word_high_mesh_path": "cb1839b2a74da3a367c9c84c694a740a8fac2e7680dc748bfe897966f1c67bbb"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        199,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        229,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        237,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        219,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        219,
+        60
+      ],
+      "crop_size": [
+        215,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t02_s12_e000",
+      "expected": "ОМСК",
+      "word_source_path": "word_roi/train_t02_s12_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t02_s12_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t02_s12_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t02_s12_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "e2077f71ce958aa6ea748d446ff92f04881312c0a171281f74b541261d972d00",
+        "word_native_mesh_path": "0a529605983e630d679208bc070eabacb5942f4ef0e5173c20a30196809f6d98",
+        "word_upsampled_mesh_path": "d64d4c69d321842d9380b83756942e8e93d3dd01fb086cbeb4af54a3d3629898",
+        "word_high_mesh_path": "b6895dafe06ebb4ea334788b1025604e3614fa0601731bc5c92236ee85e4954b"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t02_s12_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t02_s12_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t02_s12_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t02_s12_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "82a05c4aa29ccdf31c83fb1f16d182eef28accd5f4201c28151da78041497b0e",
+        "word_native_mesh_path": "dbbb9e0fc7320aa7aadd21572e2138702383c27dae9165173965612c1765566a",
+        "word_upsampled_mesh_path": "cbfbd1ec8ff2010f3642a0a1c93d48406b2a1b0e347cb89514c00c62305cf8d0",
+        "word_high_mesh_path": "e858c1a7b1005911967b6c4d5c4811e2ca84a6f32863d1d2a8f258e1f03759b1"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        140,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        170,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        178,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        160,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        160,
+        60
+      ],
+      "crop_size": [
+        156,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t03_s19_e000",
+      "expected": "ПЕРМЬ",
+      "word_source_path": "word_roi/train_t03_s19_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t03_s19_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t03_s19_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t03_s19_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "041da62b39aaa3ae2b03162ea5f4d446d777a030ffce14f8cfda71d47cf9e3c6",
+        "word_native_mesh_path": "df2e62c46ffb7952a7fc30bae2634fce9d2a4b46d7126defbca3700bdeea5869",
+        "word_upsampled_mesh_path": "c089a948fb973902c56c3d022daa1f66904fc4e011a23a48f09ec57fab948a1c",
+        "word_high_mesh_path": "fe1c7fe3ffe39eec01e5323459a76b2f1de2f19da158bbd58ec4dccd01a40875"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t03_s19_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t03_s19_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t03_s19_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t03_s19_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "3867a11b0106659e25626f9d50e23a5dcf5809f5f1250f9ec228ed5fcbb7f76e",
+        "word_native_mesh_path": "3e142695f9ef7224c05fb33ec84ea5005ab07ebd2c37fb7b3b212c6cd3a36601",
+        "word_upsampled_mesh_path": "2d4fb855eb37bafba3e8752eb27e43b0c201ee6ef7fca85518630ded05a46832",
+        "word_high_mesh_path": "f97b38ef9e50768dd0ae52a0b679ed45483b3b12e16cb6df3b1ff47c56166365"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        169,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        199,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        207,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        189,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        189,
+        60
+      ],
+      "crop_size": [
+        185,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t01_s00_e000",
+      "expected": "ТОМСК",
+      "word_source_path": "word_roi/train_t01_s00_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t01_s00_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t01_s00_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t01_s00_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "235eb95fd894116f85ab3965f9d989e0494d4513cf0a6c7c0d503409ef7121dc",
+        "word_native_mesh_path": "4b9b5c8db7bc748099f97469b30bb6c784eeff8688752156c5c01c9c30b4d286",
+        "word_upsampled_mesh_path": "3d10b74e5a44377328ffaab0ded0f83a9e377b478dc5cab6409983d5b7ff2475",
+        "word_high_mesh_path": "ec91b00ed9d7ea5b0bc5448d90a8daecb6a95c8718d997f6a34241cf25348c11"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t01_s00_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t01_s00_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t01_s00_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t01_s00_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "d35af04dc017aa9c63dee6b8cc9f9e131fe7f453d1f86c13a829e87691df5ce5",
+        "word_native_mesh_path": "d04ce3f2fc231fcd8804174412520f00c2f7e5e6a759a919b7e78513aca6fed7",
+        "word_upsampled_mesh_path": "8ca59ff41d9de937908a1cc41da3e30c916a0efcdc0381f993814fcde32c76c9",
+        "word_high_mesh_path": "44419199b0a63524435a2ea4aa7500b5782f4ffc49a776014619203ee3e3b0a8"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        167,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        197,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        205,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        187,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        187,
+        60
+      ],
+      "crop_size": [
+        183,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t03_s05_e000",
+      "expected": "ТОМСК",
+      "word_source_path": "word_roi/train_t03_s05_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t03_s05_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t03_s05_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t03_s05_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "235eb95fd894116f85ab3965f9d989e0494d4513cf0a6c7c0d503409ef7121dc",
+        "word_native_mesh_path": "669a63014bb6b083233fe03795d7b5a29e5e35e8c692835307bdafda06ad1a9a",
+        "word_upsampled_mesh_path": "ecfb0d0e82e48234cfeed396f65512d340379696daf636e60c8fe05402f2f9ab",
+        "word_high_mesh_path": "eb827901a61d795da7937e2dd16aca52cb465843bb080d98c342d6ce87fd94c4"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t03_s05_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t03_s05_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t03_s05_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t03_s05_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "d35af04dc017aa9c63dee6b8cc9f9e131fe7f453d1f86c13a829e87691df5ce5",
+        "word_native_mesh_path": "09c80a0ae067fd6215935c398f51754278ea4ada13d9f03ad426566ab35c2a2c",
+        "word_upsampled_mesh_path": "42485f0be25acce9a19f5622aa94b0b6e6a07ddc3d8e9f71bb9b7bacdf463b20",
+        "word_high_mesh_path": "7a6bd0d61eb3a89fb7688079e411d096619f90087f2cd52fe2512b4c4cb88f94"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        167,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        197,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        205,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        187,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        187,
+        60
+      ],
+      "crop_size": [
+        183,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t03_s14_e000",
+      "expected": "ПЕРМЬ",
+      "word_source_path": "word_roi/train_t03_s14_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t03_s14_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t03_s14_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t03_s14_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "041da62b39aaa3ae2b03162ea5f4d446d777a030ffce14f8cfda71d47cf9e3c6",
+        "word_native_mesh_path": "d5ff443d6a71886e61030344f1753618d15e2de3e5727758016684f5364ee479",
+        "word_upsampled_mesh_path": "e225f5c58ddb8b689f0d9b0657fa657da83229010eb38b8ea104635053fdff98",
+        "word_high_mesh_path": "0ce8a1c43ae3dc8f4c9c2058d09896ecb39f4c027dc964b98b003badca3c6dae"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t03_s14_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t03_s14_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t03_s14_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t03_s14_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "3867a11b0106659e25626f9d50e23a5dcf5809f5f1250f9ec228ed5fcbb7f76e",
+        "word_native_mesh_path": "8b92ad8e4358386a020abce6c75a2ef49b66ab0c43747c9b35f6112ed1d4aebf",
+        "word_upsampled_mesh_path": "f493e5660bedf4fbc9abea33552bae0cc91bfe26c98cdbb70813b93781aec0b6",
+        "word_high_mesh_path": "ff4b3770eb726f04f448b898cdf07d92db69cbcdf36398e053ee6eccdf1520ad"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        169,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        199,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        207,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        189,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        189,
+        60
+      ],
+      "crop_size": [
+        185,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t01_s12_e000",
+      "expected": "КАЗАНЬ",
+      "word_source_path": "word_roi/train_t01_s12_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t01_s12_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t01_s12_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t01_s12_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "a23165ecee468c97d3443aaabfc0821881ae76f5948c1f8581733f65a9114070",
+        "word_native_mesh_path": "7441b1dc26a796d28101cea08b63bd944f5485fbf924f862bfed4ee9322c6aee",
+        "word_upsampled_mesh_path": "cff8e761423daae0db4827dcfdcd7baf950bf219b6555690893b7eb444337aaa",
+        "word_high_mesh_path": "0796e2533741b524f8d97eb11919bd3f57054ee60d2625c8e653e2e9512cecd4"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t01_s12_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t01_s12_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t01_s12_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t01_s12_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "438d620baaeddac715ec00550d4255b4387f6e4c8ea2075fe3fb9dbc9dd44cc6",
+        "word_native_mesh_path": "5ba1ade2117c876bcb3af842cd7db4aae1be099adbcf3f9a3a7c4db01bc84fe7",
+        "word_upsampled_mesh_path": "7abd54fa7538de48be7b56a2204fb7c5989c0188d922678401c60461a2df49c0",
+        "word_high_mesh_path": "4b87469261ea33d62ee95eebc7d6b0be070465ea0a0b4391a39ef376d727dd86"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        187,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        217,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        225,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        207,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        207,
+        60
+      ],
+      "crop_size": [
+        203,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t00_s10_e000",
+      "expected": "КАЗАНЬ",
+      "word_source_path": "word_roi/train_t00_s10_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t00_s10_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t00_s10_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t00_s10_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "a23165ecee468c97d3443aaabfc0821881ae76f5948c1f8581733f65a9114070",
+        "word_native_mesh_path": "7881369649e6d12fe69f9293e67e54d3e8b0b13411b772046c721d7460680be1",
+        "word_upsampled_mesh_path": "7bf509f6b6b37f1419ad521f828e4e4d8ceb9c937ef5e134f39e53e7ec0589e5",
+        "word_high_mesh_path": "2c08264592388d0b4e66f2bf40e3f05fa45aa7d0031c5c0d0b48275b4718c805"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t00_s10_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t00_s10_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t00_s10_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t00_s10_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "438d620baaeddac715ec00550d4255b4387f6e4c8ea2075fe3fb9dbc9dd44cc6",
+        "word_native_mesh_path": "a7348be25c6064295930deabf4d9db99b007b7345d1b0ecb6d5dc0605d27f1ae",
+        "word_upsampled_mesh_path": "15cb7c3a5a9fac4df352ca698c4007e739274a1393f53644fb2c8b690c9e26db",
+        "word_high_mesh_path": "70b9586134f2c7b35cc32ee29e7ac52d35d485068ab1458378eb5163b70cc0eb"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        187,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        217,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        225,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        207,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        207,
+        60
+      ],
+      "crop_size": [
+        203,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t05_s21_e000",
+      "expected": "САМАРА",
+      "word_source_path": "word_roi/train_t05_s21_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t05_s21_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t05_s21_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t05_s21_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "4e2b2e918ef4abf612f32153e5616f0ec679f23cab080aed561dd9121040e6ff",
+        "word_native_mesh_path": "365ce45661f3f437bfdad4b4e444ca65c95114f5ee72a32258c29b33bb670fba",
+        "word_upsampled_mesh_path": "2c4dbcc755872a9db536784e696f02ef295a343a71c8c92baf92a09f850fb17c",
+        "word_high_mesh_path": "c5c0f2a79e73d1e977caf49e1eb85de33a3a4ab20902c979ce3fe601b16046d7"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t05_s21_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t05_s21_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t05_s21_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t05_s21_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "3c68950839b59b6b94e907aa502ad356fe73b82df2880c17a7106b1d80d1ac16",
+        "word_native_mesh_path": "7f4754c48bb4d5420d3264e2d514436020d171b996b1796cfe86325aa225fa4d",
+        "word_upsampled_mesh_path": "0b8d9094ca6afcd0a4b6e59a7a02b51df5562a6a048116b55f90546b58d11a39",
+        "word_high_mesh_path": "7c7985864650359a09ea038f3ae2e3a53e94626a2d41ffacc57bc5efbf8e5320"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        199,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        229,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        237,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        219,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        219,
+        60
+      ],
+      "crop_size": [
+        215,
+        51
+      ],
+      "bbox_was_clipped": false
+    },
+    {
+      "family": "train_t06_s19_e000",
+      "expected": "БАРНАУЛ",
+      "word_source_path": "word_roi/train_t06_s19_e000/word_source.png",
+      "word_native_mesh_path": "word_roi/train_t06_s19_e000/word_native_mesh.png",
+      "word_upsampled_mesh_path": "word_roi/train_t06_s19_e000/word_upsampled_mesh.png",
+      "word_high_mesh_path": "word_roi/train_t06_s19_e000/word_high_mesh.png",
+      "sha256": {
+        "word_source_path": "6d66d6efea468b37481cf1286ad8f57e236d2ab7e6ce18a43f8a8dcf689deb3a",
+        "word_native_mesh_path": "d4649394e1d1fafe8dbea64e60e8695be955626857d612a18e7d36b8ec60d4ad",
+        "word_upsampled_mesh_path": "64c944e00efc0dc423a6d468f5318d16b5378492644e46fdae7edbf6ff7e8ca8",
+        "word_high_mesh_path": "e04e3f17602fa25e8155fcb649cbf311141a2fbd4d7fe1a748f637cea361f356"
+      },
+      "source_field_paths": {
+        "word_source_path": "cases/train_t06_s19_e000/source_field.png",
+        "word_native_mesh_path": "mesh_control/train_t06_s19_e000/originalfield_mesh.png",
+        "word_upsampled_mesh_path": "mesh_control/train_t06_s19_e000/upsampled_controlfield_mesh.png",
+        "word_high_mesh_path": "mesh_control/train_t06_s19_e000/highfield_mesh.png"
+      },
+      "source_field_sha256": {
+        "word_source_path": "b8f9b80a155848480f55755cefa1d9ae5b3c721836e868bba27ff87ed19bcd5d",
+        "word_native_mesh_path": "c5f00016ae22ce83851759a6fe77eb827158354cea0fb216e9653060b2dc3bf3",
+        "word_upsampled_mesh_path": "f40a4eec74cf86f93cf83037759ba47b0119f0fddc534b1f6c1e04f7cef5c192",
+        "word_high_mesh_path": "6648794be2059c872e94a017cd7d6111b6dec8628e28fc127721dec0f0defa02"
+      },
+      "source_font": "Arial regular",
+      "source_font_size": 48,
+      "font_ink_bbox_relative_to_draw_origin": [
+        0,
+        9,
+        219,
+        44
+      ],
+      "draw_origin_source_label_xy": [
+        30,
+        153
+      ],
+      "ink_bbox_source_label_xyxy": [
+        30,
+        162,
+        249,
+        197
+      ],
+      "fixed_margin_source_pixels": 8,
+      "expanded_bbox_source_label_xyxy": [
+        22,
+        154,
+        257,
+        205
+      ],
+      "field_origin_source_label_xy": [
+        18,
+        145
+      ],
+      "word_bbox_in_685x76_field_before_clip": [
+        4,
+        9,
+        239,
+        60
+      ],
+      "word_bbox_in_685x76_field_xyxy": [
+        4,
+        9,
+        239,
+        60
+      ],
+      "crop_size": [
+        235,
+        51
+      ],
+      "bbox_was_clipped": false
+    }
+  ],
+  "font_file_sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+  "source_render_manifest_sha256": "dfbcfc2969bbc6203101ea9688ae292ff33b2b6b411b522725d80eeafe84dfe1",
+  "source_mesh_manifest_sha256": "0ec1a1fcef5bd6fcc0bf6f914a88417da49edeb7bec5a44a0a20a2475d403662",
+  "code_sha256": "5b3aa263b7e1966f17b52af1a631eb03e3deb280e5a7f7e23c475efeb7d1982c",
+  "fixed_margin": 8,
+  "ocr_or_models_called": 0,
+  "new_renders": 0,
+  "resizes": 0,
+  "all_outputs_readback_pixel_equal_to_input_crop": true,
+  "frozen_input_manifests_unchanged": true,
+  "limits": [
+    "Word bbox depends on known synthetic text/font and is unavailable automatically for real unknown text.",
+    "This post-hoc crop control tests nuisance borders/whitespace and sampling, not learning benefit.",
+    "A fixed8pixel source margin was chosen before OCR of this control and not tuned against scores."
+  ]
+}

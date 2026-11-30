@@ -1,0 +1,18 @@
+{
+  "timing_only_random_features": [
+    {
+      "threads": 1,
+      "median_seconds": 0.17174449999583885
+    },
+    {
+      "threads": 2,
+      "median_seconds": 0.1252119999844581
+    },
+    {
+      "threads": 4,
+      "median_seconds": 0.27110929996706545
+    }
+  ],
+  "real_images_used": 0,
+  "chosen_threads": 2
+}

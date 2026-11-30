@@ -1,0 +1,19 @@
+{
+  "phase": "FIXED_LOCAL_OCR_COMPLETED",
+  "started_utc": "2026-11-11T16:14:10.056Z",
+  "fixture": false,
+  "jobs_sha256": "d1b8aafad22f49fdc42b6106d6a5cd6abdd51b2f1bb44de4ccabe837b7778352",
+  "protocol_sha256": "5fa6ec81252cbffd4f7085e52bcbd9e9853692b7a757b1003c830ac3e16077b3",
+  "ocr_code_sha256": "ee17b6dbce75577f7b1727b862a1d3105e7e88d8082faf7e38547eafa50dbf60",
+  "node": "v22.16.0",
+  "package_version": "7.0.0",
+  "model_manifest_sha256": "3fc524eb26c49ca8c3b2cd84f327a170777dfdddb5264ed57faf4e89fcaf9904",
+  "workers": 2,
+  "reset_each_job": true,
+  "network_image_uploads": 0,
+  "finetuning": false,
+  "completed_utc": "2026-11-11T16:14:14.997Z",
+  "rows": 120,
+  "seconds": 4.933,
+  "output_sha256": "18461b794f5091e2e3dfe936da7aa09a3bc343f1903001e7f909a084288ae1dc"
+}

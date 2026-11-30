@@ -1,0 +1,47 @@
+{
+  "version": "optical-diagnostic-11-1",
+  "frozen_utc": "2026-11-11T15:53:54.442389+00:00",
+  "scope": "30 already known synthetic v04 TRAIN match families. Optical diagnostic, not model training or independent real-world validation.",
+  "selection_sha256": "86c5d0c8eaf35e86c8fa913859977f32646d27de24e472fff3e9038fd58fa68d",
+  "selection_rule": "Exactly30 unique v04 train read_destination/match scene IDs, sorted by SHA256(sceneID), first30. No image readability, OCR output or previous per-image result used.",
+  "engine": "Tesseract.js7.0.0, local WASM, official rus tessdata_fast pinned commit and SHA from model manifest. No language/city whitelist or prompt.",
+  "model_manifest_sha256": "3fc524eb26c49ca8c3b2cd84f327a170777dfdddb5264ed57faf4e89fcaf9904",
+  "initial_config": {
+    "load_system_dawg": "0",
+    "load_freq_dawg": "0",
+    "load_number_dawg": "0",
+    "load_punc_dawg": "0",
+    "classify_enable_learning": "0",
+    "tessedit_enable_doc_dict": "0"
+  },
+  "parameters": {
+    "preserve_interword_spaces": "1",
+    "user_defined_dpi": "300"
+  },
+  "field_conditions": [
+    "sourcefield",
+    "originalfield",
+    "upsampled_controlfield",
+    "highfield"
+  ],
+  "field_pipeline": "All four oracle fields685x76. Remove2px border each side; grayscale;12px white padding. No threshold/search/sharpen/dictionary or expected text supplied to OCR. Fixed PSM7(single line).",
+  "high_control": "Fresh3x raster with camera/geometry/text/light preserved; identical canonical field size. LANCZOS3x interpolation of old full frame is a separate control, not new detail.",
+  "full_conditions": [
+    "originalfull",
+    "highfull"
+  ],
+  "full_pipeline": "Grayscale, original resolution/orientation0degrees, PSM11(sparse). No oracle crop supplied. Auxiliary expected-city token recall and target-region recall, not whole-page CER or pure localization ability.",
+  "metrics": "Field normalized exactmatch and CER (sum Levenshtein / sum reference characters); macroCER retained. Normalize UnicodeNFKC,uppercase,remove whitespace only; preserve punctuation/Latin-vs-Cyrillic errors.",
+  "reset_policy": "Reinitialize the fixed OCR engine for every image, disabling adaptation/document dictionaries;2localworkers. Prevent source recognition contaminating later native crops.",
+  "no_parameter_search": true,
+  "human_legibility_claim": false,
+  "no_finetuning": true,
+  "paid_api_calls": 0,
+  "interpretation": [
+    "Source failure means this OCR baseline cannot read that clean field; do not call all rendered failures a generator error.",
+    "Fresh-highfield versus oldfield at equal OCR input size diagnoses recoverable optical detail; also compare the upsample control.",
+    "Full-frame failure may involve size/orientation/segmentation; no isolated localization conclusion.",
+    "OCR mismatch does not establish human unreadability. Unknown remains unknown; no automatic refusal."
+  ],
+  "paired_uncertainty": "10000 paired bootstrap resamples of30familycases,seed2026111111; differences in exactmatch for highfield-originalfield and highfield-upsampled_controlfield. Small synthetic diagnostic only."
+}

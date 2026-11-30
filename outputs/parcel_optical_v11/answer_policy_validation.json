@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "policy_rows": 1728,
+  "policy_counts": {
+    "unknown": 1152,
+    "insufficient_visual_evidence": 576
+  },
+  "human_reviews_fabricated": 0,
+  "ocr_observations_used_to_promote_answers": 0,
+  "old_annotation_hashes_unchanged": true,
+  "all_smoke_manifest_hashes_verified": true,
+  "safe_public_entrypoint_hash_verified": true,
+  "unsafe_legacy_preview_archived": true,
+  "real_3x_raster_smoke_images": 3,
+  "image_size": [
+    2304,
+    1920
+  ],
+  "smoke_counts": {
+    "unknown": 4,
+    "verified_covered_refusal": 2
+  },
+  "max_scaled_projection_error_px": 4.547473508864641e-13,
+  "fresh_output_collision_rejected_without_mutation": true,
+  "boundary_unit_tests_passed": 18,
+  "checks_scope": "Policy/artifact checks, not OCR legibility or training benefit.",
+  "smoke_manifest_sha256": "76b6fef6e13f49adff9b4c20fe294a1c2248000d808471b965c26c32d9e586ba",
+  "policy_report_sha256": "a31fdbfef111e0af58a4759f518d6f109632c273614a70f65ad3b6c1f55ad3f8"
+}

@@ -1,0 +1,1806 @@
+{
+  "protocol_sha256": "a814b9fb9a0ada778a7ba748dc6ad1a91043a74b848ff83620d7641a77056a7f",
+  "render_manifest_sha256": "dfbcfc2969bbc6203101ea9688ae292ff33b2b6b411b522725d80eeafe84dfe1",
+  "jobs": [
+    {
+      "id": "train_t00_s11_e000_sourcefield",
+      "family": "train_t00_s11_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s11_e000_sourcefield.png",
+      "sha256": "63b764c637c6076f69977e859e816d5d5b51daf4e899502a87995d0fd988fdfc",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t00_s11_e000_originalfield",
+      "family": "train_t00_s11_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s11_e000_originalfield.png",
+      "sha256": "7ab9161f6acaf47a8332d50d37ffb826ba2f5ced11a1ee1b2f5e4083366ee959",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t00_s11_e000_upsampled_controlfield",
+      "family": "train_t00_s11_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s11_e000_upsampled_controlfield.png",
+      "sha256": "95673555badf0d5a3d46b912825c852c68e34aff1f5b112362ee30e1920e9e7d",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t00_s11_e000_highfield",
+      "family": "train_t00_s11_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s11_e000_highfield.png",
+      "sha256": "2ff599f79b1e69a0ff0bbe75fa878be2ca5c58b65e449d68c35a8b48f939847d",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t00_s11_e000_originalfull",
+      "family": "train_t00_s11_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s11_e000_originalfull.png",
+      "sha256": "5f4b7bcd5415aa538f1b0701845b063d7a5317a67f290c53b4544eb0ba6e5ec4",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t00_s11_e000_highfull",
+      "family": "train_t00_s11_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s11_e000_highfull.png",
+      "sha256": "12a185e790571f08d1c2fc765a0afae28118a568fb340c6cf5953aa69518b631",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t05_s04_e000_sourcefield",
+      "family": "train_t05_s04_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s04_e000_sourcefield.png",
+      "sha256": "098de85a03c708603000ffdaa4a88e45896d18af4d867a26cc7532d74282bea6",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t05_s04_e000_originalfield",
+      "family": "train_t05_s04_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s04_e000_originalfield.png",
+      "sha256": "113dc60d10d3a9678ada38bc53756c4d2eec64d1c777e7a8b49f70cc5f6ec5f9",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t05_s04_e000_upsampled_controlfield",
+      "family": "train_t05_s04_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s04_e000_upsampled_controlfield.png",
+      "sha256": "86d5ae795ed80993ce39ff949717d2feb41362414e47e488958a4b34aef11372",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t05_s04_e000_highfield",
+      "family": "train_t05_s04_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s04_e000_highfield.png",
+      "sha256": "1f610401fb6bdc30ed445a65fb49a768a2f9a478bed14059b4ec388871a5b863",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t05_s04_e000_originalfull",
+      "family": "train_t05_s04_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s04_e000_originalfull.png",
+      "sha256": "994c5f07dfe20eb7eb49fe5522248af55c4edcc7ffc1ffa53f90e3dae75640ec",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t05_s04_e000_highfull",
+      "family": "train_t05_s04_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s04_e000_highfull.png",
+      "sha256": "f23afdbdafea564095fb88aed7d2a7536335ce5a50f0e821bada11438fc26f75",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t01_s14_e000_sourcefield",
+      "family": "train_t01_s14_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t01_s14_e000_sourcefield.png",
+      "sha256": "392b0040b17d694a394ed4cb72258304c389cc68d828c53dfeb89fdb80f84426",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t01_s14_e000_originalfield",
+      "family": "train_t01_s14_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t01_s14_e000_originalfield.png",
+      "sha256": "5a0cbbea669d522f14bf4e45ae026a53669eeb67c554582724416ed738bd4a0a",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t01_s14_e000_upsampled_controlfield",
+      "family": "train_t01_s14_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t01_s14_e000_upsampled_controlfield.png",
+      "sha256": "58420fa5cfb6923035de372e896008a59f8ff1e845ad874ca3bbd1ed12f53fa4",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t01_s14_e000_highfield",
+      "family": "train_t01_s14_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t01_s14_e000_highfield.png",
+      "sha256": "ed3f70038dcbc2ce4fd14084568432616f806cd39fab264306d018e0c13c9f3a",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t01_s14_e000_originalfull",
+      "family": "train_t01_s14_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t01_s14_e000_originalfull.png",
+      "sha256": "af2614d82958ba5cc829f603b821f971dad1d1a677bed47cb070860ec7fa8308",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t01_s14_e000_highfull",
+      "family": "train_t01_s14_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t01_s14_e000_highfull.png",
+      "sha256": "fa1d3b254802a770b1b66993b068b094a6629887b7ebcb4613ad2b9ea779f79d",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t04_s21_e000_sourcefield",
+      "family": "train_t04_s21_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s21_e000_sourcefield.png",
+      "sha256": "392b0040b17d694a394ed4cb72258304c389cc68d828c53dfeb89fdb80f84426",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t04_s21_e000_originalfield",
+      "family": "train_t04_s21_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s21_e000_originalfield.png",
+      "sha256": "5f3b85bd07ca3a5bccaece4bded22b9328dd6efaef3ceb1642ea16ea7e2e8ecf",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t04_s21_e000_upsampled_controlfield",
+      "family": "train_t04_s21_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s21_e000_upsampled_controlfield.png",
+      "sha256": "d3852873e223e46079a2795028436b356a6fb40d045bacd4863998241a0cf1d8",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t04_s21_e000_highfield",
+      "family": "train_t04_s21_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s21_e000_highfield.png",
+      "sha256": "65292fa8f622af8af7814d4c5f95a7becd13c003d2b52db426011d8a1b3e5c16",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t04_s21_e000_originalfull",
+      "family": "train_t04_s21_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s21_e000_originalfull.png",
+      "sha256": "eda98cb3f9b202def571dcb11e6a1846e46c9fafc5720316acc00e783fddab54",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t04_s21_e000_highfull",
+      "family": "train_t04_s21_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s21_e000_highfull.png",
+      "sha256": "f6a5538480b2c8eb1955e86c63be6c3573c0d7f1baaa76a9147c0611cb7a643b",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t05_s06_e000_sourcefield",
+      "family": "train_t05_s06_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s06_e000_sourcefield.png",
+      "sha256": "fe7cba02ccc89bcd058d992c6b141ec93c15494143d6a19906c11b7b4025c76f",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t05_s06_e000_originalfield",
+      "family": "train_t05_s06_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s06_e000_originalfield.png",
+      "sha256": "f9cae8413c1070fe68d832b25f9d3afa1e771f69ec36959958d68e787474481e",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t05_s06_e000_upsampled_controlfield",
+      "family": "train_t05_s06_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s06_e000_upsampled_controlfield.png",
+      "sha256": "015db90d3d20c76b085ad7e002910da75bbbaaf2d2eb0e3a71cfea9aaadfb4b0",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t05_s06_e000_highfield",
+      "family": "train_t05_s06_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s06_e000_highfield.png",
+      "sha256": "883d03abcd7fcfd639a35a504c4aa4d21974eaf26b46f4009fca35de4c462021",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t05_s06_e000_originalfull",
+      "family": "train_t05_s06_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s06_e000_originalfull.png",
+      "sha256": "e09cca75e2e68c95446987b01cc8df3f5435d3be883fc9796265293f1a852033",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t05_s06_e000_highfull",
+      "family": "train_t05_s06_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s06_e000_highfull.png",
+      "sha256": "2b5a74c72c866c5a9a0456330306fa1834682d6671764411134b30e9aabb6e7f",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t04_s14_e000_sourcefield",
+      "family": "train_t04_s14_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s14_e000_sourcefield.png",
+      "sha256": "09d47620c6fb173ded89bb91ce3ecf5a51e16e4100a7b70a10661c9ed72100ff",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t04_s14_e000_originalfield",
+      "family": "train_t04_s14_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s14_e000_originalfield.png",
+      "sha256": "c9d4e44bb89a7d66c3c5661eb818f7eea1c66e495f380cfe3796f654990b473f",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t04_s14_e000_upsampled_controlfield",
+      "family": "train_t04_s14_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s14_e000_upsampled_controlfield.png",
+      "sha256": "225cc0c5372f4e005eef4f66a9927dff1abae44a4bba543d7d88920f47e488a9",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t04_s14_e000_highfield",
+      "family": "train_t04_s14_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s14_e000_highfield.png",
+      "sha256": "3d9c9c5962ebcd1b8e247d01d10955eb00c55a9782d3ac830ce01eaad8a07c44",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t04_s14_e000_originalfull",
+      "family": "train_t04_s14_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s14_e000_originalfull.png",
+      "sha256": "be6d780b4ed93e52ac50c89b80cd1b5cdbd139b34b26852016c1f59887122260",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t04_s14_e000_highfull",
+      "family": "train_t04_s14_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s14_e000_highfull.png",
+      "sha256": "d8a0afa3908e85e0158c212dc0fef8e886cbd674937156b3b9e26272e640bdbe",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t02_s14_e000_sourcefield",
+      "family": "train_t02_s14_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t02_s14_e000_sourcefield.png",
+      "sha256": "53e035a5cf1d3476361c03a11cb2f8d1b17fec050318157ef3b5f947bd1886d2",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t02_s14_e000_originalfield",
+      "family": "train_t02_s14_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t02_s14_e000_originalfield.png",
+      "sha256": "21defeb44f5b33a4a037329b47aa1780ae3e73d492b71b096023f9472d99f47f",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t02_s14_e000_upsampled_controlfield",
+      "family": "train_t02_s14_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t02_s14_e000_upsampled_controlfield.png",
+      "sha256": "55b380f79d8af1cd098658a4ee4892c414f8738bc81d41476bddd14b51671696",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t02_s14_e000_highfield",
+      "family": "train_t02_s14_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t02_s14_e000_highfield.png",
+      "sha256": "63f93ab4da297747dc409e37abb2b12090478ea64f93fc5b5c626fadc0ad2f34",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t02_s14_e000_originalfull",
+      "family": "train_t02_s14_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t02_s14_e000_originalfull.png",
+      "sha256": "857873fc0e5958af6ab4a5b8b178e9c1a67e7cd4d2e7d91f58ac1415dceba5ba",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t02_s14_e000_highfull",
+      "family": "train_t02_s14_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t02_s14_e000_highfull.png",
+      "sha256": "15a2c5655feb035f16b05ecea24cb9a9d825aee1a4b1016a44f933b078ee8367",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t02_s15_e000_sourcefield",
+      "family": "train_t02_s15_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t02_s15_e000_sourcefield.png",
+      "sha256": "09d47620c6fb173ded89bb91ce3ecf5a51e16e4100a7b70a10661c9ed72100ff",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t02_s15_e000_originalfield",
+      "family": "train_t02_s15_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t02_s15_e000_originalfield.png",
+      "sha256": "c3bfce54722981c2741d44fa368ab11d398b9b65624fc2f61f08dea439607bc6",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t02_s15_e000_upsampled_controlfield",
+      "family": "train_t02_s15_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t02_s15_e000_upsampled_controlfield.png",
+      "sha256": "41d057a39f68684b9c75902cd84df3a189a9561107f48ef86591978f0c61103f",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t02_s15_e000_highfield",
+      "family": "train_t02_s15_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t02_s15_e000_highfield.png",
+      "sha256": "89e1c14fda92b93320da898db7d8f9ad87356b617bfd46be416cc3b769da953c",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t02_s15_e000_originalfull",
+      "family": "train_t02_s15_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t02_s15_e000_originalfull.png",
+      "sha256": "99c4cda4c665e859a38e29a9c148944f8de9fd429878c94bb2e5923a530613fc",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t02_s15_e000_highfull",
+      "family": "train_t02_s15_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t02_s15_e000_highfull.png",
+      "sha256": "270f87405eb4fbc256c31125c75e171185ea1e9804808d14945b80b6e804683a",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t05_s20_e000_sourcefield",
+      "family": "train_t05_s20_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s20_e000_sourcefield.png",
+      "sha256": "098de85a03c708603000ffdaa4a88e45896d18af4d867a26cc7532d74282bea6",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t05_s20_e000_originalfield",
+      "family": "train_t05_s20_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s20_e000_originalfield.png",
+      "sha256": "3ff5861767cf052e2171d8b8ad039fbfedaa0ed2caf9640f35aa26d3b4aeafa7",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t05_s20_e000_upsampled_controlfield",
+      "family": "train_t05_s20_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s20_e000_upsampled_controlfield.png",
+      "sha256": "e5472202d0437ab82dae1693c12c1cb78cafd1cdc1f3a92a3f8b917c296a837e",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t05_s20_e000_highfield",
+      "family": "train_t05_s20_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s20_e000_highfield.png",
+      "sha256": "f7847fbb4fa2af23796c7aba046c4fa0df267698f4c9e1806286aa220f6ac774",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t05_s20_e000_originalfull",
+      "family": "train_t05_s20_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s20_e000_originalfull.png",
+      "sha256": "035631528fc2d13900ce22750796f66ba5934a0757d6a3b21bb461afec13526a",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t05_s20_e000_highfull",
+      "family": "train_t05_s20_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s20_e000_highfull.png",
+      "sha256": "96c53d191832ec10cf3f23301ffd69b523fa7cb3d05d32daa232553de2a12686",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t07_s15_e000_sourcefield",
+      "family": "train_t07_s15_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t07_s15_e000_sourcefield.png",
+      "sha256": "fe7cba02ccc89bcd058d992c6b141ec93c15494143d6a19906c11b7b4025c76f",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t07_s15_e000_originalfield",
+      "family": "train_t07_s15_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t07_s15_e000_originalfield.png",
+      "sha256": "10b880d7019f41b8fee1be5ad61a214172e1cd87ead52f824a6f5990ebc76449",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t07_s15_e000_upsampled_controlfield",
+      "family": "train_t07_s15_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t07_s15_e000_upsampled_controlfield.png",
+      "sha256": "71ba49885f8abd4921018958ccee49d92643d6f1d9bc0022fb8db045e4797110",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t07_s15_e000_highfield",
+      "family": "train_t07_s15_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t07_s15_e000_highfield.png",
+      "sha256": "0c5f2b676b356ca1ce3ddc4f552c2d80953e37a99846994c727908e36c06402f",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t07_s15_e000_originalfull",
+      "family": "train_t07_s15_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t07_s15_e000_originalfull.png",
+      "sha256": "2e1addfd8b0a48b618f04ad74304019534bfb0d8c9d61ea436cdc6e65929394f",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t07_s15_e000_highfull",
+      "family": "train_t07_s15_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t07_s15_e000_highfull.png",
+      "sha256": "4744cb33e93ddf77045a757d585ef6ed6b712abb7e39bba0bcef417705b1aad6",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t06_s08_e000_sourcefield",
+      "family": "train_t06_s08_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t06_s08_e000_sourcefield.png",
+      "sha256": "fe7cba02ccc89bcd058d992c6b141ec93c15494143d6a19906c11b7b4025c76f",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t06_s08_e000_originalfield",
+      "family": "train_t06_s08_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t06_s08_e000_originalfield.png",
+      "sha256": "f96e274dcb46d7c2bacd01e1eb01722973e13379bf6149fb78cda0f8f9b35837",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t06_s08_e000_upsampled_controlfield",
+      "family": "train_t06_s08_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t06_s08_e000_upsampled_controlfield.png",
+      "sha256": "3aed85a143b439d24897807ec8048a5654ef48e86f7baeb0e72ebd4755a2fd70",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t06_s08_e000_highfield",
+      "family": "train_t06_s08_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t06_s08_e000_highfield.png",
+      "sha256": "cb361e74fe79dbad48ce487a76d9d05f8b3ed5e2e2188aaa103bfe3e8ba13095",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t06_s08_e000_originalfull",
+      "family": "train_t06_s08_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t06_s08_e000_originalfull.png",
+      "sha256": "89bac38a7cd9e7b611a289c08975bf3ade7f00564d11064f4eb59d40a6254245",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t06_s08_e000_highfull",
+      "family": "train_t06_s08_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t06_s08_e000_highfull.png",
+      "sha256": "53e9805507af640a1193ef64f01793d5a9814bea770e4d56157154c14099c8b8",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t04_s03_e000_sourcefield",
+      "family": "train_t04_s03_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s03_e000_sourcefield.png",
+      "sha256": "098de85a03c708603000ffdaa4a88e45896d18af4d867a26cc7532d74282bea6",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t04_s03_e000_originalfield",
+      "family": "train_t04_s03_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s03_e000_originalfield.png",
+      "sha256": "8fd914d94218431bc87559a57d462a2c49a8a2be56c50ea3139e5b2b6aedefdf",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t04_s03_e000_upsampled_controlfield",
+      "family": "train_t04_s03_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s03_e000_upsampled_controlfield.png",
+      "sha256": "65686c5b4673c79dccd7555a984727250fe001801a0e54f0b4b3dbd869ebee16",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t04_s03_e000_highfield",
+      "family": "train_t04_s03_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s03_e000_highfield.png",
+      "sha256": "8c465d116d7105638a6c3e91caa795f6a5dc201cb61a294a8343911120089ce5",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t04_s03_e000_originalfull",
+      "family": "train_t04_s03_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s03_e000_originalfull.png",
+      "sha256": "d31622b4f36ebcd73c624e44c5813d6ab5456ecf66c426cfc4bcfb284c1bd0e3",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t04_s03_e000_highfull",
+      "family": "train_t04_s03_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s03_e000_highfull.png",
+      "sha256": "340d74c1168f8e0a2076fa89766c077b7db7de9453025d5f7a43aa4f833854e6",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t00_s13_e000_sourcefield",
+      "family": "train_t00_s13_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s13_e000_sourcefield.png",
+      "sha256": "63b764c637c6076f69977e859e816d5d5b51daf4e899502a87995d0fd988fdfc",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t00_s13_e000_originalfield",
+      "family": "train_t00_s13_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s13_e000_originalfield.png",
+      "sha256": "9e703a94da719e084832b0bbf63d2530aa6beac95ecc654e9fbac30f70a38fa5",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t00_s13_e000_upsampled_controlfield",
+      "family": "train_t00_s13_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s13_e000_upsampled_controlfield.png",
+      "sha256": "1503d38e410c0f9ac099ef0e563893dcc27f54e67742db6269985861a94d30b3",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t00_s13_e000_highfield",
+      "family": "train_t00_s13_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s13_e000_highfield.png",
+      "sha256": "264ac409ec50d8c333db409c0bf93d2731368e0e5016c03af57c7268633d39be",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t00_s13_e000_originalfull",
+      "family": "train_t00_s13_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s13_e000_originalfull.png",
+      "sha256": "34c68b7663ab678d734f64d4ee24effa1e9419a53b9cc1ddb2d1fe34aa2ffdac",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t00_s13_e000_highfull",
+      "family": "train_t00_s13_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s13_e000_highfull.png",
+      "sha256": "8c70c6ed7ebddbc2426d14ec8334d3cac30dfeecfb245faca83f876b41cc7e0b",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t03_s11_e000_sourcefield",
+      "family": "train_t03_s11_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s11_e000_sourcefield.png",
+      "sha256": "098de85a03c708603000ffdaa4a88e45896d18af4d867a26cc7532d74282bea6",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s11_e000_originalfield",
+      "family": "train_t03_s11_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s11_e000_originalfield.png",
+      "sha256": "45c07abea9735663fae986b06e945495cd02d676ee4a84c03e759fa76321b5e1",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s11_e000_upsampled_controlfield",
+      "family": "train_t03_s11_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s11_e000_upsampled_controlfield.png",
+      "sha256": "659cba3e16948b721f8785940bf0147dffabb34a1390509f06cfe260f5881fa8",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s11_e000_highfield",
+      "family": "train_t03_s11_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s11_e000_highfield.png",
+      "sha256": "0fe2e4962f040bc3e23dd0085bb7717677d300d457e28c87c56a88136819a523",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s11_e000_originalfull",
+      "family": "train_t03_s11_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s11_e000_originalfull.png",
+      "sha256": "960916e3d4929dc35392543fc04e53be213a7f00f5eba31c8b52411763b27fd9",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t03_s11_e000_highfull",
+      "family": "train_t03_s11_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s11_e000_highfull.png",
+      "sha256": "79124a81c6ac3bd40b820dfcc66ff5cf9449207b271ed2f3dd686e571ed3108d",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t00_s19_e000_sourcefield",
+      "family": "train_t00_s19_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s19_e000_sourcefield.png",
+      "sha256": "fe7cba02ccc89bcd058d992c6b141ec93c15494143d6a19906c11b7b4025c76f",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t00_s19_e000_originalfield",
+      "family": "train_t00_s19_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s19_e000_originalfield.png",
+      "sha256": "cb4332f2cf56d0c0d81226cff405e7feb398cef575cda905216778b06a3e110b",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t00_s19_e000_upsampled_controlfield",
+      "family": "train_t00_s19_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s19_e000_upsampled_controlfield.png",
+      "sha256": "e1be126d699fdb077a972013c718539f45d7c517473d4ad705fba260ac9bcde8",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t00_s19_e000_highfield",
+      "family": "train_t00_s19_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s19_e000_highfield.png",
+      "sha256": "1da525aa65cd02020701d8cd79f1fa57c288945d357da2f69e61bee2e88f107f",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t00_s19_e000_originalfull",
+      "family": "train_t00_s19_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s19_e000_originalfull.png",
+      "sha256": "4bca54c5516377c2e6582ce8a40b32604a8468e1430994accef5d2a95d3f8945",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t00_s19_e000_highfull",
+      "family": "train_t00_s19_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s19_e000_highfull.png",
+      "sha256": "97a89ee281496b397ac1befbec4e38a65855e90392076097e4d2b292b075e228",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t04_s17_e000_sourcefield",
+      "family": "train_t04_s17_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s17_e000_sourcefield.png",
+      "sha256": "63b764c637c6076f69977e859e816d5d5b51daf4e899502a87995d0fd988fdfc",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t04_s17_e000_originalfield",
+      "family": "train_t04_s17_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s17_e000_originalfield.png",
+      "sha256": "59f0a0bfa26f1f4fd26dcc652e1dbca0ad779503390dc155d27c853ed3dbf8aa",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t04_s17_e000_upsampled_controlfield",
+      "family": "train_t04_s17_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s17_e000_upsampled_controlfield.png",
+      "sha256": "2dc8277dbc2169630360a817ce34c655ec48423722b6e2a10c21b919c4b18b99",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t04_s17_e000_highfield",
+      "family": "train_t04_s17_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s17_e000_highfield.png",
+      "sha256": "eb85947e7073beae0405eaa26add458e48a095a57c71ef211b680ccd42a2b6a4",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t04_s17_e000_originalfull",
+      "family": "train_t04_s17_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s17_e000_originalfull.png",
+      "sha256": "58f428a1577d2c1a2acb39a00449ac790062673c4bbee4c818cb2f0a30bb329d",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t04_s17_e000_highfull",
+      "family": "train_t04_s17_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s17_e000_highfull.png",
+      "sha256": "b10fd03935acf50b57cdeb30c8490876252c4d026fa8efd8336b1caa7ef108d1",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t03_s00_e000_sourcefield",
+      "family": "train_t03_s00_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s00_e000_sourcefield.png",
+      "sha256": "09d47620c6fb173ded89bb91ce3ecf5a51e16e4100a7b70a10661c9ed72100ff",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s00_e000_originalfield",
+      "family": "train_t03_s00_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s00_e000_originalfield.png",
+      "sha256": "667226f10efeda9ba31feb3af193d1b39e280847a0533e72156139e47f9037c6",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s00_e000_upsampled_controlfield",
+      "family": "train_t03_s00_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s00_e000_upsampled_controlfield.png",
+      "sha256": "70479a6f163bbfe71c7290be6d6c5ec24cf53d2f5efccdd7e646611690cd366f",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s00_e000_highfield",
+      "family": "train_t03_s00_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s00_e000_highfield.png",
+      "sha256": "fdfd81cc50c7b3f6dcaaaaa2282849266e2f3155b9d5b948b02ad05bb73d7686",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s00_e000_originalfull",
+      "family": "train_t03_s00_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s00_e000_originalfull.png",
+      "sha256": "26dccd752ea4e3256d1e4df5669109cb7618dee177e6e4c168ddc4c2684620f1",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t03_s00_e000_highfull",
+      "family": "train_t03_s00_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s00_e000_highfull.png",
+      "sha256": "4964c4b73471a2420bbdb7d0c7f56f2fef136fd84cdc9cbfb56c04d171eadc2c",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t04_s12_e000_sourcefield",
+      "family": "train_t04_s12_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s12_e000_sourcefield.png",
+      "sha256": "63b764c637c6076f69977e859e816d5d5b51daf4e899502a87995d0fd988fdfc",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t04_s12_e000_originalfield",
+      "family": "train_t04_s12_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s12_e000_originalfield.png",
+      "sha256": "dfdb514a85c711cd0766e37430f971861138e6c66626a417742b2fba3cc09a7c",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t04_s12_e000_upsampled_controlfield",
+      "family": "train_t04_s12_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s12_e000_upsampled_controlfield.png",
+      "sha256": "dbe54738e99940c5dc05746e3f4af36731ea8426e7c4aa30f33db762ac4c4fd2",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t04_s12_e000_highfield",
+      "family": "train_t04_s12_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s12_e000_highfield.png",
+      "sha256": "fb3f54ab19365955c46fc83ac1dfd010a07c4d28629d75f33c62e13a2f8dea7f",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t04_s12_e000_originalfull",
+      "family": "train_t04_s12_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s12_e000_originalfull.png",
+      "sha256": "0ddbb04d55c6389f1200a60729746817af46ef34ad9dd839a281fe87e7a924dc",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t04_s12_e000_highfull",
+      "family": "train_t04_s12_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t04_s12_e000_highfull.png",
+      "sha256": "9077dbb2519e9c2111ed0d0244697afb16ce032b861b13ab3f348db345236d6f",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t03_s10_e000_sourcefield",
+      "family": "train_t03_s10_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s10_e000_sourcefield.png",
+      "sha256": "09d47620c6fb173ded89bb91ce3ecf5a51e16e4100a7b70a10661c9ed72100ff",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s10_e000_originalfield",
+      "family": "train_t03_s10_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s10_e000_originalfield.png",
+      "sha256": "5f9b7dafa335a4bcaa8cce97726f901819b3aec81cfc813c53499a3a285d5768",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s10_e000_upsampled_controlfield",
+      "family": "train_t03_s10_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s10_e000_upsampled_controlfield.png",
+      "sha256": "60ffaa005b7ccf78cb2ef72ec87d0b5a5addae458b91f407991ecdcffc9399c0",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s10_e000_highfield",
+      "family": "train_t03_s10_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s10_e000_highfield.png",
+      "sha256": "d696f6cab127508d6b8f1e7627a7073234083bbf444dc128e0ba9583f1227bcb",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s10_e000_originalfull",
+      "family": "train_t03_s10_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s10_e000_originalfull.png",
+      "sha256": "724683050b4cc7d2a317fc37083bbee6b49c33c9f7651b5a30c1c46c73b59bbb",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t03_s10_e000_highfull",
+      "family": "train_t03_s10_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s10_e000_highfull.png",
+      "sha256": "a30eaf40c65953d0a93933294e5b88021d1f36c2b43244fe244e3ab8567cdcfc",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t00_s15_e000_sourcefield",
+      "family": "train_t00_s15_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s15_e000_sourcefield.png",
+      "sha256": "392b0040b17d694a394ed4cb72258304c389cc68d828c53dfeb89fdb80f84426",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t00_s15_e000_originalfield",
+      "family": "train_t00_s15_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s15_e000_originalfield.png",
+      "sha256": "a9d876a51f4567162a0ec5de29081e3035aa1dd5e71e73d6b8802b060097be90",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t00_s15_e000_upsampled_controlfield",
+      "family": "train_t00_s15_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s15_e000_upsampled_controlfield.png",
+      "sha256": "c376810ce75181d294c78518d54df3776f36bbcf62de6c2b4fdb88073da687f1",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t00_s15_e000_highfield",
+      "family": "train_t00_s15_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s15_e000_highfield.png",
+      "sha256": "2512a15b6251e9eae5e6469bf0983c647bbf2cb146ae25067eabf81fb1926178",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t00_s15_e000_originalfull",
+      "family": "train_t00_s15_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s15_e000_originalfull.png",
+      "sha256": "b07fe8bb9261bc48f45981d5bf8fc4b9a28be0bb0864b70f97f3bc344542fc9b",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t00_s15_e000_highfull",
+      "family": "train_t00_s15_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s15_e000_highfull.png",
+      "sha256": "51ac6df6da4fdcd8cc0cced0ff55a16786289c06a464f84a0fc65a43afc4427c",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t07_s05_e000_sourcefield",
+      "family": "train_t07_s05_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t07_s05_e000_sourcefield.png",
+      "sha256": "63b764c637c6076f69977e859e816d5d5b51daf4e899502a87995d0fd988fdfc",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t07_s05_e000_originalfield",
+      "family": "train_t07_s05_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t07_s05_e000_originalfield.png",
+      "sha256": "632f588bdcb9373c1a6cceab375ba346cd7656743a997a4f38aeef09f6eaa0e8",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t07_s05_e000_upsampled_controlfield",
+      "family": "train_t07_s05_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t07_s05_e000_upsampled_controlfield.png",
+      "sha256": "4a2b82c817e067582d5e69f8fcbca97c45e6d8814291ce0ecc77255201d5326a",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t07_s05_e000_highfield",
+      "family": "train_t07_s05_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t07_s05_e000_highfield.png",
+      "sha256": "c98e9f5df4dde8797ce445e2bcd4aaf3d6fe9d312c56948128dccb3df05f7e2c",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t07_s05_e000_originalfull",
+      "family": "train_t07_s05_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t07_s05_e000_originalfull.png",
+      "sha256": "2e9782a36210fc380015eb43147b3811f04611645dd0bb14a3a95d82867eb636",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t07_s05_e000_highfull",
+      "family": "train_t07_s05_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t07_s05_e000_highfull.png",
+      "sha256": "bdae7d24a8b8a4c018c9b23a83338f1c0b8ea241e572aa45192aa52657ef58d4",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t02_s12_e000_sourcefield",
+      "family": "train_t02_s12_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t02_s12_e000_sourcefield.png",
+      "sha256": "fe7cba02ccc89bcd058d992c6b141ec93c15494143d6a19906c11b7b4025c76f",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t02_s12_e000_originalfield",
+      "family": "train_t02_s12_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t02_s12_e000_originalfield.png",
+      "sha256": "72619ea37e33a189afbaab837aa32887bb424eb67f726ac51204a5533d3f4f54",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t02_s12_e000_upsampled_controlfield",
+      "family": "train_t02_s12_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t02_s12_e000_upsampled_controlfield.png",
+      "sha256": "f809f20c2949ccbb1c5e91c9e84c129beb66a8bbd2302b9d6223cc5f6a79a525",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t02_s12_e000_highfield",
+      "family": "train_t02_s12_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t02_s12_e000_highfield.png",
+      "sha256": "6ebfca90275b4568d3da06681e6ca6409f1b4faaa39762ac1f26b09ce19f81ee",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t02_s12_e000_originalfull",
+      "family": "train_t02_s12_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t02_s12_e000_originalfull.png",
+      "sha256": "2bc1b49d982e5a4d32d8953f03597f405c17761abea75aad95df4f939d454c42",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t02_s12_e000_highfull",
+      "family": "train_t02_s12_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t02_s12_e000_highfull.png",
+      "sha256": "47ed93178d794b0b22a58f6acbd20e4f0abb60b77e736238be5af579436654a4",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t03_s19_e000_sourcefield",
+      "family": "train_t03_s19_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s19_e000_sourcefield.png",
+      "sha256": "098de85a03c708603000ffdaa4a88e45896d18af4d867a26cc7532d74282bea6",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s19_e000_originalfield",
+      "family": "train_t03_s19_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s19_e000_originalfield.png",
+      "sha256": "a273c9d00def4517f4b39f6927150129bc16f4fd8fc38ee10fc18b7e80d1c89c",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s19_e000_upsampled_controlfield",
+      "family": "train_t03_s19_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s19_e000_upsampled_controlfield.png",
+      "sha256": "43f4a1152a4ec25a1475148099f803e7b9e537cfa49a290bbf6fe64db51e64b9",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s19_e000_highfield",
+      "family": "train_t03_s19_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s19_e000_highfield.png",
+      "sha256": "8507bf33de9161841a6725e2bffda8b655fb3b614252da5c19d33f20d9445cef",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s19_e000_originalfull",
+      "family": "train_t03_s19_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s19_e000_originalfull.png",
+      "sha256": "ec1642da7fbfbd67bbc86e8c7f42ae1d8d0e5e99e876a4dd9c8be7c1b6399b77",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t03_s19_e000_highfull",
+      "family": "train_t03_s19_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s19_e000_highfull.png",
+      "sha256": "62c8bc10098b787723c3271ab04b18a2eadea8d959506fef16c1f784832ed9d5",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t01_s00_e000_sourcefield",
+      "family": "train_t01_s00_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t01_s00_e000_sourcefield.png",
+      "sha256": "09d47620c6fb173ded89bb91ce3ecf5a51e16e4100a7b70a10661c9ed72100ff",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t01_s00_e000_originalfield",
+      "family": "train_t01_s00_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t01_s00_e000_originalfield.png",
+      "sha256": "e6f5e8ec695d4ad7b1718eb626a26078a6689813115e394a13b275042a2da3f0",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t01_s00_e000_upsampled_controlfield",
+      "family": "train_t01_s00_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t01_s00_e000_upsampled_controlfield.png",
+      "sha256": "70b6a39514dda3e4ff5d4278ea00a22dbb0d0accb8d39586dd82665060431b90",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t01_s00_e000_highfield",
+      "family": "train_t01_s00_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t01_s00_e000_highfield.png",
+      "sha256": "3f1154607f5d54d3ca05a1bf491e363b6637f524e1b05d3e4cd81d1b796b9469",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t01_s00_e000_originalfull",
+      "family": "train_t01_s00_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t01_s00_e000_originalfull.png",
+      "sha256": "7e0b3f65dad7549620a532f8214a26aba524233785f702d98a0321aacb4798d9",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t01_s00_e000_highfull",
+      "family": "train_t01_s00_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t01_s00_e000_highfull.png",
+      "sha256": "24025f41446cb10c653c77cbb7a3776e0b15a1f91e6b5f704e4dba9247931806",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t03_s05_e000_sourcefield",
+      "family": "train_t03_s05_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s05_e000_sourcefield.png",
+      "sha256": "09d47620c6fb173ded89bb91ce3ecf5a51e16e4100a7b70a10661c9ed72100ff",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s05_e000_originalfield",
+      "family": "train_t03_s05_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s05_e000_originalfield.png",
+      "sha256": "18230cbca524680d50d6adde0b53f8012e2a5691e08cf8ca76b71aec636be282",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s05_e000_upsampled_controlfield",
+      "family": "train_t03_s05_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s05_e000_upsampled_controlfield.png",
+      "sha256": "5c5e2bb15456b808707ce2fc7a004eebe9d3360c49d3d34c9d9f14fb728c4dce",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s05_e000_highfield",
+      "family": "train_t03_s05_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s05_e000_highfield.png",
+      "sha256": "259e536a57261db4ccbbb4fcb8aad27581967527369bd472b88d5830800409f7",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s05_e000_originalfull",
+      "family": "train_t03_s05_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s05_e000_originalfull.png",
+      "sha256": "1a52e192216e4207c7fedede5807760c2c6dc65d604dd83be42e840f7bbbffd0",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t03_s05_e000_highfull",
+      "family": "train_t03_s05_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s05_e000_highfull.png",
+      "sha256": "6c671606c3237af5652ae19461cc4c9f19663b170fe8f82c0015b0292b520d6c",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t03_s14_e000_sourcefield",
+      "family": "train_t03_s14_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s14_e000_sourcefield.png",
+      "sha256": "098de85a03c708603000ffdaa4a88e45896d18af4d867a26cc7532d74282bea6",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s14_e000_originalfield",
+      "family": "train_t03_s14_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s14_e000_originalfield.png",
+      "sha256": "ccf856d056ba5aa1a541b32abaaa475009fc19c1cc351395d1bac30a7b2b3fd6",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s14_e000_upsampled_controlfield",
+      "family": "train_t03_s14_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s14_e000_upsampled_controlfield.png",
+      "sha256": "ad55b014016e0e9d552a98f35b8f952ec659d4e0c465d6adb8c1414fd3c9cf12",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s14_e000_highfield",
+      "family": "train_t03_s14_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s14_e000_highfield.png",
+      "sha256": "33a3902b32bff468ce1395d58641e373d3d55b263aeb08344b238360a602aca9",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t03_s14_e000_originalfull",
+      "family": "train_t03_s14_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s14_e000_originalfull.png",
+      "sha256": "cd8eaccc44f19065abbd2c735ac840498422f3bd8c7d87e1fd48625151c2937f",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t03_s14_e000_highfull",
+      "family": "train_t03_s14_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t03_s14_e000_highfull.png",
+      "sha256": "bb0ba53fbb27191f06708c6127292fe8eda6330cd52668aa3140d5406f8b702e",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t01_s12_e000_sourcefield",
+      "family": "train_t01_s12_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t01_s12_e000_sourcefield.png",
+      "sha256": "392b0040b17d694a394ed4cb72258304c389cc68d828c53dfeb89fdb80f84426",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t01_s12_e000_originalfield",
+      "family": "train_t01_s12_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t01_s12_e000_originalfield.png",
+      "sha256": "dd2ae17acff6d31a1a7bbe30b942ac304910f9546e7f9d9f17fffbe0075e37b9",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t01_s12_e000_upsampled_controlfield",
+      "family": "train_t01_s12_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t01_s12_e000_upsampled_controlfield.png",
+      "sha256": "a90c1d0746e7ffd5901c0689d02cfa5172079c2e6cde7701589b16600ff69ad1",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t01_s12_e000_highfield",
+      "family": "train_t01_s12_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t01_s12_e000_highfield.png",
+      "sha256": "85992f2084f8c2b53aa2dc7b6e90776ee3f0bb204b692d4c3571b804296005c9",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t01_s12_e000_originalfull",
+      "family": "train_t01_s12_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t01_s12_e000_originalfull.png",
+      "sha256": "086370deb803bb874f8759a920529a2bd7930edd4662eac47fa6112e9237f77d",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t01_s12_e000_highfull",
+      "family": "train_t01_s12_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t01_s12_e000_highfull.png",
+      "sha256": "8b2e468caf65b2711d8c07da0af45d69036396f31b46057ff5a2845c8e6eabb2",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t00_s10_e000_sourcefield",
+      "family": "train_t00_s10_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s10_e000_sourcefield.png",
+      "sha256": "392b0040b17d694a394ed4cb72258304c389cc68d828c53dfeb89fdb80f84426",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t00_s10_e000_originalfield",
+      "family": "train_t00_s10_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s10_e000_originalfield.png",
+      "sha256": "b2195f5d89ce2974ac889ba07eabd82f96706c1bf98037a023919c83f1527d86",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t00_s10_e000_upsampled_controlfield",
+      "family": "train_t00_s10_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s10_e000_upsampled_controlfield.png",
+      "sha256": "34b1c69bcac8b601fa3de2b9b690bd72558fa35b43bf4c181e650c95ee4259e0",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t00_s10_e000_highfield",
+      "family": "train_t00_s10_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s10_e000_highfield.png",
+      "sha256": "0ffb5c537cd50392a15c2f9b54615267c15e9e779cf2257689763510f27bc1d0",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t00_s10_e000_originalfull",
+      "family": "train_t00_s10_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s10_e000_originalfull.png",
+      "sha256": "8c225c4e8a772ec3e54cda6f35a9886c3b4daa17d9cd21359fa5d29f69e3bc02",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t00_s10_e000_highfull",
+      "family": "train_t00_s10_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t00_s10_e000_highfull.png",
+      "sha256": "3f855208415be63657b65815241e32f7a9e4671ee504cb5b65536d0b50479107",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t05_s21_e000_sourcefield",
+      "family": "train_t05_s21_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s21_e000_sourcefield.png",
+      "sha256": "63b764c637c6076f69977e859e816d5d5b51daf4e899502a87995d0fd988fdfc",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t05_s21_e000_originalfield",
+      "family": "train_t05_s21_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s21_e000_originalfield.png",
+      "sha256": "6667c4879db5811026e91c638a44cc6c575d9f59cd738af976c470d56bddc320",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t05_s21_e000_upsampled_controlfield",
+      "family": "train_t05_s21_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s21_e000_upsampled_controlfield.png",
+      "sha256": "ce250ff3254285646aae0b4f996edeba0045438aa786005b682589ace258a2a4",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t05_s21_e000_highfield",
+      "family": "train_t05_s21_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s21_e000_highfield.png",
+      "sha256": "bad5c8d586653c5ebd66de45b89e05714e0cdb82ceeeb812880c630f06c96022",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t05_s21_e000_originalfull",
+      "family": "train_t05_s21_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s21_e000_originalfull.png",
+      "sha256": "4a5ec1ea08b6e3a9ab43f0b95e7730c21f49410409105d8c3fd842af06178cf6",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t05_s21_e000_highfull",
+      "family": "train_t05_s21_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t05_s21_e000_highfull.png",
+      "sha256": "737f2b67466d0cd19b79699235203589f5822f4a39dbc971371937ad63b492d8",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    },
+    {
+      "id": "train_t06_s19_e000_sourcefield",
+      "family": "train_t06_s19_e000",
+      "condition": "sourcefield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t06_s19_e000_sourcefield.png",
+      "sha256": "53e035a5cf1d3476361c03a11cb2f8d1b17fec050318157ef3b5f947bd1886d2",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t06_s19_e000_originalfield",
+      "family": "train_t06_s19_e000",
+      "condition": "originalfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t06_s19_e000_originalfield.png",
+      "sha256": "731a4e3ffdd72cd6e05239ccbeb9c24d9077441f117e0df053076dbbff110c16",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t06_s19_e000_upsampled_controlfield",
+      "family": "train_t06_s19_e000",
+      "condition": "upsampled_controlfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t06_s19_e000_upsampled_controlfield.png",
+      "sha256": "1f6aa90d45069d01804ea383be40af04b9d2ace0c3d2bd8be72464f9b490df66",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t06_s19_e000_highfield",
+      "family": "train_t06_s19_e000",
+      "condition": "highfield",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t06_s19_e000_highfield.png",
+      "sha256": "522d767881e06e7cda5ab9cf3a99de07e9030539af135c36c352184f7bc99da4",
+      "psm": 7,
+      "width": 705,
+      "height": 96
+    },
+    {
+      "id": "train_t06_s19_e000_originalfull",
+      "family": "train_t06_s19_e000",
+      "condition": "originalfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t06_s19_e000_originalfull.png",
+      "sha256": "587da467737cc1b38b41a7d91647b88f7d3f89277a8c391af8307cd261b63fa0",
+      "psm": 11,
+      "width": 768,
+      "height": 640
+    },
+    {
+      "id": "train_t06_s19_e000_highfull",
+      "family": "train_t06_s19_e000",
+      "condition": "highfull",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\ocr_inputs\\train_t06_s19_e000_highfull.png",
+      "sha256": "a63a6c3ea7f2589e3d742eeb6e89bb0942f1ccd9f1a8bd4d549e0c9d4e132ad3",
+      "psm": 11,
+      "width": 2304,
+      "height": 1920
+    }
+  ]
+}

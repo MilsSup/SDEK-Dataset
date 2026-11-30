@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "new_fields_read_back": 90,
+  "sampling_grid_files_verified": 30,
+  "same30families": true,
+  "frozen_render_manifest_unchanged": true,
+  "max_float32_grid_scale_error": 0.0001220703125,
+  "all_fields_same_size": [
+    685,
+    76
+  ],
+  "field_sha256_verified": true,
+  "grid_sha256_verified": true,
+  "source_manifest_sha256": "0ec1a1fcef5bd6fcc0bf6f914a88417da49edeb7bec5a44a0a20a2475d403662",
+  "new_renders": 0,
+  "ocr_or_models_called": 0,
+  "limits": "Checks geometry/algebra and file integrity; not optical/human legibility or automatic real-image rectification."
+}

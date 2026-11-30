@@ -1,0 +1,12 @@
+{
+  "jobs": [
+    {
+      "id": "fixture",
+      "family": "not_dataset",
+      "condition": "fixture",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\work\\evaluation_v11\\ocr_fixture.png",
+      "sha256": "5b571e9aab716f4cc2d323fe1af393308cd6e1aee58190dd69624b52eba0e863",
+      "psm": 7
+    }
+  ]
+}

@@ -1,0 +1,2392 @@
+{
+  "created_utc": "2026-11-11T16:06:12.012417+00:00",
+  "scope": "Exploratory post-v11 oracle mesh-aware field sampling; not a modification of frozen v11 results or automatic real-image rectification.",
+  "method": "For each source-label pixel(18..702,145..220), divide by719,469; invert affine paper-to-face coeff; select same12x12 face-grid triangle and interpolate3Dpoint; project using saved native/high camera and focal; cv2.remap existing rendered pixels at projectionminus0.5.",
+  "records_count": 30,
+  "new_fields": 90,
+  "records": [
+    {
+      "family": "train_t00_s11_e000",
+      "expected": "САМАРА",
+      "originalfield_mesh_path": "mesh_control/train_t00_s11_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t00_s11_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t00_s11_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "59975f3c742c1f077df51012986107912b7c6f46de2df1aa7588488bb944335f",
+        "highfield_mesh_path": "d644887b3fc9772cae9945d33b42d6ba6361295d13127e184fde21fd171d8b6e",
+        "upsampled_controlfield_mesh_path": "5fa7e773a22967305f6cb2a3b478675df1dff01c4130caaa44bf1682d3f26b01"
+      },
+      "sampling_grid_path": "mesh_control/train_t00_s11_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "37596249ad2b8857d8c15f1b1ddb9be9d42a4851340c57a774a48134f01593a2",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          1.7234337799020927,
+          8.058377428213785
+        ],
+        [
+          5.713398775888886,
+          8.541523977615109
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          416.44088707389,
+          439.7089349940399
+        ],
+        [
+          518.867915315969,
+          486.9136779088311
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          1249.32266122167,
+          1319.1268049821197
+        ],
+        [
+          1556.603745947907,
+          1460.7410337264935
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 2.2737367544323206e-13,
+      "max_legacy_corner_reproduction_error": 0.0,
+      "coeff": [
+        [
+          -0.38588092182198336,
+          2.8611417308526765,
+          0.0
+        ],
+        [
+          -2.3580411401254078,
+          0.0,
+          3.971831213986841
+        ]
+      ],
+      "source_native_sha256": "f608e8ba462169ef2eac21bdcea7e7781f3b4195f9626f68de512b582a5588b8",
+      "source_high_sha256": "521d26cd775c695392cbce3148839028b0ad1bcb42dd1f5023881538a5bea1a5",
+      "originalfield_homography_path": "cases/train_t00_s11_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t00_s11_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t05_s04_e000",
+      "expected": "ПЕРМЬ",
+      "originalfield_mesh_path": "mesh_control/train_t05_s04_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t05_s04_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t05_s04_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "d7eeb9db75b07e410200f51a8e8dc99c1b312ef1a664d62c8e4ade43bd55db3c",
+        "highfield_mesh_path": "e6746a7167cd7fe754081b140a80002b5819c41de1df9ef07d6bd19197a5c024",
+        "upsampled_controlfield_mesh_path": "db310b159d3ad5426b183fee2c4b0b3d45a75c24567697040aac550ec33d72ae"
+      },
+      "sampling_grid_path": "mesh_control/train_t05_s04_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "cfee9f8787363a9a2b00f9b95478e19e58f1adf3eacf31da4b69f0dcb4939a7f",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          5.835963516813756,
+          6.813179428647631
+        ],
+        [
+          6.078210932177876,
+          9.873183167016716
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          354.6139524072116,
+          245.93890789806554
+        ],
+        [
+          383.2577354665701,
+          315.6427828582308
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          1063.8418572216349,
+          737.8167236941966
+        ],
+        [
+          1149.7732063997103,
+          946.9283485746924
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 2.2737367544323206e-13,
+      "max_legacy_corner_reproduction_error": 5.684341886080802e-14,
+      "coeff": [
+        [
+          -2.093107273113407,
+          0.0,
+          3.7306671268132687
+        ],
+        [
+          4.321575965643508,
+          -7.92155632685625,
+          0.0
+        ]
+      ],
+      "source_native_sha256": "4d7c759e7dd31efc6c37124014539b413ebd915e76d8134702d7edefe6186515",
+      "source_high_sha256": "bb49fe2d2fce035e65b30dd224605c8de799f056d2961850166cf07af75f2fb2",
+      "originalfield_homography_path": "cases/train_t05_s04_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t05_s04_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t01_s14_e000",
+      "expected": "КАЗАНЬ",
+      "originalfield_mesh_path": "mesh_control/train_t01_s14_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t01_s14_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t01_s14_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "eed468f4368d81e1b9c7918c4bc56f096ad7a4abcbcd335a4019bc06f8b4d5ec",
+        "highfield_mesh_path": "e87e116e1d41e90fcc875b2b2cb7eff3bc102a18628e95074ee0f6262bca0fc2",
+        "upsampled_controlfield_mesh_path": "4c1c8de8fea7f9d18f23e85c3d2ece890eaf2f61d01c77582af4217adc87d9d8"
+      },
+      "sampling_grid_path": "mesh_control/train_t01_s14_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "d4a0e24285c64a67f153905f85735806f485da80e785c1e27f165c6fb8f1de7a",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          7.487075075563645,
+          6.275552073727123
+        ],
+        [
+          7.781896843478751,
+          9.629007529137972
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          329.5664265252649,
+          273.76458017261916
+        ],
+        [
+          418.1161717945215,
+          314.34547528400196
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          988.6992795757947,
+          821.2937405178574
+        ],
+        [
+          1254.3485153835645,
+          943.0364258520058
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 2.2737367544323206e-13,
+      "max_legacy_corner_reproduction_error": 5.684341886080802e-14,
+      "coeff": [
+        [
+          -1.7552382368572221,
+          0.0,
+          3.4042066478740907
+        ],
+        [
+          4.530158645589355,
+          -6.508937787778187,
+          0.0
+        ]
+      ],
+      "source_native_sha256": "84526933912939b2d77d1ebc9cebfec19650f7e46c81176d8490e920af7eb325",
+      "source_high_sha256": "6d36f1c42bbc9cabedc640cee92b7a630e0a72b127f9e141edf2a07890adcd05",
+      "originalfield_homography_path": "cases/train_t01_s14_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t01_s14_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t04_s21_e000",
+      "expected": "КАЗАНЬ",
+      "originalfield_mesh_path": "mesh_control/train_t04_s21_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t04_s21_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t04_s21_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "14be7538e90759e9b30f83c08a3057158345b00a3b2f6292ddce594e2eb4b060",
+        "highfield_mesh_path": "ac3b672f6bfd5a5ea259c4f89c077b21d0f2bc3dac8bc57954fca7db13157925",
+        "upsampled_controlfield_mesh_path": "f93ff8af229c33e6a5fc1dd6516759a27150a7dbd50f4fe89e004e791ab8214a"
+      },
+      "sampling_grid_path": "mesh_control/train_t04_s21_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "2b02fa73ab0c6dc95d11148d6c6f9f3799186fd0a37e3c91232ee5de15f6ce56",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          10.800359329081253,
+          1.629203259174563
+        ],
+        [
+          11.057612133513686,
+          5.019653145876788
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          534.8026141180501,
+          337.4680614490338
+        ],
+        [
+          577.1162134458762,
+          422.2434548659422
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          1604.40784235415,
+          1012.4041843471015
+        ],
+        [
+          1731.3486403376285,
+          1266.7303645978268
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 4.547473508864641e-13,
+      "max_legacy_corner_reproduction_error": 1.1368683772161603e-13,
+      "coeff": [
+        [
+          -0.4321009433185097,
+          0.0,
+          3.3670621115603816
+        ],
+        [
+          7.18285390374813,
+          -7.459497089160932,
+          0.0
+        ]
+      ],
+      "source_native_sha256": "4091186c9b7dd6c9c3b5166422ab974de6cca7abb66046919bf594754a4419e4",
+      "source_high_sha256": "154f1691714db5ca58443dd38f6133d2d7a67ceba03794d6480ea45352361740",
+      "originalfield_homography_path": "cases/train_t04_s21_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t04_s21_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t05_s06_e000",
+      "expected": "ОМСК",
+      "originalfield_mesh_path": "mesh_control/train_t05_s06_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t05_s06_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t05_s06_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "39002586737455edd0350a79d6bc9c14215472cdd3966a1a6abd355a14316240",
+        "highfield_mesh_path": "5896c9de03d80e2f4c96b151c46bba5f1da7aeb9d15faf75267c69ebb8914a77",
+        "upsampled_controlfield_mesh_path": "cd6143f259fec288c93f923aceb1d77302fe87ce73673e85bf36c1a5bf521214"
+      },
+      "sampling_grid_path": "mesh_control/train_t05_s06_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "90568b607f547a56cd61bbd36e3d471cf2d0ca61ad3adfccb82b1dffabcde022",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          7.747864437171648,
+          5.605896287619603
+        ],
+        [
+          8.14036312064539,
+          9.436181722726587
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          506.37763228033907,
+          342.7117178571343
+        ],
+        [
+          541.0137288849683,
+          439.2330231155575
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          1519.132896841017,
+          1028.135153571403
+        ],
+        [
+          1623.0411866549048,
+          1317.6990693466726
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 4.547473508864641e-13,
+      "max_legacy_corner_reproduction_error": 0.0,
+      "coeff": [
+        [
+          -1.3672918640777338,
+          0.0,
+          2.9804189656535067
+        ],
+        [
+          3.6257753012372884,
+          -4.889128617855865,
+          0.0
+        ]
+      ],
+      "source_native_sha256": "b9d3633c2fcd1f0d91bb794edfa843d89d5d755461acb48331e0120815efac94",
+      "source_high_sha256": "e28bfc4f8331bd1df8d5760c831823a9bf94f024db3f1d3331258a18b803a014",
+      "originalfield_homography_path": "cases/train_t05_s06_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t05_s06_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t04_s14_e000",
+      "expected": "ТОМСК",
+      "originalfield_mesh_path": "mesh_control/train_t04_s14_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t04_s14_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t04_s14_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "8cd057e6a60b4680ad37997be62c3c98594eb58bab06b2ec0ec7aa7edaf67dc6",
+        "highfield_mesh_path": "27aa5f4555417d1c132d041caf6f2c043b1f0aae000dc00bc06e628ff35e9cf8",
+        "upsampled_controlfield_mesh_path": "e83da4f389b28674869afc48fcd218af91fc9aa2e6bffa585bce76479fe96e46"
+      },
+      "sampling_grid_path": "mesh_control/train_t04_s14_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "6705848b7ffd10cd705f26595e25594dcb4fed5404b52cc616ecaccda5c45e7a",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          8.47635633135149,
+          3.460772073318754
+        ],
+        [
+          10.93022596682794,
+          3.8272160305106615
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          485.9939246172585,
+          224.5823452026833
+        ],
+        [
+          559.6591639390791,
+          262.97185813306174
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          1457.9817738517754,
+          673.7470356080499
+        ],
+        [
+          1678.9774918172375,
+          788.9155743991853
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 4.547473508864641e-13,
+      "max_legacy_corner_reproduction_error": 8.526512829121202e-14,
+      "coeff": [
+        [
+          -3.2610966663492853,
+          4.6521849366470995,
+          0.0
+        ],
+        [
+          -1.2010989768603892,
+          0.0,
+          5.236753146504328
+        ]
+      ],
+      "source_native_sha256": "755e8368771de6cc5e41810578fc44c4d4e937a35ba8388d237a8bd328c19d55",
+      "source_high_sha256": "8c33c36fea7e60ede7a377a3e9bb1d4b83dcb30e480b8ad365c9cf8900a6454a",
+      "originalfield_homography_path": "cases/train_t04_s14_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t04_s14_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t02_s14_e000",
+      "expected": "БАРНАУЛ",
+      "originalfield_mesh_path": "mesh_control/train_t02_s14_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t02_s14_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t02_s14_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "3383dcdd48eb8ca4132c035b74678ab8cc60cd4dde9e1971f279766bcbad43a5",
+        "highfield_mesh_path": "a586b0789b261411010c474b427f906e3e051293dcdaa22090bf73039cdd4956",
+        "upsampled_controlfield_mesh_path": "1ccf481ce4c2e0ca24939fa2b9619a3b3f771999ea694f5769031d74a6a42cd7"
+      },
+      "sampling_grid_path": "mesh_control/train_t02_s14_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "9afec9de045ca25a25704f6ed0a991c82c6560d0365797b98b070d6fef91b592",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          9.897594218843214,
+          4.183321562042674
+        ],
+        [
+          10.36087130653033,
+          10.136251987246492
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          591.9269559846334,
+          295.3835794254409
+        ],
+        [
+          625.2880536397557,
+          477.74751044465535
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          1775.7808679539003,
+          886.1507382763227
+        ],
+        [
+          1875.8641609192669,
+          1433.2425313339659
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 4.547473508864641e-13,
+      "max_legacy_corner_reproduction_error": 0.0,
+      "coeff": [
+        [
+          -0.6434902309439744,
+          0.0,
+          1.9176866751753423
+        ],
+        [
+          3.8855502605108896,
+          -4.142178831728106,
+          0.0
+        ]
+      ],
+      "source_native_sha256": "b5b26cf340fb8656e9b2e25dd6d2d31ffe08c2f1ced78514eaadfbba30c7c797",
+      "source_high_sha256": "08d6b19f50a0a2e12ea14b3987d82205bdf39edbd4f1c2ff077e39701c7e0946",
+      "originalfield_homography_path": "cases/train_t02_s14_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t02_s14_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t02_s15_e000",
+      "expected": "ТОМСК",
+      "originalfield_mesh_path": "mesh_control/train_t02_s15_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t02_s15_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t02_s15_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "b37cd1c96b51cd34afe6705b11a197d2736c34bc5d49d615773216c1135f5d2b",
+        "highfield_mesh_path": "d3e6f9769c0719b86cbd973286a157556a82fbdd8c147e1e88ff8baadd4356e7",
+        "upsampled_controlfield_mesh_path": "e138d26952778355067201239cdeb12d4b9bbad52c55de46c9c17303fe795951"
+      },
+      "sampling_grid_path": "mesh_control/train_t02_s15_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "c8edff6ea829220305253f87078eb209873312db58efff996a6e79a21634d31f",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          2.113913723692897,
+          2.7176086678518416
+        ],
+        [
+          5.567569500298288,
+          3.1558494377749344
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          233.12319823146564,
+          353.0838953794757
+        ],
+        [
+          305.2434567705624,
+          366.70036526638177
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          699.3695946943969,
+          1059.251686138427
+        ],
+        [
+          915.7303703116871,
+          1100.1010957991455
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 2.2737367544323206e-13,
+      "max_legacy_corner_reproduction_error": 5.684341886080802e-14,
+      "coeff": [
+        [
+          -0.5572499847046612,
+          3.3054409857487106,
+          0.0
+        ],
+        [
+          -0.6824910224668476,
+          0.0,
+          4.378817941057785
+        ]
+      ],
+      "source_native_sha256": "cf3ea94af3328ee07ae4a92db3e21a0cf441bb5130ebae7bee1433bbd21a9138",
+      "source_high_sha256": "09709cab3ecdad5fe99032ca160f478c42c87f381319a3c4d2a311cb52282a2d",
+      "originalfield_homography_path": "cases/train_t02_s15_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t02_s15_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t05_s20_e000",
+      "expected": "ПЕРМЬ",
+      "originalfield_mesh_path": "mesh_control/train_t05_s20_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t05_s20_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t05_s20_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "51c6e46408c6bbd4993e8be9b36e95a9da5b9712c8b7ea2c774030415b9bc7c9",
+        "highfield_mesh_path": "3d64955040d64f70db6b41487366ec58c045efe7034a1861d3ea138c7657b367",
+        "upsampled_controlfield_mesh_path": "dfd7aa3ad97e3bea8bce0ea0be4f1fef4d73ce8efa00f76a1fc50436a07ad7e3"
+      },
+      "sampling_grid_path": "mesh_control/train_t05_s20_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "703ce0a508c72124ab69419540eaa775e15d5d99363621289a0aa5c5de5688a3",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          1.6313059224038113,
+          3.560021002965863
+        ],
+        [
+          2.0294217765092304,
+          8.98356990980923
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          141.94816473401605,
+          295.15363331828934
+        ],
+        [
+          169.90994181461016,
+          451.41240502448386
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          425.84449420204805,
+          885.460899954868
+        ],
+        [
+          509.72982544383046,
+          1354.2372150734518
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 2.2737367544323206e-13,
+      "max_legacy_corner_reproduction_error": 0.0,
+      "coeff": [
+        [
+          -0.5994131313952713,
+          0.0,
+          2.1048681501248865
+        ],
+        [
+          1.124344216784695,
+          -4.820146010397474,
+          0.0
+        ]
+      ],
+      "source_native_sha256": "4e68a2c56ce0f6c99d720540debc5ad1244c34d75910f0acc45ff782316dbbc4",
+      "source_high_sha256": "713f3228102f756f64f2bf62db7fe333ee19945dd7636d445d294d02927b02bf",
+      "originalfield_homography_path": "cases/train_t05_s20_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t05_s20_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t07_s15_e000",
+      "expected": "ОМСК",
+      "originalfield_mesh_path": "mesh_control/train_t07_s15_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t07_s15_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t07_s15_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "a26091e5c1203894db005f279b2a07e03a108aec358eca2e34b6c34426dc2fe6",
+        "highfield_mesh_path": "fa491aa1202623a1ac26df1a08fb042ff739d4ff85305363fc5bf14a6fff6a0b",
+        "upsampled_controlfield_mesh_path": "fda592c0071eb965a154c55c63cdd2c252d59a6ad9a391bf1c255a2dc29b6145"
+      },
+      "sampling_grid_path": "mesh_control/train_t07_s15_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "17ea4b86b28e6c0ed6856427c80737846d29793a1b8ec6e2e1184485401fd0ec",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          6.046072857655775,
+          3.8565056057787803
+        ],
+        [
+          10.335229409818895,
+          5.075795027988689
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          450.612954891817,
+          286.35219206626005
+        ],
+        [
+          637.7130633734456,
+          331.1976044359723
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          1351.838864675451,
+          859.0565761987801
+        ],
+        [
+          1913.139190120337,
+          993.5928133079169
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 4.547473508864641e-13,
+      "max_legacy_corner_reproduction_error": 0.0,
+      "coeff": [
+        [
+          -1.3159649568855831,
+          2.6615618282578124,
+          0.0
+        ],
+        [
+          -0.19662777898561642,
+          0.0,
+          1.5738482684153485
+        ]
+      ],
+      "source_native_sha256": "50d7044d22fd0fca471f7ce0f99c47af2a6609ff16d4d1ba960c01ac3217271f",
+      "source_high_sha256": "ad3e5dea2a11ab1ce5cb9422f01df25b5f0a8cf7db73d79218a19e47a659597f",
+      "originalfield_homography_path": "cases/train_t07_s15_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t07_s15_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t06_s08_e000",
+      "expected": "ОМСК",
+      "originalfield_mesh_path": "mesh_control/train_t06_s08_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t06_s08_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t06_s08_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "a1ce55f617b1022f52c1a2399c7d1fd6c465cb3d0bc61b8375e23f3f5e385447",
+        "highfield_mesh_path": "9a546c7d4a2ac00a828ac8bf34c74a6edf956d992a5d4688412eac44a21dd5bc",
+        "upsampled_controlfield_mesh_path": "c936a274b4bbc02b5d4da9a004b33d78c61ced594d1c89e45208405bebadd7d6"
+      },
+      "sampling_grid_path": "mesh_control/train_t06_s08_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "3be2a660b1cf25f097bce7323ce2e5abd10ab1d8325ac272d3de1f57bf7a6c5d",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          8.30047824951441,
+          3.229676859295399
+        ],
+        [
+          8.703518467379231,
+          6.444714878081347
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          333.3487342634836,
+          340.9687534429923
+        ],
+        [
+          344.6059039045276,
+          429.36332025022864
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          1000.0462027904509,
+          1022.9062603289769
+        ],
+        [
+          1033.8177117135829,
+          1288.0899607506858
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 2.2737367544323206e-13,
+      "max_legacy_corner_reproduction_error": 0.0,
+      "coeff": [
+        [
+          -0.9306181033802075,
+          0.0,
+          3.5507683853051497
+        ],
+        [
+          3.762473073509163,
+          -4.761253246656979,
+          0.0
+        ]
+      ],
+      "source_native_sha256": "fe8c20ed3aba7a42e1b332313dd4ba5eb51274d4fceba558ce0fa43e6aa3a18d",
+      "source_high_sha256": "d7d21c687bb569511f50adc4e84e21c9ab49f9d2de684e1c67105bb04f833ec4",
+      "originalfield_homography_path": "cases/train_t06_s08_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t06_s08_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t04_s03_e000",
+      "expected": "ПЕРМЬ",
+      "originalfield_mesh_path": "mesh_control/train_t04_s03_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t04_s03_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t04_s03_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "264602334b30bc6dd8975a2e40ca497586deb90c10b81d31bba15540df551058",
+        "highfield_mesh_path": "aced7883688416ccf8a7b8e64b5c79546f7c0e27b963a229a7ffb6a1950281d5",
+        "upsampled_controlfield_mesh_path": "bd97648b4a13b66aa2953b6b29c24f6445d938423032c5e490a86fc3126c0bb4"
+      },
+      "sampling_grid_path": "mesh_control/train_t04_s03_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "1102a6d0a16a4210286fcbd5107e4497d618f525cfc5a0346f5d7dce3346f6f2",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          9.344455142332507,
+          1.8380882907034253
+        ],
+        [
+          10.85964873330844,
+          2.1461315643680017
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          440.53340922001513,
+          313.37404742975303
+        ],
+        [
+          511.0945741957529,
+          334.27749450306976
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          1321.6002276600452,
+          940.1221422892592
+        ],
+        [
+          1533.2837225872586,
+          1002.8324835092094
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 2.2737367544323206e-13,
+      "max_legacy_corner_reproduction_error": 5.684341886080802e-14,
+      "coeff": [
+        [
+          -5.841924458782111,
+          7.534255307472841,
+          0.0
+        ],
+        [
+          -0.6450395689808694,
+          0.0,
+          6.2295680831251135
+        ]
+      ],
+      "source_native_sha256": "9348b6490f0d7e36d3179bba30408753a6df90532557af3c4e6d35b70c01e195",
+      "source_high_sha256": "52e51cc59f7adb0f6f06fe823bef3ab071e8950b2fd9b0ffade0d742a997edc1",
+      "originalfield_homography_path": "cases/train_t04_s03_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t04_s03_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t00_s13_e000",
+      "expected": "САМАРА",
+      "originalfield_mesh_path": "mesh_control/train_t00_s13_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t00_s13_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t00_s13_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "52831eabd5f46b364223812ec6b3d41df60df03edd5bd52d3c52126dd58436ea",
+        "highfield_mesh_path": "27759f607c428ad2af14f1a76d2e1c256644630e50fdb331a797b54ec4504afb",
+        "upsampled_controlfield_mesh_path": "b9e2b0c4aafb72531e579d58321f8bab80e4a50f1e396be2257c07125f24a635"
+      },
+      "sampling_grid_path": "mesh_control/train_t00_s13_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "3926fbec931169bd46dca8d3e9ded6a4eaecd3d83ba1ddb2e0d3c3a2444759ff",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          8.026243196614438,
+          5.213942070413349
+        ],
+        [
+          9.92767113281569,
+          5.603848438106903
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          463.6209447042413,
+          353.3330569982165
+        ],
+        [
+          554.3058521910707,
+          368.5047895669556
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          1390.862834112724,
+          1059.9991709946496
+        ],
+        [
+          1662.917556573212,
+          1105.5143687008667
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 4.547473508864641e-13,
+      "max_legacy_corner_reproduction_error": 0.0,
+      "coeff": [
+        [
+          -3.9906503903319046,
+          6.003832770789258,
+          0.0
+        ],
+        [
+          -1.8292578928244894,
+          0.0,
+          4.921634281567908
+        ]
+      ],
+      "source_native_sha256": "d808ea72c49b8fbc5346ec4d89f9e36a4791854b5da18f36ad670679c262159d",
+      "source_high_sha256": "622833f503c1ccc07a4cff07014d79a52190d16ffc4178a74b63c24cb63a3207",
+      "originalfield_homography_path": "cases/train_t00_s13_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t00_s13_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t03_s11_e000",
+      "expected": "ПЕРМЬ",
+      "originalfield_mesh_path": "mesh_control/train_t03_s11_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t03_s11_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t03_s11_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "1ecc46f1ff53258e0f781830d2e5cf5138fd5fb629932b5596fe2e5ab1ceb8fb",
+        "highfield_mesh_path": "8a2f9d40b8aa79030e668b7a617cf0276002a11b1192f777fdd7ddea6af7c5ae",
+        "upsampled_controlfield_mesh_path": "3c2c1b42eec9ee561d0fb75a37a1ebef911746acd858599dea61d1ddb3cc90f6"
+      },
+      "sampling_grid_path": "mesh_control/train_t03_s11_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "ed1c9ad1140dc32294a743f0e1ee74aee1103d520d40cc6a6c8ed4199f23e8a0",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          7.267695305235616,
+          0.7315133655854695
+        ],
+        [
+          7.905383698606218,
+          7.157464812057866
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          516.8920417446498,
+          284.668850753926
+        ],
+        [
+          561.8936927302931,
+          415.21587908639594
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          1550.6761252339493,
+          854.0065522617779
+        ],
+        [
+          1685.6810781908794,
+          1245.6476372591878
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 4.547473508864641e-13,
+      "max_legacy_corner_reproduction_error": 0.0,
+      "coeff": [
+        [
+          -0.08326113504228205,
+          0.0,
+          1.7765237490124703
+        ],
+        [
+          2.2916212711916404,
+          -3.009269991098893,
+          0.0
+        ]
+      ],
+      "source_native_sha256": "33bf4df07b75a5d7c8aab99937acc7f2de72092fc1b5ea022e911fcc28cd92b0",
+      "source_high_sha256": "5741110a34f1a463c8fc5d7d3e09ffa09cac8948bdfd9c81bf3f74c802ec87f1",
+      "originalfield_homography_path": "cases/train_t03_s11_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t03_s11_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t00_s19_e000",
+      "expected": "ОМСК",
+      "originalfield_mesh_path": "mesh_control/train_t00_s19_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t00_s19_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t00_s19_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "8bc441598a7fb57b8050c9bf48abc79a0914c9c93313ba9074c7b7077a31ecb8",
+        "highfield_mesh_path": "41ceb6e9743b5919cd4b6e96fbc74e7cc0f948f048d2fb2c3c3d44e5bbed5435",
+        "upsampled_controlfield_mesh_path": "2310e84f00a839eff16b4a83f983036f243f96228c9749494bcb4ce853064d8a"
+      },
+      "sampling_grid_path": "mesh_control/train_t00_s19_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "fd0a7f75659eb94424de26af0d039fe38a12d3f6a521a180ca0bc3295290e201",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          1.7051157253351543,
+          2.9898858085515996
+        ],
+        [
+          2.0347714130419186,
+          6.921416800476115
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          139.8414468992747,
+          283.9937292137676
+        ],
+        [
+          172.98338640609677,
+          393.8830078976808
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          419.5243406978242,
+          851.9811876413028
+        ],
+        [
+          518.9501592182903,
+          1181.6490236930424
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 2.2737367544323206e-13,
+      "max_legacy_corner_reproduction_error": 5.684341886080802e-14,
+      "coeff": [
+        [
+          -0.6984345341803921,
+          0.0,
+          2.903666632186739
+        ],
+        [
+          1.2962282666667477,
+          -5.82115406286934,
+          0.0
+        ]
+      ],
+      "source_native_sha256": "26a18a2f7232a2356a26de328e651f2ba422108acdeb2f25bc2fce327a19aed4",
+      "source_high_sha256": "f5a88258eaf850be23c847477833756c5c1858f4efc15805b2f61032d101bc81",
+      "originalfield_homography_path": "cases/train_t00_s19_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t00_s19_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t04_s17_e000",
+      "expected": "САМАРА",
+      "originalfield_mesh_path": "mesh_control/train_t04_s17_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t04_s17_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t04_s17_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "05478666eb01cb444ad1de6e15e0ccdd48dd19775a5605014646caec5d768b4e",
+        "highfield_mesh_path": "e4c629e2576413fff4d0a40a5722a272c6ec0e9a8f999635ad2f25b96c340109",
+        "upsampled_controlfield_mesh_path": "afdefd428672733d5a1a6f0338de93e0594152ad8cd82ebf2bf5c4490e5c6899"
+      },
+      "sampling_grid_path": "mesh_control/train_t04_s17_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "c7638b8420fc844499e380f69b4773530c733af0ce478b87639b9d5cc67560b6",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          1.477485015261933,
+          7.738850992894996
+        ],
+        [
+          3.35062894141016,
+          8.234160453144586
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          310.9668713078685,
+          129.93756689310658
+        ],
+        [
+          332.3511880074575,
+          164.95736075282863
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          932.9006139236054,
+          389.81270067931973
+        ],
+        [
+          997.0535640223725,
+          494.8720822584859
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 2.2737367544323206e-13,
+      "max_legacy_corner_reproduction_error": 5.684341886080802e-14,
+      "coeff": [
+        [
+          -0.7253415970571654,
+          6.094489160869682,
+          0.0
+        ],
+        [
+          -2.1893829233681843,
+          0.0,
+          3.8742981910243186
+        ]
+      ],
+      "source_native_sha256": "d326a3f02404b66acd9b043abda5761a69904ee616a3da5a9effb8789805086c",
+      "source_high_sha256": "6248676b1c8b02549fa77f161a722b41336e8fe988501e3563ded084c69577bd",
+      "originalfield_homography_path": "cases/train_t04_s17_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t04_s17_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t03_s00_e000",
+      "expected": "ТОМСК",
+      "originalfield_mesh_path": "mesh_control/train_t03_s00_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t03_s00_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t03_s00_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "dd3a068c960d57d1509e6df4aa0ae018e00d7ab0161d09905fc2c5fe73fc6fd8",
+        "highfield_mesh_path": "27ef3f018f5e143e44f6fadd34c0424c4a4f3c9f5efee003e587dd77068b7a21",
+        "upsampled_controlfield_mesh_path": "d036f2473c1856e9ef1436b12bce34ba8c2ffb84e2d40350b2c90b120b44da4a"
+      },
+      "sampling_grid_path": "mesh_control/train_t03_s00_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "a58681b1de0f487653091263aeb2b4efe1f98d07eb9e30ae0cedfa5bc24fae9e",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          2.2157535460405495,
+          1.8930476215994037
+        ],
+        [
+          4.148783974037763,
+          2.1630834818843967
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          278.3147613906289,
+          129.88458052949107
+        ],
+        [
+          351.31436831030805,
+          151.83609588851706
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          834.9442841718868,
+          389.65374158847317
+        ],
+        [
+          1053.9431049309242,
+          455.50828766555117
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 2.2737367544323206e-13,
+      "max_legacy_corner_reproduction_error": 1.4210854715202004e-13,
+      "coeff": [
+        [
+          -1.065425818241697,
+          5.90567804278542,
+          0.0
+        ],
+        [
+          -0.8118906824336478,
+          0.0,
+          7.106376700549893
+        ]
+      ],
+      "source_native_sha256": "bc01906745c3660094785a1391f5f9dba6be25857edeb0536f429e1dd77619d2",
+      "source_high_sha256": "f70e5e321170c4ec872ea5ad1c45311997006166020602fc555b0d16f0668689",
+      "originalfield_homography_path": "cases/train_t03_s00_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t03_s00_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t04_s12_e000",
+      "expected": "САМАРА",
+      "originalfield_mesh_path": "mesh_control/train_t04_s12_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t04_s12_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t04_s12_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "de8a7f22d24dd323f6f06a660db182a2d07e61a820cecd52c86a8bd9a1834143",
+        "highfield_mesh_path": "d49a5dfa28e6e132b6d0eb43d98d3034e4fb8e6e9a57a29a97814c51b3a11f50",
+        "upsampled_controlfield_mesh_path": "83d79bbd55bce560928b906ad026a2bea48cd0ed2e4398ca7f425a4d13255638"
+      },
+      "sampling_grid_path": "mesh_control/train_t04_s12_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "f8f30924f4e10e695ad780da1bb6fa0c8459e7d85b5ae8e71f7383acf9c7c1a2",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          0.8520835258205188,
+          5.439580748772858
+        ],
+        [
+          4.294587624059961,
+          6.079576319503755
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          116.77733894109883,
+          392.352606956332
+        ],
+        [
+          274.6416531245278,
+          416.57463817185896
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          350.3320168232965,
+          1177.057820868996
+        ],
+        [
+          823.9249593735834,
+          1249.7239145155768
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 2.2737367544323206e-13,
+      "max_legacy_corner_reproduction_error": 0.0,
+      "coeff": [
+        [
+          -0.210434866394708,
+          3.316148660650113,
+          0.0
+        ],
+        [
+          -1.0500112593914697,
+          0.0,
+          2.998421604153729
+        ]
+      ],
+      "source_native_sha256": "fb811a626da0de13e15e41a3acf03dc4e9a910c30c31c22874b621fc8f17e8ea",
+      "source_high_sha256": "b38bca6514423d54ce53e3caaa2c5575ac32742e31b14fab845b1ccac7b6c0a4",
+      "originalfield_homography_path": "cases/train_t04_s12_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t04_s12_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t03_s10_e000",
+      "expected": "ТОМСК",
+      "originalfield_mesh_path": "mesh_control/train_t03_s10_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t03_s10_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t03_s10_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "aeadbc28458421d8f78832b14971b84446feb303a1947dac43e6d3955f77e636",
+        "highfield_mesh_path": "4b09ea72dd6a64138e09e7c7ea19eb89820846a8b0f9eac722e0e11056ad7286",
+        "upsampled_controlfield_mesh_path": "b35d35d721d964bc838e70b0c9c59670cf14c05a694673a76e1efbc430a4b616"
+      },
+      "sampling_grid_path": "mesh_control/train_t03_s10_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "4c80f8a9f1b883ec53e4b231be5619e530b8ece7b001db195cbf0a0b4054ce1e",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          5.714113537800224,
+          6.667317222766711
+        ],
+        [
+          9.254371304978505,
+          7.309649685016897
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          268.8379147886603,
+          376.983090111186
+        ],
+        [
+          411.2626327006356,
+          429.4231102781673
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          806.5137443659808,
+          1130.949270333558
+        ],
+        [
+          1233.7878981019069,
+          1288.269330834502
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 2.2737367544323206e-13,
+      "max_legacy_corner_reproduction_error": 1.1368683772161603e-13,
+      "coeff": [
+        [
+          -1.5104347234581368,
+          3.2245830968850937,
+          0.0
+        ],
+        [
+          -1.3507229323490788,
+          0.0,
+          2.987512944807054
+        ]
+      ],
+      "source_native_sha256": "dd8265e1e5c57e190615ed9dd7d64888b2313c2ecf315dafb7f8c72729c8c2f5",
+      "source_high_sha256": "bcd3fb1fb9297da84568e111310c9db62cdb1a7c5e73570fb5d0c444fa7cf2ad",
+      "originalfield_homography_path": "cases/train_t03_s10_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t03_s10_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t00_s15_e000",
+      "expected": "КАЗАНЬ",
+      "originalfield_mesh_path": "mesh_control/train_t00_s15_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t00_s15_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t00_s15_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "fabeb7fedeb33a52492cc72825e59f243ca3ab6ec18b4390e33f07607f3da6c0",
+        "highfield_mesh_path": "8b678ab34073895f0b3935f4da26bf52c7fb43627771175defa00e3554164144",
+        "upsampled_controlfield_mesh_path": "b21a741ea131e4b00e24d0d8833644dd27a84dc186ce9fa3608a944510690b07"
+      },
+      "sampling_grid_path": "mesh_control/train_t00_s15_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "52dee2c8d69ad6eee4e2ecb2bf655de8991fc75376762912e1d27b616064b518",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          10.283671861432115,
+          5.048246776453876
+        ],
+        [
+          10.684609824029575,
+          10.183337196710333
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          466.44184669673007,
+          163.54019119049573
+        ],
+        [
+          568.9573514274064,
+          203.10553117640322
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          1399.3255400901903,
+          490.6205735714873
+        ],
+        [
+          1706.872054282219,
+          609.3165935292096
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 4.547473508864641e-13,
+      "max_legacy_corner_reproduction_error": 0.0,
+      "coeff": [
+        [
+          -0.9101979498169972,
+          0.0,
+          2.223106979699321
+        ],
+        [
+          4.570741215037486,
+          -4.786218130630978,
+          0.0
+        ]
+      ],
+      "source_native_sha256": "23ca86cfa1def0d872d99d75092658676b151408be75bfa8fc1a93c1f5294196",
+      "source_high_sha256": "6a159de500ac9034640f700d7365ccf46a01369b07141289a449f4b2bfe996b9",
+      "originalfield_homography_path": "cases/train_t00_s15_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t00_s15_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t07_s05_e000",
+      "expected": "САМАРА",
+      "originalfield_mesh_path": "mesh_control/train_t07_s05_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t07_s05_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t07_s05_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "c74c455283512dc642aa44f03a8bdd8ecead2901fa544511f4c2e21ce9851c0d",
+        "highfield_mesh_path": "cb1839b2a74da3a367c9c84c694a740a8fac2e7680dc748bfe897966f1c67bbb",
+        "upsampled_controlfield_mesh_path": "72b511b5d5730c37d050f0242979781a6e91cde64b050d32fb1ce3e2726cfc4e"
+      },
+      "sampling_grid_path": "mesh_control/train_t07_s05_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "a36054abe6496b928a29a73ac0e3b0b689848a95dbd94a2c699eef0db4fd7384",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          5.918312291418613,
+          6.6881509944143325
+        ],
+        [
+          9.644336500468558,
+          7.050706361628221
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          346.62939237017366,
+          240.66724812929527
+        ],
+        [
+          381.62530846603033,
+          314.52901899082275
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          1039.888177110521,
+          722.0017443878858
+        ],
+        [
+          1144.875925398091,
+          943.5870569724682
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 2.2737367544323206e-13,
+      "max_legacy_corner_reproduction_error": 0.0,
+      "coeff": [
+        [
+          -1.4860172533029368,
+          3.0638167425031426,
+          0.0
+        ],
+        [
+          -2.6408188903827803,
+          0.0,
+          5.292919976854511
+        ]
+      ],
+      "source_native_sha256": "c84359f76658fca22b34b28064d20ad469e2b445c8fe756a8e368fbab39bcddb",
+      "source_high_sha256": "07e6388325d74db13b2c4f48fe1eeaa056d217e2d882818a8c8b4f9e6fe3782b",
+      "originalfield_homography_path": "cases/train_t07_s05_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t07_s05_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t02_s12_e000",
+      "expected": "ОМСК",
+      "originalfield_mesh_path": "mesh_control/train_t02_s12_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t02_s12_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t02_s12_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "dbbb9e0fc7320aa7aadd21572e2138702383c27dae9165173965612c1765566a",
+        "highfield_mesh_path": "e858c1a7b1005911967b6c4d5c4811e2ca84a6f32863d1d2a8f258e1f03759b1",
+        "upsampled_controlfield_mesh_path": "cbfbd1ec8ff2010f3642a0a1c93d48406b2a1b0e347cb89514c00c62305cf8d0"
+      },
+      "sampling_grid_path": "mesh_control/train_t02_s12_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "6043db112ffcecc176f6032e024cc9c14771c45369e1536632b71706083ddccb",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          9.419071357365487,
+          3.1519681954282817
+        ],
+        [
+          9.87714855789146,
+          10.80305237610879
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          426.5649755735236,
+          354.6450127179601
+        ],
+        [
+          448.6467936066246,
+          524.6606761027198
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          1279.6949267205707,
+          1063.9350381538804
+        ],
+        [
+          1345.940380819874,
+          1573.9820283081594
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 4.547473508864641e-13,
+      "max_legacy_corner_reproduction_error": 0.0,
+      "coeff": [
+        [
+          -0.3668749701157239,
+          0.0,
+          1.4920572150395413
+        ],
+        [
+          3.7572801738320893,
+          -4.189198990123983,
+          0.0
+        ]
+      ],
+      "source_native_sha256": "f3b1b430fcb3a61f79935a713319d5257667b23f5e7977f63979409343debea1",
+      "source_high_sha256": "d686d90f87e5a3d133d7a13182c8d814a14d461ea29f5cbddf8e138393a4646c",
+      "originalfield_homography_path": "cases/train_t02_s12_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t02_s12_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t03_s19_e000",
+      "expected": "ПЕРМЬ",
+      "originalfield_mesh_path": "mesh_control/train_t03_s19_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t03_s19_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t03_s19_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "3e142695f9ef7224c05fb33ec84ea5005ab07ebd2c37fb7b3b212c6cd3a36601",
+        "highfield_mesh_path": "f97b38ef9e50768dd0ae52a0b679ed45483b3b12e16cb6df3b1ff47c56166365",
+        "upsampled_controlfield_mesh_path": "2d4fb855eb37bafba3e8752eb27e43b0c201ee6ef7fca85518630ded05a46832"
+      },
+      "sampling_grid_path": "mesh_control/train_t03_s19_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "457a572c8a0103010fdd6256ec3a20b6b13ebf92d5dbb766fa286e0c730b70d6",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          10.263586208395493,
+          2.4950991102927493
+        ],
+        [
+          10.631566822347372,
+          11.001115797216261
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          614.7568587136452,
+          342.55529050161357
+        ],
+        [
+          644.0957471764461,
+          487.5222559911357
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          1844.2705761409356,
+          1027.6658715048407
+        ],
+        [
+          1932.2872415293386,
+          1462.566767973407
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 4.547473508864641e-13,
+      "max_legacy_corner_reproduction_error": 0.0,
+      "coeff": [
+        [
+          -0.25401957014629994,
+          0.0,
+          1.3420918127528594
+        ],
+        [
+          4.9293682140175905,
+          -5.214884896336304,
+          0.0
+        ]
+      ],
+      "source_native_sha256": "9b77407ffe1984a3ab79a421e82fad5172b5de60785d5e6348d1b28d9f3123f1",
+      "source_high_sha256": "88cbacd37266472ea84bb15067dbbf2f1d0dc29076a1f7f7330fe1cc5d4b7f64",
+      "originalfield_homography_path": "cases/train_t03_s19_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t03_s19_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t01_s00_e000",
+      "expected": "ТОМСК",
+      "originalfield_mesh_path": "mesh_control/train_t01_s00_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t01_s00_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t01_s00_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "d04ce3f2fc231fcd8804174412520f00c2f7e5e6a759a919b7e78513aca6fed7",
+        "highfield_mesh_path": "44419199b0a63524435a2ea4aa7500b5782f4ffc49a776014619203ee3e3b0a8",
+        "upsampled_controlfield_mesh_path": "8ca59ff41d9de937908a1cc41da3e30c916a0efcdc0381f993814fcde32c76c9"
+      },
+      "sampling_grid_path": "mesh_control/train_t01_s00_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "0bed8c690ac6b70b471bf353d40578ca9d207f298a205e89d0a95024dde81c8f",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          9.798505548986805,
+          4.122874291963937
+        ],
+        [
+          9.98050768419155,
+          7.819459463963286
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          601.8790591595938,
+          304.5603677547244
+        ],
+        [
+          619.1051231644417,
+          373.8387312601864
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          1805.6371774787813,
+          913.6811032641732
+        ],
+        [
+          1857.3153694933249,
+          1121.5161937805592
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 4.547473508864641e-13,
+      "max_legacy_corner_reproduction_error": 0.0,
+      "coeff": [
+        [
+          -1.0359926005263091,
+          0.0,
+          3.0882165088826636
+        ],
+        [
+          9.078461241452258,
+          -10.543703477343652,
+          0.0
+        ]
+      ],
+      "source_native_sha256": "79e3120eb1aeacc65520317d341f38d99ed1be2e98b9cde2fa19498561917db1",
+      "source_high_sha256": "e77d95e7fa8b136f6ca8e1144cc9a41e28ca03bf0d48424af2ae6eaeb4a3ada5",
+      "originalfield_homography_path": "cases/train_t01_s00_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t01_s00_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t03_s05_e000",
+      "expected": "ТОМСК",
+      "originalfield_mesh_path": "mesh_control/train_t03_s05_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t03_s05_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t03_s05_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "09c80a0ae067fd6215935c398f51754278ea4ada13d9f03ad426566ab35c2a2c",
+        "highfield_mesh_path": "7a6bd0d61eb3a89fb7688079e411d096619f90087f2cd52fe2512b4c4cb88f94",
+        "upsampled_controlfield_mesh_path": "42485f0be25acce9a19f5622aa94b0b6e6a07ddc3d8e9f71bb9b7bacdf463b20"
+      },
+      "sampling_grid_path": "mesh_control/train_t03_s05_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "e460787e5d914528146d848d6dea7170fd3e99373491e2004d581aafcf5b6921",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          4.452820406032256,
+          6.757253997374226
+        ],
+        [
+          9.332454651992048,
+          7.202384815355877
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          519.7189900951589,
+          413.5789825680981
+        ],
+        [
+          597.7206536131822,
+          446.20615317099123
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          1559.156970285477,
+          1240.7369477042944
+        ],
+        [
+          1793.1619608395467,
+          1338.6184595129737
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 4.547473508864641e-13,
+      "max_legacy_corner_reproduction_error": 0.0,
+      "coeff": [
+        [
+          -0.8430759510630004,
+          2.339489965689801,
+          0.0
+        ],
+        [
+          -2.1183973063606967,
+          0.0,
+          4.311039515402232
+        ]
+      ],
+      "source_native_sha256": "f2dd42ce2f12395576fdf74ef15687bae611d0ae3cb30afd338966dc5e7723f2",
+      "source_high_sha256": "7eed1b7b293aa6b6fc6d2b3f4b298aaace5922ca5f7a0d081319e47260cce4a7",
+      "originalfield_homography_path": "cases/train_t03_s05_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t03_s05_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t03_s14_e000",
+      "expected": "ПЕРМЬ",
+      "originalfield_mesh_path": "mesh_control/train_t03_s14_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t03_s14_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t03_s14_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "8b92ad8e4358386a020abce6c75a2ef49b66ab0c43747c9b35f6112ed1d4aebf",
+        "highfield_mesh_path": "ff4b3770eb726f04f448b898cdf07d92db69cbcdf36398e053ee6eccdf1520ad",
+        "upsampled_controlfield_mesh_path": "f493e5660bedf4fbc9abea33552bae0cc91bfe26c98cdbb70813b93781aec0b6"
+      },
+      "sampling_grid_path": "mesh_control/train_t03_s14_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "a0fb1cd7d5ce7c34813bdf75ef2104b204ca8f3d49f466f7b44277ce8ffe02fb",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          3.861669962033326,
+          3.332431794738693
+        ],
+        [
+          4.065566340971362,
+          7.806135619343061
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          229.7575613485476,
+          366.7892623191693
+        ],
+        [
+          241.87975733768693,
+          437.3375131272984
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          689.2726840456428,
+          1100.367786957508
+        ],
+        [
+          725.6392720130608,
+          1312.0125393818953
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 2.2737367544323206e-13,
+      "max_legacy_corner_reproduction_error": 1.1368683772161603e-13,
+      "coeff": [
+        [
+          -0.6835980320336806,
+          0.0,
+          2.5517682444409053
+        ],
+        [
+          3.497767841601091,
+          -9.411528325500027,
+          0.0
+        ]
+      ],
+      "source_native_sha256": "bda9b73a9500aca811326624a2dd8666ba42a68b16aa952a5ef4042d01bb50f5",
+      "source_high_sha256": "b1113f12f29adb6edabaa55c9ef40958bcb95adbaa5c3dc5ad776c436c847716",
+      "originalfield_homography_path": "cases/train_t03_s14_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t03_s14_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t01_s12_e000",
+      "expected": "КАЗАНЬ",
+      "originalfield_mesh_path": "mesh_control/train_t01_s12_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t01_s12_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t01_s12_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "5ba1ade2117c876bcb3af842cd7db4aae1be099adbcf3f9a3a7c4db01bc84fe7",
+        "highfield_mesh_path": "4b87469261ea33d62ee95eebc7d6b0be070465ea0a0b4391a39ef376d727dd86",
+        "upsampled_controlfield_mesh_path": "7abd54fa7538de48be7b56a2204fb7c5989c0188d922678401c60461a2df49c0"
+      },
+      "sampling_grid_path": "mesh_control/train_t01_s12_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "82083ff859eea690b4e820c0d9f5a9dc69b2591b46167d83e100b84ffbf2eb31",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          3.7161469773366393,
+          1.2136249716195904
+        ],
+        [
+          3.8972990187751853,
+          3.6581395074833596
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          275.88750321676747,
+          281.72202320667776
+        ],
+        [
+          317.37529993969576,
+          339.01088270990056
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          827.6625096503025,
+          845.1660696200333
+        ],
+        [
+          952.1258998190872,
+          1017.0326481297018
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 2.2737367544323206e-13,
+      "max_legacy_corner_reproduction_error": 5.684341886080802e-14,
+      "coeff": [
+        [
+          -0.4472664753820643,
+          0.0,
+          4.669988738940124
+        ],
+        [
+          3.7495682635289174,
+          -10.593182006691414,
+          0.0
+        ]
+      ],
+      "source_native_sha256": "b9ae6510cf4a5b7dac0f1e7cc333ec42789357ef1cd560756019942926ca9287",
+      "source_high_sha256": "2e76fb7fa36533d932c143c2ed05ce62936faec50fb74def287b6f0edca1fb83",
+      "originalfield_homography_path": "cases/train_t01_s12_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t01_s12_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t00_s10_e000",
+      "expected": "КАЗАНЬ",
+      "originalfield_mesh_path": "mesh_control/train_t00_s10_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t00_s10_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t00_s10_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "a7348be25c6064295930deabf4d9db99b007b7345d1b0ecb6d5dc0605d27f1ae",
+        "highfield_mesh_path": "70b9586134f2c7b35cc32ee29e7ac52d35d485068ab1458378eb5163b70cc0eb",
+        "upsampled_controlfield_mesh_path": "15cb7c3a5a9fac4df352ca698c4007e739274a1393f53644fb2c8b690c9e26db"
+      },
+      "sampling_grid_path": "mesh_control/train_t00_s10_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "8c4d25977855056491469bc3666eefffa46571ca450ac21f35b6f6347080e33f",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          7.978022645921989,
+          1.4643254240735446
+        ],
+        [
+          8.185538198151596,
+          7.098988908429913
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          493.69808810527235,
+          286.5025368180101
+        ],
+        [
+          504.95963494775623,
+          364.85994110207173
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          1481.094264315817,
+          859.5076104540304
+        ],
+        [
+          1514.8789048432686,
+          1094.579823306215
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 2.2737367544323206e-13,
+      "max_legacy_corner_reproduction_error": 0.0,
+      "coeff": [
+        [
+          -0.22219275957339674,
+          0.0,
+          2.0260048157895008
+        ],
+        [
+          6.6170714932436345,
+          -9.247386642707855,
+          0.0
+        ]
+      ],
+      "source_native_sha256": "8f00acab1464e038db9fff934a29d73bebd37d9cea2df084d4cb5c0260776e04",
+      "source_high_sha256": "c1cfdd89b587f308a0d8366cde5b946659335e6e4ba83b938292f1b524012f13",
+      "originalfield_homography_path": "cases/train_t00_s10_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t00_s10_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t05_s21_e000",
+      "expected": "САМАРА",
+      "originalfield_mesh_path": "mesh_control/train_t05_s21_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t05_s21_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t05_s21_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "7f4754c48bb4d5420d3264e2d514436020d171b996b1796cfe86325aa225fa4d",
+        "highfield_mesh_path": "7c7985864650359a09ea038f3ae2e3a53e94626a2d41ffacc57bc5efbf8e5320",
+        "upsampled_controlfield_mesh_path": "0b8d9094ca6afcd0a4b6e59a7a02b51df5562a6a048116b55f90546b58d11a39"
+      },
+      "sampling_grid_path": "mesh_control/train_t05_s21_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "cfbc29dd17972b6690310c35b01809358801ff131562392cc4d9633d2649d312",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          0.920055975152875,
+          7.27359342379449
+        ],
+        [
+          4.084523435777823,
+          7.8645465192815855
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          112.33546869505523,
+          401.9246262533136
+        ],
+        [
+          249.43747116242378,
+          429.84562942972747
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          337.00640608516585,
+          1205.7738787599408
+        ],
+        [
+          748.3124134872714,
+          1289.5368882891823
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 2.8421709430404007e-13,
+      "max_legacy_corner_reproduction_error": 0.0,
+      "coeff": [
+        [
+          -0.2515580017086705,
+          3.6075123213321785,
+          0.0
+        ],
+        [
+          -1.6591004556263687,
+          0.0,
+          3.2472569489808465
+        ]
+      ],
+      "source_native_sha256": "61508eb4bc72c3154c354cb905a7ff8a036e06864b3735892341162f59d4ff8d",
+      "source_high_sha256": "bb574cd2de544316e38ed33d50f2638564cec54959c9a8f777e4523109d76f00",
+      "originalfield_homography_path": "cases/train_t05_s21_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t05_s21_e000/high_field_oracle.png"
+    },
+    {
+      "family": "train_t06_s19_e000",
+      "expected": "БАРНАУЛ",
+      "originalfield_mesh_path": "mesh_control/train_t06_s19_e000/originalfield_mesh.png",
+      "highfield_mesh_path": "mesh_control/train_t06_s19_e000/highfield_mesh.png",
+      "upsampled_controlfield_mesh_path": "mesh_control/train_t06_s19_e000/upsampled_controlfield_mesh.png",
+      "sha256": {
+        "originalfield_mesh_path": "c5f00016ae22ce83851759a6fe77eb827158354cea0fb216e9653060b2dc3bf3",
+        "highfield_mesh_path": "6648794be2059c872e94a017cd7d6111b6dec8628e28fc127721dec0f0defa02",
+        "upsampled_controlfield_mesh_path": "f40a4eec74cf86f93cf83037759ba47b0119f0fddc534b1f6c1e04f7cef5c192"
+      },
+      "sampling_grid_path": "mesh_control/train_t06_s19_e000/sampling_grids.npz",
+      "sampling_grid_sha256": "36cd5b2fecd9a884c3e1c5fdc1c4a26a05235ff1e3a5ccbec76ff9a669128453",
+      "field_size": [
+        685,
+        76
+      ],
+      "source_label_x_range": [
+        18,
+        702
+      ],
+      "source_label_y_range": [
+        145,
+        220
+      ],
+      "texture_normalization": [
+        719,
+        469
+      ],
+      "face_mesh_resolution": 12,
+      "face_uv_minmax": [
+        [
+          6.217330712342674,
+          7.757788798610411
+        ],
+        [
+          10.187051934058061,
+          8.504736585713587
+        ]
+      ],
+      "native_screen_grid_minmax": [
+        [
+          261.59128814615565,
+          441.16751140174915
+        ],
+        [
+          399.2822358987717,
+          498.37946030055934
+        ]
+      ],
+      "high_screen_grid_minmax": [
+        [
+          784.773864438467,
+          1323.5025342052475
+        ],
+        [
+          1197.8467076963152,
+          1495.138380901678
+        ]
+      ],
+      "max_high_screen_error_from3xnative": 4.547473508864641e-13,
+      "max_legacy_corner_reproduction_error": 0.0,
+      "coeff": [
+        [
+          -1.4649134344946648,
+          2.875732253492161,
+          0.0
+        ],
+        [
+          -1.3517034194333077,
+          0.0,
+          2.5690906097793342
+        ]
+      ],
+      "source_native_sha256": "639294281753d03155790b784cc9f5e124857e92969ee563f44976ffded388a4",
+      "source_high_sha256": "227b568e16e5dcd977838adfc3cf43a7767fa067b1294f58a30673c40e4e3bfd",
+      "originalfield_homography_path": "cases/train_t06_s19_e000/original_field_oracle.png",
+      "highfield_homography_path": "cases/train_t06_s19_e000/high_field_oracle.png"
+    }
+  ],
+  "source_render_manifest_sha256": "dfbcfc2969bbc6203101ea9688ae292ff33b2b6b411b522725d80eeafe84dfe1",
+  "selection_sha256": "86c5d0c8eaf35e86c8fa913859977f32646d27de24e472fff3e9038fd58fa68d",
+  "code_sha256": "b10beaed0a5f8f59462086b09f72bfb2d4f3017be601945b3c01955c71d89372",
+  "geometry_code_sha256": "b234bfe829d1a2a3b513cd1a9fa8ee12cdff7e7875476c58b086d1d517d1f137",
+  "new_renders": 0,
+  "ocr_or_model_calls": 0,
+  "source_label_rgb_copied": false,
+  "frozen_v11_manifest_unchanged": true,
+  "limits": [
+    "Exact synthetic geometry is an oracle, not available automatically on real photos.",
+    "The control corrects geometry-dependent field sampling; it does not change text, lighting or original rendered pixels.",
+    "Occlusion/blur remains in the source raster; remapping cannot restore information absent from that raster."
+  ]
+}

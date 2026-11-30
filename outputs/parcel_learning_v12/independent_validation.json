@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "result_sha256": "b58b7eeda56b222b0f19ab6b0fd0de7db4f5f234a0dfb260ae532ecadd541043",
+  "independent_code_sha256": "b24824ae8aaff5c9f327738569af62d45d8efc18816e51cbe4877396920e4f91",
+  "prediction_rows_checked": 175,
+  "checkpoint_hashes_checked": 18,
+  "source_and_crop_hashes_checked": 50,
+  "split_units": 24,
+  "exact_bootstrap_checks": {
+    "pretrained": {
+      "exact_discrete_bootstrap_95": [
+        0.125,
+        0.5
+      ],
+      "monte_carlo_95": [
+        0.125,
+        0.5
+      ],
+      "maximum_endpoint_difference": 0.0
+    },
+    "real_aug": {
+      "exact_discrete_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "monte_carlo_95": [
+        0.0,
+        0.0
+      ],
+      "maximum_endpoint_difference": 0.0
+    }
+  },
+  "scope": "Computational verification from the same collected data; not independent human annotation, an external trial or population generalization."
+}

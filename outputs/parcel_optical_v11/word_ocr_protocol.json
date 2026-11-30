@@ -1,0 +1,37 @@
+{
+  "version": "11-wordroi-posthoc-1",
+  "frozen_utc": "2026-11-11T16:14:07.072320+00:00",
+  "scope": "Final post-hoc optical diagnostic on SAME30 syntheticTRAIN cases. Oracle word bounding boxes from originalfontlayout, not real automatic localization.",
+  "reason": "Inspect whether empty field area and field-frame artifacts impair a line recognizer. Fixed word-inkbbox plus8sourcepixelmargin, no OCR-selected box or margin sweep.",
+  "model_manifest_sha256": "3fc524eb26c49ca8c3b2cd84f327a170777dfdddb5264ed57faf4e89fcaf9904",
+  "engine": "Tesseract.js7.0.0, local WASM, official rus tessdata_fast pinned commit and SHA from model manifest. No language/city whitelist or prompt.",
+  "initial_config": {
+    "load_system_dawg": "0",
+    "load_freq_dawg": "0",
+    "load_number_dawg": "0",
+    "load_punc_dawg": "0",
+    "classify_enable_learning": "0",
+    "tessedit_enable_doc_dict": "0"
+  },
+  "parameters": {
+    "preserve_interword_spaces": "1",
+    "user_defined_dpi": "300"
+  },
+  "parent_metrics_sha256": "188477d863d2265f5d9daa2136ee5dcb49919286358f61e8ae22be11c956078b",
+  "word_roi_manifest_sha256": "a3327043a0d350a8dd946082b95ba2db3e714566cd92b7036df1fbf64959a35d",
+  "conditions": [
+    "word_source",
+    "word_native_mesh",
+    "word_upsampled_mesh",
+    "word_high_mesh"
+  ],
+  "preprocessing": "No resize; same crop coordinates for allfourconditions ofeachcase. As before,2pxinset,grayscale,12pxwhitepadding,PSM7. Eachjobengine-reset.",
+  "metrics": "Field normalized exactmatch and CER (sum Levenshtein / sum reference characters); macroCER retained. Normalize UnicodeNFKC,uppercase,remove whitespace only; preserve punctuation/Latin-vs-Cyrillic errors.",
+  "no_finetuning": true,
+  "expected_text_in_jobs": false,
+  "limitations": [
+    "Bounding boxes derive from known syntheticfontlayout; not predicted onreal images.",
+    "OCRonlyseesrenderedpixels within crop; correctcity isnot an input. Sourcefontmetadata implieswordextent, so this is an oracle opticalupperbound.",
+    "Post-hoc diagnostic, no model training or independent test, no humanlegibility certification."
+  ]
+}

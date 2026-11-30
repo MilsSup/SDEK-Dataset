@@ -1,0 +1,7 @@
+{
+  "protocol_sha256": "d6077a4bc905952487ea6d403b06864ff8c5cf39e6d43b476cebd913eb9f6034",
+  "created_utc": "2026-11-29T23:13:25Z",
+  "target_OCR_predictions_before_freeze": 0,
+  "experimental_real_data_fits_before_freeze": 0,
+  "timing_smokes_on_random_tensors_before_freeze": true
+}

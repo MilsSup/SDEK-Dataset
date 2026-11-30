@@ -1,0 +1,7 @@
+{
+  "engine": "Tesseract.js 7.0.0 rus PSM11 native orientation",
+  "images": 25,
+  "groups": 24,
+  "exact_token_found_anywhere_images": 6,
+  "group_macro_rate": 0.229167
+}

@@ -1,0 +1,146 @@
+{
+  "created_utc": "2026-11-11T08:48:46.110829+00:00",
+  "phase": "smoke",
+  "selection_sha256": "86c5d0c8eaf35e86c8fa913859977f32646d27de24e472fff3e9038fd58fa68d",
+  "selected_count": 30,
+  "records_count": 1,
+  "records": [
+    {
+      "family": "train_t00_s11_e000",
+      "rank_sha256": "000d639d0e105750617a4e7431dd845f78977f8ec5bcbee21e8f5497dc22c15d",
+      "expected": "САМАРА",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t00_s11_e000.json",
+      "scene_sha256": "8112231b37fad47dc5c3c48e32d7c33d31c7049e4c2e84833c351e177dbf0894",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t00_s11_e000_match.png",
+      "source_label_sha256": "e7afedf0ef71dcddf0ec18718667e1a3dff8df6fd88cc29d7b7860cb26816a5b",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/731020e89eaf0a01956b.png",
+      "originalfull_sha256": "f608e8ba462169ef2eac21bdcea7e7781f3b4195f9626f68de512b582a5588b8",
+      "field_quad_native": [
+        [
+          417.321,
+          474.317
+        ],
+        [
+          518.516,
+          439.702
+        ],
+        [
+          518.733,
+          452.397
+        ],
+        [
+          416.442,
+          486.837
+        ]
+      ],
+      "original_image_id": "731020e89eaf0a01956b",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0,
+      "sourcefield_path": "cases/train_t00_s11_e000/source_field.png",
+      "originalfield_path": "cases/train_t00_s11_e000/original_field_oracle.png",
+      "original_nativecrop_path": "cases/train_t00_s11_e000/original_native_crop.png",
+      "highfull_path": "cases/train_t00_s11_e000/high_full.png",
+      "highfield_path": "cases/train_t00_s11_e000/high_field_oracle.png",
+      "high_nativecrop_path": "cases/train_t00_s11_e000/high_native_crop.png",
+      "high_field_mask_path": "cases/train_t00_s11_e000/high_field_mask.png",
+      "sha256": {
+        "sourcefield_path": "3c68950839b59b6b94e907aa502ad356fe73b82df2880c17a7106b1d80d1ac16",
+        "originalfield_path": "bcf814ab049eca951b3567f1817dde0b7dc8e71f0f5d818712f346b673e69b48",
+        "original_nativecrop_path": "e0e9efe653b563e7cb3e7f2d054d733e41fd898cc88bc50859987f8f27d624ee",
+        "highfull_path": "521d26cd775c695392cbce3148839028b0ad1bcb42dd1f5023881538a5bea1a5",
+        "highfield_path": "6f205497acd71242cd8edd75d32325d8065f4904aea9f730fd23cf19fa7b817d",
+        "high_nativecrop_path": "293e99d9c9b09012c7f04c5bdf7e681deee033f3ba5276331dc5df50d2f7e9eb",
+        "high_field_mask_path": "f533632617a4362670c7ca3b0cf9d09d043b3bf8ff3b9e77f64ee149ed7c4dcf"
+      },
+      "native_field_quad": [
+        [
+          417.3210399818295,
+          474.31739428409213
+        ],
+        [
+          518.5155636240547,
+          439.70239414469904
+        ],
+        [
+          518.7327478622916,
+          452.3971270044959
+        ],
+        [
+          416.44225492493354,
+          486.836975509283
+        ]
+      ],
+      "high_field_quad": [
+        [
+          1251.9631199454884,
+          1422.9521828522763
+        ],
+        [
+          1555.5466908721644,
+          1319.107182434097
+        ],
+        [
+          1556.198243586875,
+          1357.1913810134877
+        ],
+        [
+          1249.3267647748007,
+          1460.5109265278488
+        ]
+      ],
+      "native_crop_xyxy": [
+        413,
+        436,
+        523,
+        491
+      ],
+      "high_crop_xyxy": [
+        1246,
+        1316,
+        1561,
+        1465
+      ],
+      "native_rerender_byte_matches_original": true,
+      "high_quad_max_abs_error_from_3x_native": 2.2737367544323206e-13,
+      "native_camera_world": [
+        6.370330712696476,
+        -4.096201669420637,
+        3.3359781426708808
+      ],
+      "high_camera_world": [
+        6.370330712696476,
+        -4.096201669420637,
+        3.3359781426708808
+      ],
+      "native_focal_px": 1064.8073793525846,
+      "high_focal_px": 3194.4221380577537,
+      "native_size": [
+        768,
+        640
+      ],
+      "high_size": [
+        2304,
+        1920
+      ],
+      "source_label_size": [
+        720,
+        470
+      ],
+      "oracle_rectified_field_size": [
+        685,
+        76
+      ],
+      "native_geometric_visibility_fraction": 1.0,
+      "high_geometric_visibility_fraction": 1.0,
+      "high_render_seconds": 8.551,
+      "total_seconds": 12.015,
+      "annotation_status": "latent expected text for OCRdiagnostics only; not human-certified legibility"
+    }
+  ],
+  "scope": "Same v04 train scenes freshly rerasterized at3x, no OCRscores/learning, not real-photo validation.",
+  "renderer_sha256": "7c816c2908ff807643ff15b797bff4d87f0ef12ca2b9c6f0f86337e603f2b7af",
+  "code_sha256": "c2f19c5d10ad2f38377d87edca65039205689d46ff066795796eb5f6e8d52b2e",
+  "background_limit": "Procedural random background grain is regenerated at the new pixel grid with same seed. Worldgeometry/material/source text and normalized background gradient remain; random per-pixel grain and fixed-pixel shadow blur are not scale-identical physical optics.",
+  "all_native_byte_identity": true,
+  "all_camera_projection_checks_passed": true
+}

@@ -1,0 +1,38 @@
+{
+  "source": "JaidedAI/EasyOCR official repository and release v1.3",
+  "model": {
+    "filename": "english_g2.pth",
+    "model_script": "english",
+    "url": "https://github.com/JaidedAI/EasyOCR/releases/download/v1.3/english_g2.zip",
+    "md5sum": "5864788e1821be9e454ec108d61b887d",
+    "symbols": "0123456789!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~ €",
+    "characters": "0123456789!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~ €ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz"
+  },
+  "fetched_utc": "2026-11-29T22:48:35Z",
+  "files": {
+    "config.py": {
+      "bytes": 91824,
+      "sha256": "9c36d6c674fe32b05bda27192211ff6b63bf22f00b8439d40d33b35e3e2c1f8d"
+    },
+    "english_g2.pth": {
+      "bytes": 15143997,
+      "sha256": "e2272681d9d67a04e2dff396b6e95077bc19001f8f6d3593c307b9852e1c29e8"
+    },
+    "english_g2.zip": {
+      "bytes": 14040947,
+      "sha256": "1b5eaebf1c062de6205560c97ffcfa8dc0e6f413c340e8adc5cfc57e159f61ff"
+    },
+    "LICENSE": {
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "modules.py": {
+      "bytes": 10821,
+      "sha256": "6e22171d7b63ca993a4db4070c0e1b69498e700f4eb0cab5ae290115e7b55a4d"
+    },
+    "vgg_model.py": {
+      "bytes": 1364,
+      "sha256": "946c718a6a907a1c5ff26750fd5b29ad5a3b7eb850253d94a3cbd7e11ffbb137"
+    }
+  }
+}

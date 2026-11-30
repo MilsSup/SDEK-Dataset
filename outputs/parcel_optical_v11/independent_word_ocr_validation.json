@@ -1,0 +1,100 @@
+{
+  "status": "PASS",
+  "scope": "Independent validation of final post-hoc oracle-word optical diagnostic; not real localization or training benefit.",
+  "jobs_checked": 120,
+  "families": 30,
+  "raw_and_input_hashes_verified": true,
+  "same_fixed_model_and_preprocessing_verified": true,
+  "exact_source_font_bbox_margin8_reconstructed": true,
+  "all_four_condition_crops_identical_in_coordinates": true,
+  "all_crop_pixels_and_preprocessing_readback_equal": true,
+  "plaintext_expected_not_in_ocr_jobs": true,
+  "field_summary": [
+    {
+      "condition": "word_source",
+      "n": 30,
+      "correct": 30,
+      "edits": 0,
+      "reference_characters": 160,
+      "exact_match": 1.0,
+      "micro_cer": 0.0,
+      "additional_independent_macro_cer": 0.0
+    },
+    {
+      "condition": "word_native_mesh",
+      "n": 30,
+      "correct": 7,
+      "edits": 87,
+      "reference_characters": 160,
+      "exact_match": 0.23333333333333334,
+      "micro_cer": 0.54375,
+      "additional_independent_macro_cer": 0.5523015873015873
+    },
+    {
+      "condition": "word_upsampled_mesh",
+      "n": 30,
+      "correct": 7,
+      "edits": 90,
+      "reference_characters": 160,
+      "exact_match": 0.23333333333333334,
+      "micro_cer": 0.5625,
+      "additional_independent_macro_cer": 0.5698412698412698
+    },
+    {
+      "condition": "word_high_mesh",
+      "n": 30,
+      "correct": 25,
+      "edits": 6,
+      "reference_characters": 160,
+      "exact_match": 0.8333333333333334,
+      "micro_cer": 0.0375,
+      "additional_independent_macro_cer": 0.03333333333333333
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "comparison": "word_high_mesh - word_native_mesh",
+      "both_correct": 7,
+      "corrected": 18,
+      "regressed": 0,
+      "both_wrong": 5,
+      "exact_match_difference": 0.6,
+      "paired_bootstrap_percentile95": [
+        0.43333333333333335,
+        0.7666666666666667
+      ]
+    },
+    {
+      "comparison": "word_high_mesh - word_upsampled_mesh",
+      "both_correct": 6,
+      "corrected": 19,
+      "regressed": 1,
+      "both_wrong": 4,
+      "exact_match_difference": 0.6,
+      "paired_bootstrap_percentile95": [
+        0.4,
+        0.8
+      ]
+    },
+    {
+      "comparison": "word_high_mesh - highfield_mesh",
+      "both_correct": 11,
+      "corrected": 14,
+      "regressed": 0,
+      "both_wrong": 5,
+      "exact_match_difference": 0.4666666666666667,
+      "paired_bootstrap_percentile95": [
+        0.3,
+        0.6333333333333333
+      ]
+    }
+  ],
+  "metrics_sha256": "6bee4b599e5f4a7df4922650ab5a8a71c8215a5df190a0dd57a6fbeaa0e39ce7",
+  "raw_results_sha256": "18461b794f5091e2e3dfe936da7aa09a3bc343f1903001e7f909a084288ae1dc",
+  "limits": [
+    "Post-hoc control on the same30 synthetic training cases; no independent heldout or real-photo inference/training test.",
+    "Word box depends on expected synthetic text/font, and its extent/width carries oracle geometry information. No plaintext answer was sent to OCR; the full pipeline is not GT-free.",
+    "High/native comparison shares the same oracle ROI coordinates and fixed OCR model; this isolates machine recoverability within the specified branch, not human-readable certification.",
+    "Only six city values and one fixed OCR engine. These rates do not establish recognition of arbitrary shipping names/IDs."
+  ]
+}

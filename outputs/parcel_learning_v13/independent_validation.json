@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "result_sha256": "1676662085b1af53b52a0546b1dd3229789671bccaaed9fe68100421f92911c5",
+  "independent_code_sha256": "7276f69f971d5a9d09aefae95989ac83ef206a2af21334bc09ee6d9e3695e112",
+  "curve_prediction_rows_checked": 850,
+  "ff_prediction_rows_checked": 250,
+  "curve_checkpoints_checked": 93,
+  "ff_checkpoints_checked": 21,
+  "split_units": 24,
+  "confirmed_synthetic_benefits": [
+    "zero_shot_ocr",
+    "zero_shot_fullframe_e2e"
+  ]
+}

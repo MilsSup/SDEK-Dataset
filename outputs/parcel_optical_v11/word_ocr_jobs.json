@@ -1,0 +1,1206 @@
+{
+  "protocol_sha256": "5fa6ec81252cbffd4f7085e52bcbd9e9853692b7a757b1003c830ac3e16077b3",
+  "word_roi_manifest_sha256": "a3327043a0d350a8dd946082b95ba2db3e714566cd92b7036df1fbf64959a35d",
+  "jobs": [
+    {
+      "id": "train_t00_s11_e000_word_source",
+      "family": "train_t00_s11_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t00_s11_e000_word_source.png",
+      "sha256": "9bccab4eb60d5d5553aab62e8cc10f431edc5147066884047ccd69cfbb71268e",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t00_s11_e000_word_native_mesh",
+      "family": "train_t00_s11_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t00_s11_e000_word_native_mesh.png",
+      "sha256": "7c6e59887605f7ac7a884d1e0cc56deb3c8759a516398a2dc7c3eb47227ede68",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t00_s11_e000_word_upsampled_mesh",
+      "family": "train_t00_s11_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t00_s11_e000_word_upsampled_mesh.png",
+      "sha256": "34ac1952d893074b00c06705907e3334c23cda34a75cd3921f7dab6ba981a900",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t00_s11_e000_word_high_mesh",
+      "family": "train_t00_s11_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t00_s11_e000_word_high_mesh.png",
+      "sha256": "ffd2ab272745b1085d0a41a5bea6cf913952e549a3eac28dee78d8276555d71e",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t05_s04_e000_word_source",
+      "family": "train_t05_s04_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t05_s04_e000_word_source.png",
+      "sha256": "40b7137e479515327871e3a6eafd8a72c087c7d2169d720f942dc5c377fd30a3",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t05_s04_e000_word_native_mesh",
+      "family": "train_t05_s04_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t05_s04_e000_word_native_mesh.png",
+      "sha256": "80921c25e2ea2729719f5984ec5f45303b81e86c324f781a7f366d3e43cc9876",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t05_s04_e000_word_upsampled_mesh",
+      "family": "train_t05_s04_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t05_s04_e000_word_upsampled_mesh.png",
+      "sha256": "9c477c189d1bb37cd21b7ecdf132f8142f73974202e61659a16f84203b91a507",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t05_s04_e000_word_high_mesh",
+      "family": "train_t05_s04_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t05_s04_e000_word_high_mesh.png",
+      "sha256": "54dd9a430a47b5ea790f80f5c2743528cf8459e953dac374c3a4af3a07d215c7",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t01_s14_e000_word_source",
+      "family": "train_t01_s14_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t01_s14_e000_word_source.png",
+      "sha256": "ea0453b8fa5f8ca71b0146277490c153673516fb417539ca30c0c3d3701e1b52",
+      "psm": 7,
+      "width": 223,
+      "height": 71
+    },
+    {
+      "id": "train_t01_s14_e000_word_native_mesh",
+      "family": "train_t01_s14_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t01_s14_e000_word_native_mesh.png",
+      "sha256": "8765f0b90c11468ac55bf802e5a6e1bf926e267c5316d45704798c1a0881b242",
+      "psm": 7,
+      "width": 223,
+      "height": 71
+    },
+    {
+      "id": "train_t01_s14_e000_word_upsampled_mesh",
+      "family": "train_t01_s14_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t01_s14_e000_word_upsampled_mesh.png",
+      "sha256": "9acf9f4a2a7fa046fb17fa66a841acae8d624477842d73482db2ce248056a8ca",
+      "psm": 7,
+      "width": 223,
+      "height": 71
+    },
+    {
+      "id": "train_t01_s14_e000_word_high_mesh",
+      "family": "train_t01_s14_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t01_s14_e000_word_high_mesh.png",
+      "sha256": "8ced7c44df17c492ea95eb2820309a0a86e1d9cd1f002c46a7721599d3a5e131",
+      "psm": 7,
+      "width": 223,
+      "height": 71
+    },
+    {
+      "id": "train_t04_s21_e000_word_source",
+      "family": "train_t04_s21_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t04_s21_e000_word_source.png",
+      "sha256": "ea0453b8fa5f8ca71b0146277490c153673516fb417539ca30c0c3d3701e1b52",
+      "psm": 7,
+      "width": 223,
+      "height": 71
+    },
+    {
+      "id": "train_t04_s21_e000_word_native_mesh",
+      "family": "train_t04_s21_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t04_s21_e000_word_native_mesh.png",
+      "sha256": "76fb2c79651896ae96e760e7bafa3a1e4bea093484c0a2af45793c9b8129ba1b",
+      "psm": 7,
+      "width": 223,
+      "height": 71
+    },
+    {
+      "id": "train_t04_s21_e000_word_upsampled_mesh",
+      "family": "train_t04_s21_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t04_s21_e000_word_upsampled_mesh.png",
+      "sha256": "9701e17d119f7482516713f3994a73cc5f69433055041cf09db8c410c5011cd1",
+      "psm": 7,
+      "width": 223,
+      "height": 71
+    },
+    {
+      "id": "train_t04_s21_e000_word_high_mesh",
+      "family": "train_t04_s21_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t04_s21_e000_word_high_mesh.png",
+      "sha256": "57edf16ee27d5a2fb897db258da36499d1a07581f094565034f3c7d99a6554aa",
+      "psm": 7,
+      "width": 223,
+      "height": 71
+    },
+    {
+      "id": "train_t05_s06_e000_word_source",
+      "family": "train_t05_s06_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t05_s06_e000_word_source.png",
+      "sha256": "8bd2f907041f06ea8926c53ea55f378a493c9f5db2e6c3fa02fa441ef20af204",
+      "psm": 7,
+      "width": 176,
+      "height": 71
+    },
+    {
+      "id": "train_t05_s06_e000_word_native_mesh",
+      "family": "train_t05_s06_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t05_s06_e000_word_native_mesh.png",
+      "sha256": "ab445e2f4dc1dd3e263d579f4b6ea6baf49ff19edfeb319338bd5a599425d3ea",
+      "psm": 7,
+      "width": 176,
+      "height": 71
+    },
+    {
+      "id": "train_t05_s06_e000_word_upsampled_mesh",
+      "family": "train_t05_s06_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t05_s06_e000_word_upsampled_mesh.png",
+      "sha256": "2006f4ec797e6035f2f88bfc6a1c05989ba266bcbe37c94c65ab75a327176b3c",
+      "psm": 7,
+      "width": 176,
+      "height": 71
+    },
+    {
+      "id": "train_t05_s06_e000_word_high_mesh",
+      "family": "train_t05_s06_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t05_s06_e000_word_high_mesh.png",
+      "sha256": "32c57f8e11abe43ba5947c0ea5799b5a2f555b9ac592a90b6f37709600bab43e",
+      "psm": 7,
+      "width": 176,
+      "height": 71
+    },
+    {
+      "id": "train_t04_s14_e000_word_source",
+      "family": "train_t04_s14_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t04_s14_e000_word_source.png",
+      "sha256": "561a72571cb9fd6af551076143a93023838c0ddffd2cf57c8b2a06c11702c3fc",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t04_s14_e000_word_native_mesh",
+      "family": "train_t04_s14_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t04_s14_e000_word_native_mesh.png",
+      "sha256": "3e74e79f8e1c7b0b8e3089abcfe881dc52b1e102eca555f4b784dcfae30a2aef",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t04_s14_e000_word_upsampled_mesh",
+      "family": "train_t04_s14_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t04_s14_e000_word_upsampled_mesh.png",
+      "sha256": "4b5b88a8bdbb36fa2407bcec7d922107bd36411754159eb6be3a009966628f25",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t04_s14_e000_word_high_mesh",
+      "family": "train_t04_s14_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t04_s14_e000_word_high_mesh.png",
+      "sha256": "cbd50346c91a2b24eb48512ae6fa75ace90ee41df13be49f4aecd49f4b3069d0",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t02_s14_e000_word_source",
+      "family": "train_t02_s14_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t02_s14_e000_word_source.png",
+      "sha256": "a378291f28ffa4b67e98ded1c1971db6239fa5a4b214b87d9f027b7637e4fde5",
+      "psm": 7,
+      "width": 255,
+      "height": 71
+    },
+    {
+      "id": "train_t02_s14_e000_word_native_mesh",
+      "family": "train_t02_s14_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t02_s14_e000_word_native_mesh.png",
+      "sha256": "8094258a057d2f51c6fa7bc1f4b5ddb769192ba307594b6a948768cbd3759d9d",
+      "psm": 7,
+      "width": 255,
+      "height": 71
+    },
+    {
+      "id": "train_t02_s14_e000_word_upsampled_mesh",
+      "family": "train_t02_s14_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t02_s14_e000_word_upsampled_mesh.png",
+      "sha256": "b4448e2610fb671b0555ba1e0b5b590e5013f8272c84285799559a96672990d7",
+      "psm": 7,
+      "width": 255,
+      "height": 71
+    },
+    {
+      "id": "train_t02_s14_e000_word_high_mesh",
+      "family": "train_t02_s14_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t02_s14_e000_word_high_mesh.png",
+      "sha256": "9b601ebabd38af144785fe2da57fb28b81d2058375d8a897fb050122e5070d0c",
+      "psm": 7,
+      "width": 255,
+      "height": 71
+    },
+    {
+      "id": "train_t02_s15_e000_word_source",
+      "family": "train_t02_s15_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t02_s15_e000_word_source.png",
+      "sha256": "561a72571cb9fd6af551076143a93023838c0ddffd2cf57c8b2a06c11702c3fc",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t02_s15_e000_word_native_mesh",
+      "family": "train_t02_s15_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t02_s15_e000_word_native_mesh.png",
+      "sha256": "2b04c33eb2c3f34739bd4da6d83075fc4cefd1d156b68fb4dd60938bf82e293f",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t02_s15_e000_word_upsampled_mesh",
+      "family": "train_t02_s15_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t02_s15_e000_word_upsampled_mesh.png",
+      "sha256": "34485f5dceedc670bde9a57c931b09b6bfd52a5eaa91cdea7b42cecd30163c40",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t02_s15_e000_word_high_mesh",
+      "family": "train_t02_s15_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t02_s15_e000_word_high_mesh.png",
+      "sha256": "981ff5ac92999d88801c4609b6d5ba167cfe77d3d8d7cade52292bf80207810b",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t05_s20_e000_word_source",
+      "family": "train_t05_s20_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t05_s20_e000_word_source.png",
+      "sha256": "40b7137e479515327871e3a6eafd8a72c087c7d2169d720f942dc5c377fd30a3",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t05_s20_e000_word_native_mesh",
+      "family": "train_t05_s20_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t05_s20_e000_word_native_mesh.png",
+      "sha256": "dcae6ed2180ea7aa887f9fc94967c48a85790e7cfddb4172c900217b544729dd",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t05_s20_e000_word_upsampled_mesh",
+      "family": "train_t05_s20_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t05_s20_e000_word_upsampled_mesh.png",
+      "sha256": "5af2738017067e6ea8b0643d78a169369102d3c8ee53f27b21af37819a693488",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t05_s20_e000_word_high_mesh",
+      "family": "train_t05_s20_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t05_s20_e000_word_high_mesh.png",
+      "sha256": "1570df31a9754da107dbc00539cf728d8b9503a7e17ad5bc49f914f324529404",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t07_s15_e000_word_source",
+      "family": "train_t07_s15_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t07_s15_e000_word_source.png",
+      "sha256": "8bd2f907041f06ea8926c53ea55f378a493c9f5db2e6c3fa02fa441ef20af204",
+      "psm": 7,
+      "width": 176,
+      "height": 71
+    },
+    {
+      "id": "train_t07_s15_e000_word_native_mesh",
+      "family": "train_t07_s15_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t07_s15_e000_word_native_mesh.png",
+      "sha256": "35a5646bdb425288362c91d5469e9bfd0345e78a4f72c4505c21207f90be6f91",
+      "psm": 7,
+      "width": 176,
+      "height": 71
+    },
+    {
+      "id": "train_t07_s15_e000_word_upsampled_mesh",
+      "family": "train_t07_s15_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t07_s15_e000_word_upsampled_mesh.png",
+      "sha256": "8cdb968ce3ca4e4d4049988ca5d727e1176fa2e389a45c62c6847edf3849662f",
+      "psm": 7,
+      "width": 176,
+      "height": 71
+    },
+    {
+      "id": "train_t07_s15_e000_word_high_mesh",
+      "family": "train_t07_s15_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t07_s15_e000_word_high_mesh.png",
+      "sha256": "88062f86a06820a1a1e673aabe9b65cf0ce4f38f35553e673e5388a2c8774a37",
+      "psm": 7,
+      "width": 176,
+      "height": 71
+    },
+    {
+      "id": "train_t06_s08_e000_word_source",
+      "family": "train_t06_s08_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t06_s08_e000_word_source.png",
+      "sha256": "8bd2f907041f06ea8926c53ea55f378a493c9f5db2e6c3fa02fa441ef20af204",
+      "psm": 7,
+      "width": 176,
+      "height": 71
+    },
+    {
+      "id": "train_t06_s08_e000_word_native_mesh",
+      "family": "train_t06_s08_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t06_s08_e000_word_native_mesh.png",
+      "sha256": "7f8d5fb4bf1a95b739d8786d95046162e2ba8577bba52685b6464fcfd37e2c44",
+      "psm": 7,
+      "width": 176,
+      "height": 71
+    },
+    {
+      "id": "train_t06_s08_e000_word_upsampled_mesh",
+      "family": "train_t06_s08_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t06_s08_e000_word_upsampled_mesh.png",
+      "sha256": "384d822ed3f1570dafc99f7911e9cb6bc0fbb3644c1950b39cb9eca6328fb2ce",
+      "psm": 7,
+      "width": 176,
+      "height": 71
+    },
+    {
+      "id": "train_t06_s08_e000_word_high_mesh",
+      "family": "train_t06_s08_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t06_s08_e000_word_high_mesh.png",
+      "sha256": "59af1df1ab8a8bd74775a2df0adaa9c3e3b5042096dccd17049d7a7274ce0638",
+      "psm": 7,
+      "width": 176,
+      "height": 71
+    },
+    {
+      "id": "train_t04_s03_e000_word_source",
+      "family": "train_t04_s03_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t04_s03_e000_word_source.png",
+      "sha256": "40b7137e479515327871e3a6eafd8a72c087c7d2169d720f942dc5c377fd30a3",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t04_s03_e000_word_native_mesh",
+      "family": "train_t04_s03_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t04_s03_e000_word_native_mesh.png",
+      "sha256": "7e3094ef689717c96858824af2d3b21d470803e6a47d4b62d5e0056bc471feff",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t04_s03_e000_word_upsampled_mesh",
+      "family": "train_t04_s03_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t04_s03_e000_word_upsampled_mesh.png",
+      "sha256": "5d54499c7b3ee3f220ed888d6044433a08659fd26b7ab1016702b38c8481d578",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t04_s03_e000_word_high_mesh",
+      "family": "train_t04_s03_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t04_s03_e000_word_high_mesh.png",
+      "sha256": "2b4caf26fc4f39f50a0332173d49cd109ea2bae6696bbd7373310fa00a6a454d",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t00_s13_e000_word_source",
+      "family": "train_t00_s13_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t00_s13_e000_word_source.png",
+      "sha256": "9bccab4eb60d5d5553aab62e8cc10f431edc5147066884047ccd69cfbb71268e",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t00_s13_e000_word_native_mesh",
+      "family": "train_t00_s13_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t00_s13_e000_word_native_mesh.png",
+      "sha256": "2a1ffe756d891620c1351162b6d72e4c83f9659c9f4d88eab968ced54ff3fa24",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t00_s13_e000_word_upsampled_mesh",
+      "family": "train_t00_s13_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t00_s13_e000_word_upsampled_mesh.png",
+      "sha256": "b8f0b81d532d408ba21d436dc312faabde2a6ec489d883fe6ac14e3e61345472",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t00_s13_e000_word_high_mesh",
+      "family": "train_t00_s13_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t00_s13_e000_word_high_mesh.png",
+      "sha256": "66f753cc1e12fb811cbed642c72388406ad452aed9dc23ca1f356c66542f47ca",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s11_e000_word_source",
+      "family": "train_t03_s11_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s11_e000_word_source.png",
+      "sha256": "40b7137e479515327871e3a6eafd8a72c087c7d2169d720f942dc5c377fd30a3",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s11_e000_word_native_mesh",
+      "family": "train_t03_s11_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s11_e000_word_native_mesh.png",
+      "sha256": "929129dc6e7dd89648274df4f8a6c506439e41d3f24102285bba6b718d16df56",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s11_e000_word_upsampled_mesh",
+      "family": "train_t03_s11_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s11_e000_word_upsampled_mesh.png",
+      "sha256": "9a15c3c5e44169d97e450e803788ba9a154118554cf3e10e472f938eba99341d",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s11_e000_word_high_mesh",
+      "family": "train_t03_s11_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s11_e000_word_high_mesh.png",
+      "sha256": "42dc6a9cc6df74cf023c3086c9bb36d61b2492d74f476361be3cc5e160e79e21",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t00_s19_e000_word_source",
+      "family": "train_t00_s19_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t00_s19_e000_word_source.png",
+      "sha256": "8bd2f907041f06ea8926c53ea55f378a493c9f5db2e6c3fa02fa441ef20af204",
+      "psm": 7,
+      "width": 176,
+      "height": 71
+    },
+    {
+      "id": "train_t00_s19_e000_word_native_mesh",
+      "family": "train_t00_s19_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t00_s19_e000_word_native_mesh.png",
+      "sha256": "411f5718b2946d59203e7fd300859efe20e33da752020ad82c06ae0361d819be",
+      "psm": 7,
+      "width": 176,
+      "height": 71
+    },
+    {
+      "id": "train_t00_s19_e000_word_upsampled_mesh",
+      "family": "train_t00_s19_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t00_s19_e000_word_upsampled_mesh.png",
+      "sha256": "d93c9646141a5881192c4e087ebd4e89dffa674a0a1ccbfd3be2a6664810ec70",
+      "psm": 7,
+      "width": 176,
+      "height": 71
+    },
+    {
+      "id": "train_t00_s19_e000_word_high_mesh",
+      "family": "train_t00_s19_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t00_s19_e000_word_high_mesh.png",
+      "sha256": "b75ddf4dec49335833cd5c4eb26d83dfe49d4f90d95db185e9ed5f880bfcb018",
+      "psm": 7,
+      "width": 176,
+      "height": 71
+    },
+    {
+      "id": "train_t04_s17_e000_word_source",
+      "family": "train_t04_s17_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t04_s17_e000_word_source.png",
+      "sha256": "9bccab4eb60d5d5553aab62e8cc10f431edc5147066884047ccd69cfbb71268e",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t04_s17_e000_word_native_mesh",
+      "family": "train_t04_s17_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t04_s17_e000_word_native_mesh.png",
+      "sha256": "e1a50d1da44d56f9e139f25bea4ab4fc30b2dc612b52f260dd0a05ed1211e5c3",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t04_s17_e000_word_upsampled_mesh",
+      "family": "train_t04_s17_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t04_s17_e000_word_upsampled_mesh.png",
+      "sha256": "3024325702b34b2eaf81820c22d32502e3343731b9a1fa0f5c5d96c1f2c324de",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t04_s17_e000_word_high_mesh",
+      "family": "train_t04_s17_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t04_s17_e000_word_high_mesh.png",
+      "sha256": "71eae0cabf32840c6a965fe0c69f4c7b4aa725bf55de4008548c768bab0e5cf1",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s00_e000_word_source",
+      "family": "train_t03_s00_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s00_e000_word_source.png",
+      "sha256": "561a72571cb9fd6af551076143a93023838c0ddffd2cf57c8b2a06c11702c3fc",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s00_e000_word_native_mesh",
+      "family": "train_t03_s00_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s00_e000_word_native_mesh.png",
+      "sha256": "5b8c5def8a83b77db9f18dd2ffa92ce4c97258cb6b1a28b6b0d7c1e6b0382dc8",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s00_e000_word_upsampled_mesh",
+      "family": "train_t03_s00_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s00_e000_word_upsampled_mesh.png",
+      "sha256": "7c05cd83808756615c4bf80e1cee68a3a0bd45f5bd1736bf08701c273b90c7ad",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s00_e000_word_high_mesh",
+      "family": "train_t03_s00_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s00_e000_word_high_mesh.png",
+      "sha256": "3cff49bc6b1c185de78b0e8ba9deeff30d1d48992f18935d22b9b0e6d1a812b4",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t04_s12_e000_word_source",
+      "family": "train_t04_s12_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t04_s12_e000_word_source.png",
+      "sha256": "9bccab4eb60d5d5553aab62e8cc10f431edc5147066884047ccd69cfbb71268e",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t04_s12_e000_word_native_mesh",
+      "family": "train_t04_s12_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t04_s12_e000_word_native_mesh.png",
+      "sha256": "08107bd857b9ca85c0acd69030e88218ed2224c098f486a42a76f4ccea0708d2",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t04_s12_e000_word_upsampled_mesh",
+      "family": "train_t04_s12_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t04_s12_e000_word_upsampled_mesh.png",
+      "sha256": "ad33d101c401b824a69b98d887132c5a71a0d008e7bc5b3c78032969a96eec43",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t04_s12_e000_word_high_mesh",
+      "family": "train_t04_s12_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t04_s12_e000_word_high_mesh.png",
+      "sha256": "b4002596770b044acb294f538cb8c8b5228dcb9b221300d77964486dadb32852",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s10_e000_word_source",
+      "family": "train_t03_s10_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s10_e000_word_source.png",
+      "sha256": "561a72571cb9fd6af551076143a93023838c0ddffd2cf57c8b2a06c11702c3fc",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s10_e000_word_native_mesh",
+      "family": "train_t03_s10_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s10_e000_word_native_mesh.png",
+      "sha256": "b64caa0b9ca96134505ba25d8de3348c4c0ef38ba226b6c9d6004b8b70c52e2a",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s10_e000_word_upsampled_mesh",
+      "family": "train_t03_s10_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s10_e000_word_upsampled_mesh.png",
+      "sha256": "7c1519e2674ab3ca6e156b6d704f1c747de13f94f408c2d797abf378262163b0",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s10_e000_word_high_mesh",
+      "family": "train_t03_s10_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s10_e000_word_high_mesh.png",
+      "sha256": "7b866b80644de7b792f51043528bd4473a3a34fed27a4801015100427a9b551c",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t00_s15_e000_word_source",
+      "family": "train_t00_s15_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t00_s15_e000_word_source.png",
+      "sha256": "ea0453b8fa5f8ca71b0146277490c153673516fb417539ca30c0c3d3701e1b52",
+      "psm": 7,
+      "width": 223,
+      "height": 71
+    },
+    {
+      "id": "train_t00_s15_e000_word_native_mesh",
+      "family": "train_t00_s15_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t00_s15_e000_word_native_mesh.png",
+      "sha256": "8a606b2cd13b70c20f143ee6a90885a1dc04046580f70544c971b602ac2e8f3b",
+      "psm": 7,
+      "width": 223,
+      "height": 71
+    },
+    {
+      "id": "train_t00_s15_e000_word_upsampled_mesh",
+      "family": "train_t00_s15_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t00_s15_e000_word_upsampled_mesh.png",
+      "sha256": "2356b7b36a56e2a85736c9f8d4fcc2da9cf119b0fc63b913999f1d1952b8282a",
+      "psm": 7,
+      "width": 223,
+      "height": 71
+    },
+    {
+      "id": "train_t00_s15_e000_word_high_mesh",
+      "family": "train_t00_s15_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t00_s15_e000_word_high_mesh.png",
+      "sha256": "cc41661f5f69aab36491a956d9b3dc89a74e92ef57a694ba2dfc1bfdc1b0fb9d",
+      "psm": 7,
+      "width": 223,
+      "height": 71
+    },
+    {
+      "id": "train_t07_s05_e000_word_source",
+      "family": "train_t07_s05_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t07_s05_e000_word_source.png",
+      "sha256": "9bccab4eb60d5d5553aab62e8cc10f431edc5147066884047ccd69cfbb71268e",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t07_s05_e000_word_native_mesh",
+      "family": "train_t07_s05_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t07_s05_e000_word_native_mesh.png",
+      "sha256": "f7e524bbcc9504722e38cb44107601985903ec27f3698be5f2e87c60c9634dd5",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t07_s05_e000_word_upsampled_mesh",
+      "family": "train_t07_s05_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t07_s05_e000_word_upsampled_mesh.png",
+      "sha256": "62aa036f610ff63b223cae0f81137b52f8aca6ebc911776d5c3e8748b51d1a1a",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t07_s05_e000_word_high_mesh",
+      "family": "train_t07_s05_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t07_s05_e000_word_high_mesh.png",
+      "sha256": "b196e8cba4f1c3d764477946b2e63259f3ca848f5a4542a4e93d52f90622b9e4",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t02_s12_e000_word_source",
+      "family": "train_t02_s12_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t02_s12_e000_word_source.png",
+      "sha256": "8bd2f907041f06ea8926c53ea55f378a493c9f5db2e6c3fa02fa441ef20af204",
+      "psm": 7,
+      "width": 176,
+      "height": 71
+    },
+    {
+      "id": "train_t02_s12_e000_word_native_mesh",
+      "family": "train_t02_s12_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t02_s12_e000_word_native_mesh.png",
+      "sha256": "f01828627c7bb8cd414c56124fad55996ac8498ce63403bda52af412a30ad21b",
+      "psm": 7,
+      "width": 176,
+      "height": 71
+    },
+    {
+      "id": "train_t02_s12_e000_word_upsampled_mesh",
+      "family": "train_t02_s12_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t02_s12_e000_word_upsampled_mesh.png",
+      "sha256": "c73536fdd786798bcc85d374e5496a2882b3f693abb3e1dd0fcd0f2e39f21def",
+      "psm": 7,
+      "width": 176,
+      "height": 71
+    },
+    {
+      "id": "train_t02_s12_e000_word_high_mesh",
+      "family": "train_t02_s12_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t02_s12_e000_word_high_mesh.png",
+      "sha256": "7fe8c6a65a7ff1c88d9922901677d6675ab4997471ac5b473446ad4d653902bd",
+      "psm": 7,
+      "width": 176,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s19_e000_word_source",
+      "family": "train_t03_s19_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s19_e000_word_source.png",
+      "sha256": "40b7137e479515327871e3a6eafd8a72c087c7d2169d720f942dc5c377fd30a3",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s19_e000_word_native_mesh",
+      "family": "train_t03_s19_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s19_e000_word_native_mesh.png",
+      "sha256": "4a8b4bcc477b5ca4bc6190f0e1f8622754c2c69365f128a8be1e259749ed67f7",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s19_e000_word_upsampled_mesh",
+      "family": "train_t03_s19_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s19_e000_word_upsampled_mesh.png",
+      "sha256": "eb9f5175948b6be6fcb7c3c8df057778e2f6d8a0875ca7a13e52fa5b7d838b75",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s19_e000_word_high_mesh",
+      "family": "train_t03_s19_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s19_e000_word_high_mesh.png",
+      "sha256": "11b1d725a2c3f52ebe2402ee5e8ad9837dbedbd813d506993556e45dbe4c6663",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t01_s00_e000_word_source",
+      "family": "train_t01_s00_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t01_s00_e000_word_source.png",
+      "sha256": "561a72571cb9fd6af551076143a93023838c0ddffd2cf57c8b2a06c11702c3fc",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t01_s00_e000_word_native_mesh",
+      "family": "train_t01_s00_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t01_s00_e000_word_native_mesh.png",
+      "sha256": "d7b8e9dabbbc2cabff6f3cac7e811830956ddf2bb3f02601fa1ca70b03f3c612",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t01_s00_e000_word_upsampled_mesh",
+      "family": "train_t01_s00_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t01_s00_e000_word_upsampled_mesh.png",
+      "sha256": "619cccb3f76f3333d3da661fd113b8e723dfaf3689f0dc2bdb736ef4d09a5886",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t01_s00_e000_word_high_mesh",
+      "family": "train_t01_s00_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t01_s00_e000_word_high_mesh.png",
+      "sha256": "fc3ca3d489e94c977746dd0b2e308e34b5cf44fbe1b7e233bae79e79147ab3eb",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s05_e000_word_source",
+      "family": "train_t03_s05_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s05_e000_word_source.png",
+      "sha256": "561a72571cb9fd6af551076143a93023838c0ddffd2cf57c8b2a06c11702c3fc",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s05_e000_word_native_mesh",
+      "family": "train_t03_s05_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s05_e000_word_native_mesh.png",
+      "sha256": "7797ce4895772b64810676911202d2347cc706679bfdae287a7664849e7aae69",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s05_e000_word_upsampled_mesh",
+      "family": "train_t03_s05_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s05_e000_word_upsampled_mesh.png",
+      "sha256": "8fb1e18f19d1a2346d4fdf0afe4595b8253147e87b8329926db44a19dc175b69",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s05_e000_word_high_mesh",
+      "family": "train_t03_s05_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s05_e000_word_high_mesh.png",
+      "sha256": "d501a01401e8e621a34fe9d60aa0e691777ee3cae72a79f1b582fe30b01e1f5e",
+      "psm": 7,
+      "width": 203,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s14_e000_word_source",
+      "family": "train_t03_s14_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s14_e000_word_source.png",
+      "sha256": "40b7137e479515327871e3a6eafd8a72c087c7d2169d720f942dc5c377fd30a3",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s14_e000_word_native_mesh",
+      "family": "train_t03_s14_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s14_e000_word_native_mesh.png",
+      "sha256": "e6ab337954716062bc48d707d6d052e1cf95472e23a8a55b022a6d67de22a560",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s14_e000_word_upsampled_mesh",
+      "family": "train_t03_s14_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s14_e000_word_upsampled_mesh.png",
+      "sha256": "fbd5a8ee645a88ae4195be72f17ec0302203db08d77d6b8946e0e8f05ade0f8d",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t03_s14_e000_word_high_mesh",
+      "family": "train_t03_s14_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t03_s14_e000_word_high_mesh.png",
+      "sha256": "4525545c20fa88ebc717723beba918521f8c4c34107ef85bd358266255031df4",
+      "psm": 7,
+      "width": 205,
+      "height": 71
+    },
+    {
+      "id": "train_t01_s12_e000_word_source",
+      "family": "train_t01_s12_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t01_s12_e000_word_source.png",
+      "sha256": "ea0453b8fa5f8ca71b0146277490c153673516fb417539ca30c0c3d3701e1b52",
+      "psm": 7,
+      "width": 223,
+      "height": 71
+    },
+    {
+      "id": "train_t01_s12_e000_word_native_mesh",
+      "family": "train_t01_s12_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t01_s12_e000_word_native_mesh.png",
+      "sha256": "fe93e7ee13bcffe3f701d81659ed7f4974138f931baefcd7c009bb796a07096c",
+      "psm": 7,
+      "width": 223,
+      "height": 71
+    },
+    {
+      "id": "train_t01_s12_e000_word_upsampled_mesh",
+      "family": "train_t01_s12_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t01_s12_e000_word_upsampled_mesh.png",
+      "sha256": "6c068e3460bd84887437cd2cbcdcdd94ece3a7f6d282b037e22995f1bbd9ef57",
+      "psm": 7,
+      "width": 223,
+      "height": 71
+    },
+    {
+      "id": "train_t01_s12_e000_word_high_mesh",
+      "family": "train_t01_s12_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t01_s12_e000_word_high_mesh.png",
+      "sha256": "ba5a90e405bfb96e5b03ab1abc1c38209fafca9147e3a1541d1c0bc6d936931d",
+      "psm": 7,
+      "width": 223,
+      "height": 71
+    },
+    {
+      "id": "train_t00_s10_e000_word_source",
+      "family": "train_t00_s10_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t00_s10_e000_word_source.png",
+      "sha256": "ea0453b8fa5f8ca71b0146277490c153673516fb417539ca30c0c3d3701e1b52",
+      "psm": 7,
+      "width": 223,
+      "height": 71
+    },
+    {
+      "id": "train_t00_s10_e000_word_native_mesh",
+      "family": "train_t00_s10_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t00_s10_e000_word_native_mesh.png",
+      "sha256": "04086df72f338c3c518ab90f52fac5ef63ff0f9d8fb29967d55fef4a4b664a41",
+      "psm": 7,
+      "width": 223,
+      "height": 71
+    },
+    {
+      "id": "train_t00_s10_e000_word_upsampled_mesh",
+      "family": "train_t00_s10_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t00_s10_e000_word_upsampled_mesh.png",
+      "sha256": "51f7d748c527ec8bb8dfe77c30f56e3c644ee8d08ab3e9194742efef438043ec",
+      "psm": 7,
+      "width": 223,
+      "height": 71
+    },
+    {
+      "id": "train_t00_s10_e000_word_high_mesh",
+      "family": "train_t00_s10_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t00_s10_e000_word_high_mesh.png",
+      "sha256": "9f9aaff5f961b8cb3b159eaf3f8cf52167e4c85d9ef44e49c00f69935fafcf0b",
+      "psm": 7,
+      "width": 223,
+      "height": 71
+    },
+    {
+      "id": "train_t05_s21_e000_word_source",
+      "family": "train_t05_s21_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t05_s21_e000_word_source.png",
+      "sha256": "9bccab4eb60d5d5553aab62e8cc10f431edc5147066884047ccd69cfbb71268e",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t05_s21_e000_word_native_mesh",
+      "family": "train_t05_s21_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t05_s21_e000_word_native_mesh.png",
+      "sha256": "4a4a14ba027a1e90aa2f7d908944c7ccc29c6ba2d2a573f14b4bb38d7e1d71dc",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t05_s21_e000_word_upsampled_mesh",
+      "family": "train_t05_s21_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t05_s21_e000_word_upsampled_mesh.png",
+      "sha256": "c48b3618046b9006f4cd4c0e440c26bc249851793fb31e6bd942a6aa4d34c4b6",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t05_s21_e000_word_high_mesh",
+      "family": "train_t05_s21_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t05_s21_e000_word_high_mesh.png",
+      "sha256": "784ad3b3ffe38a0bf69c759b872ee5ce9667862ebc786a4b2ac8ba8fa470b8f3",
+      "psm": 7,
+      "width": 235,
+      "height": 71
+    },
+    {
+      "id": "train_t06_s19_e000_word_source",
+      "family": "train_t06_s19_e000",
+      "condition": "word_source",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t06_s19_e000_word_source.png",
+      "sha256": "a378291f28ffa4b67e98ded1c1971db6239fa5a4b214b87d9f027b7637e4fde5",
+      "psm": 7,
+      "width": 255,
+      "height": 71
+    },
+    {
+      "id": "train_t06_s19_e000_word_native_mesh",
+      "family": "train_t06_s19_e000",
+      "condition": "word_native_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t06_s19_e000_word_native_mesh.png",
+      "sha256": "beaaace990635f8f0eb712b5eee63f00414530615fef3591ee8274405614422c",
+      "psm": 7,
+      "width": 255,
+      "height": 71
+    },
+    {
+      "id": "train_t06_s19_e000_word_upsampled_mesh",
+      "family": "train_t06_s19_e000",
+      "condition": "word_upsampled_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t06_s19_e000_word_upsampled_mesh.png",
+      "sha256": "3d3c18dc5a1fc6df48cb652c42bf437f011c390295593bcf3ce6cd6e9af15054",
+      "psm": 7,
+      "width": 255,
+      "height": 71
+    },
+    {
+      "id": "train_t06_s19_e000_word_high_mesh",
+      "family": "train_t06_s19_e000",
+      "condition": "word_high_mesh",
+      "image": "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\parcel_optical_v11\\word_ocr_inputs\\train_t06_s19_e000_word_high_mesh.png",
+      "sha256": "8c7a40597906da165ad4fa5c813893c4dc59a26fa36e23d5884ce6f94344359e",
+      "psm": 7,
+      "width": 255,
+      "height": 71
+    }
+  ]
+}

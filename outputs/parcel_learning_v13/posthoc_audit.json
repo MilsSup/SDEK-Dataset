@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "results_sha256": "1676662085b1af53b52a0546b1dd3229789671bccaaed9fe68100421f92911c5",
+  "protocol_sha256": "38fd3831892b44c2e5a18f53ff7d1b532fc8b2c92ea52839b96929af4da87d46",
+  "ci_and_rule_audit": {
+    "ci_recomputation_exact_match": true,
+    "tamper_rejection_verified": true,
+    "contrasts_verified": 10
+  },
+  "posthoc_first_4_digits_k0": {
+    "note": "Post-hoc exploratory check truncating predicted string to first 4 characters.",
+    "pretrained_group_mean": 0.9166666666666666,
+    "synthetic_only_group_mean": 0.9722222222222222,
+    "difference": 0.05555555555555555,
+    "paired_group_bootstrap_95": [
+      0.0,
+      0.15277777777777776
+    ]
+  },
+  "posthoc_fullframe_polygon_iou_0_50": {
+    "note": "Post-hoc strict convex-polygon IoU >= 0.50 on same full-frame predictions.",
+    "proposals_pretrained_ocr": 0.041666666666666664,
+    "synthetic_only_e2e": 0.06944444444444443,
+    "real_aug_e2e": 0.25,
+    "real_plus_synthetic_e2e": 0.16666666666666666
+  },
+  "synthetic_scope_audit": {
+    "ocr_eligible_crops": 278,
+    "ocr_real_string_collisions": 0,
+    "ocr_unknown_visibility_crops": 0,
+    "fullframe_scenes_total": 96,
+    "fullframe_scenes_with_real_string_collision": 2,
+    "fullframe_collision_ids": [
+      "ff_018",
+      "ff_075"
+    ],
+    "fullframe_scenes_from_unknown_visibility_crop": 18,
+    "note": "LocalizerNet trained on binary region presence without reading text labels; OCR evaluation used only the 278 filtered crops."
+  }
+}

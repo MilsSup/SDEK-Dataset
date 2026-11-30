@@ -1,0 +1,982 @@
+{
+  "frozen_utc": "2026-11-11T08:48:34.052136+00:00",
+  "selection_rule": "Exactly30 unique v04 train read_destination/match scene IDs, sorted by SHA256(sceneID), first30. No image readability, OCR output or previous per-image result used.",
+  "source_train_sha256": "a42d29d5e05cab67339f519f276860e2fa8947db86419dfb14fcc4bcecb73849",
+  "renderer_sha256": "7c816c2908ff807643ff15b797bff4d87f0ef12ca2b9c6f0f86337e603f2b7af",
+  "native_size": [
+    768,
+    640
+  ],
+  "rerender_size": [
+    2304,
+    1920
+  ],
+  "scale": 3,
+  "change": "Only pixel dimensions and focal length in pixels scale by3. Label texture/physical dimensions, lighting, meshes, and camera worldposition are preserved.",
+  "field_rectification": "Both existing-native and newly-rasterized high fields are oracle-warped to the same685x76 canonical source-field rectangle. It enlarges native samples and does not recover lost detail.",
+  "full_background_limit": "Procedural random background grain is regenerated at the new pixel grid with same seed. Worldgeometry/material/source text and normalized background gradient remain; random per-pixel grain and fixed-pixel shadow blur are not scale-identical physical optics.",
+  "selected": [
+    {
+      "family": "train_t00_s11_e000",
+      "rank_sha256": "000d639d0e105750617a4e7431dd845f78977f8ec5bcbee21e8f5497dc22c15d",
+      "expected": "САМАРА",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t00_s11_e000.json",
+      "scene_sha256": "8112231b37fad47dc5c3c48e32d7c33d31c7049e4c2e84833c351e177dbf0894",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t00_s11_e000_match.png",
+      "source_label_sha256": "e7afedf0ef71dcddf0ec18718667e1a3dff8df6fd88cc29d7b7860cb26816a5b",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/731020e89eaf0a01956b.png",
+      "originalfull_sha256": "f608e8ba462169ef2eac21bdcea7e7781f3b4195f9626f68de512b582a5588b8",
+      "field_quad_native": [
+        [
+          417.321,
+          474.317
+        ],
+        [
+          518.516,
+          439.702
+        ],
+        [
+          518.733,
+          452.397
+        ],
+        [
+          416.442,
+          486.837
+        ]
+      ],
+      "original_image_id": "731020e89eaf0a01956b",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t05_s04_e000",
+      "rank_sha256": "005936bd2868d602cd0c29f27c2b0f1d489b40406cc23cbfdc0577cdf6b93b5e",
+      "expected": "ПЕРМЬ",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t05_s04_e000.json",
+      "scene_sha256": "fc8b0d099f7dd1bfebffb7f5107ad4218bf2f8269c71f3922b91d78c185bd0b2",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t05_s04_e000_match.png",
+      "source_label_sha256": "b75c1a58382db95ffafc3337e340710dca302cd459f5d4cdf8c24cb5b3d7f7bf",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/723e73a3e37a1426ad98.png",
+      "originalfull_sha256": "4d7c759e7dd31efc6c37124014539b413ebd915e76d8134702d7edefe6186515",
+      "field_quad_native": [
+        [
+          383.303,
+          246.898
+        ],
+        [
+          366.227,
+          315.537
+        ],
+        [
+          354.713,
+          314.424
+        ],
+        [
+          372.509,
+          245.943
+        ]
+      ],
+      "original_image_id": "723e73a3e37a1426ad98",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t01_s14_e000",
+      "rank_sha256": "00cb5bca001ad2d5a3497f390e6d2049b6c91a565cd0582f1414f27d6d8baf36",
+      "expected": "КАЗАНЬ",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t01_s14_e000.json",
+      "scene_sha256": "34a7149e8112fe62680106e8fa2fdd3cc7d0214970c3f3729379694eb8f12daa",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t01_s14_e000_match.png",
+      "source_label_sha256": "24c219fd0e3db7e88a875e0f663a902835ae936f029cca744ec6d7225868d6e0",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/0d793cc2eb188517f890.png",
+      "originalfull_sha256": "84526933912939b2d77d1ebc9cebfec19650f7e46c81176d8490e920af7eb325",
+      "field_quad_native": [
+        [
+          418.148,
+          278.616
+        ],
+        [
+          336.395,
+          314.314
+        ],
+        [
+          329.73,
+          309.019
+        ],
+        [
+          411.256,
+          273.793
+        ]
+      ],
+      "original_image_id": "0d793cc2eb188517f890",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t04_s21_e000",
+      "rank_sha256": "0130efe03cb1c1b4075a316f846a0c225360d1e06546e15874707df8cd177658",
+      "expected": "КАЗАНЬ",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t04_s21_e000.json",
+      "scene_sha256": "d29060d46cc479eec20aa6b992f8461b1b1908cc909df6deb984993af6cb9216",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t04_s21_e000_match.png",
+      "source_label_sha256": "47a5e9f8aff99b21fe97b73c8d5eb921c35300d8e680fa4bd28b9f0275ce86c4",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/68829d772f549aaf7e2d.png",
+      "originalfull_sha256": "4091186c9b7dd6c9c3b5166422ab974de6cca7abb66046919bf594754a4419e4",
+      "field_quad_native": [
+        [
+          546.362,
+          338.582
+        ],
+        [
+          577.156,
+          422.131
+        ],
+        [
+          565.88,
+          420.773
+        ],
+        [
+          534.873,
+          337.472
+        ]
+      ],
+      "original_image_id": "68829d772f549aaf7e2d",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t05_s06_e000",
+      "rank_sha256": "0208492bc6a22db937cc89ce32b4ef366327cd3e87eaf4b123d267905751b1a8",
+      "expected": "ОМСК",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t05_s06_e000.json",
+      "scene_sha256": "225f9ce915c64e29c5898f28d49ab1d2fb38316dbb9b85554d388faf74f82903",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t05_s06_e000_match.png",
+      "source_label_sha256": "34b3b16ca717296d07e6ab63559a98c72fecb12a7055f51f866d665b7fb1b5b3",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/5cd88088e519abfa26bb.png",
+      "originalfull_sha256": "b9d3633c2fcd1f0d91bb794edfa843d89d5d755461acb48331e0120815efac94",
+      "field_quad_native": [
+        [
+          539.762,
+          342.697
+        ],
+        [
+          515.543,
+          436.315
+        ],
+        [
+          506.44,
+          439.079
+        ],
+        [
+          529.326,
+          345.307
+        ]
+      ],
+      "original_image_id": "5cd88088e519abfa26bb",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t04_s14_e000",
+      "rank_sha256": "03d3a9c9df0214334b59b01ff3341319e18b9aab06649d9c8f4546d87513efca",
+      "expected": "ТОМСК",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t04_s14_e000.json",
+      "scene_sha256": "1e2ff95aab105b5c7f1c42d2cca60085422dd4a7ea2428809527c051c638169c",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t04_s14_e000_match.png",
+      "source_label_sha256": "ac7693d3b135aabda7175ff84a731f55408f06628f02a24adef6fe403c59dc8f",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/c70d771344706c17084c.png",
+      "originalfull_sha256": "755e8368771de6cc5e41810578fc44c4d4e937a35ba8388d237a8bd328c19d55",
+      "field_quad_native": [
+        [
+          492.689,
+          224.568
+        ],
+        [
+          559.586,
+          259.286
+        ],
+        [
+          552.927,
+          262.897
+        ],
+        [
+          486.033,
+          227.84
+        ]
+      ],
+      "original_image_id": "c70d771344706c17084c",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t02_s14_e000",
+      "rank_sha256": "0464554842378718f8d7c49a16984ae535c33b0d0e7530ce5ae8c6b2e9d58dc5",
+      "expected": "БАРНАУЛ",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t02_s14_e000.json",
+      "scene_sha256": "db9b84a78232517f1abc8f8630b2eb24e149ac87c335b5ee4f393ff939d7bd5a",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t02_s14_e000_match.png",
+      "source_label_sha256": "a5bd578625afb97890997110f8e77813c9ed8edad5db795e5c496854c75079ff",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/f20ea634d654e5a25fc5.png",
+      "originalfull_sha256": "b5b26cf340fb8656e9b2e25dd6d2d31ffe08c2f1ced78514eaadfbba30c7c797",
+      "field_quad_native": [
+        [
+          625.374,
+          295.37
+        ],
+        [
+          611.708,
+          475.431
+        ],
+        [
+          592.067,
+          477.491
+        ],
+        [
+          604.602,
+          296.87
+        ]
+      ],
+      "original_image_id": "f20ea634d654e5a25fc5",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t02_s15_e000",
+      "rank_sha256": "04bbb112cc81d0a0c050e804a3495f699539dcfeaa1f9d41d8f821078133b3b6",
+      "expected": "ТОМСК",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t02_s15_e000.json",
+      "scene_sha256": "25bc4cb1494f62e111932ff8379b5f15a0923ab0bdea9a7777b2b51723025cfc",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t02_s15_e000_match.png",
+      "source_label_sha256": "828d7f86ed668a029af5101fa8ed8783b051510845fad114ede7a70948c555d4",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/dd7110e22c23a054b5d9.png",
+      "originalfull_sha256": "cf3ea94af3328ee07ae4a92db3e21a0cf441bb5130ebae7bee1433bbd21a9138",
+      "field_quad_native": [
+        [
+          233.119,
+          353.052
+        ],
+        [
+          304.944,
+          358.951
+        ],
+        [
+          305.139,
+          366.643
+        ],
+        [
+          233.459,
+          360.712
+        ]
+      ],
+      "original_image_id": "dd7110e22c23a054b5d9",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t05_s20_e000",
+      "rank_sha256": "04e20bb82a89799738a8fe711f4f26187f4ecd5d75af983a761b53f7e15c5b2a",
+      "expected": "ПЕРМЬ",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t05_s20_e000.json",
+      "scene_sha256": "22fec476aeb8119e6dad9db1cc920d48f85f9f83ba26d13a741f2dd234c47dc0",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t05_s20_e000_match.png",
+      "source_label_sha256": "8b4d2a6b3b8c831f53bade3ff0c2dfb8d0f7cad831043f1eeae4614f95856f2f",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/67522ad0ae1da8279858.png",
+      "originalfull_sha256": "4e68a2c56ce0f6c99d720540debc5ad1244c34d75910f0acc45ff782316dbbc4",
+      "field_quad_native": [
+        [
+          159.682,
+          296.14
+        ],
+        [
+          169.966,
+          451.207
+        ],
+        [
+          153.119,
+          449.839
+        ],
+        [
+          142.058,
+          295.154
+        ]
+      ],
+      "original_image_id": "67522ad0ae1da8279858",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t07_s15_e000",
+      "rank_sha256": "079a455657cd47f9627a2aa3230a78456cba48774fee78cf4d338e07d34f8160",
+      "expected": "ОМСК",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t07_s15_e000.json",
+      "scene_sha256": "12fc95f696f23651433d55c31a049164210a813e8fdb32d23c3e2af7c775b95c",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t07_s15_e000_match.png",
+      "source_label_sha256": "9941fdaaeb32f2afb75c891ff863a9796c92aeb44052d7e4615387628eee1097",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/77db56dda8cc255616de.png",
+      "originalfull_sha256": "50d7044d22fd0fca471f7ce0f99c47af2a6609ff16d4d1ba960c01ac3217271f",
+      "field_quad_native": [
+        [
+          453.467,
+          310.191
+        ],
+        [
+          637.492,
+          286.305
+        ],
+        [
+          635.494,
+          306.955
+        ],
+        [
+          450.708,
+          331.054
+        ]
+      ],
+      "original_image_id": "77db56dda8cc255616de",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t06_s08_e000",
+      "rank_sha256": "0971e0973c1fc68fe9f40cb1c9dea764b8be5214aadf985b2cc39426a16897de",
+      "expected": "ОМСК",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t06_s08_e000.json",
+      "scene_sha256": "da7da302ec5e904150e448b61fe6633672ea1b4edab521b89155398315aca0ca",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t06_s08_e000_match.png",
+      "source_label_sha256": "7bcf024ec5e5987a19a744e5c26fb66d4b07e25a919543f6a2e2cbcb51f9afec",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/ebd30a521ead76dac23a.png",
+      "originalfull_sha256": "fe8c20ed3aba7a42e1b332313dd4ba5eb51274d4fceba558ce0fa43e6aa3a18d",
+      "field_quad_native": [
+        [
+          342.595,
+          343.046
+        ],
+        [
+          344.64,
+          429.254
+        ],
+        [
+          336.092,
+          426.522
+        ],
+        [
+          333.406,
+          340.978
+        ]
+      ],
+      "original_image_id": "ebd30a521ead76dac23a",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t04_s03_e000",
+      "rank_sha256": "099f1a2d4f726e0907556c4b070264d9ee6b907def60fa9bad6ed8b9e9ecfd98",
+      "expected": "ПЕРМЬ",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t04_s03_e000.json",
+      "scene_sha256": "1b937c75d82429527060156fd5f1aad63740319d8881325aa6aebda4f7702c37",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t04_s03_e000_match.png",
+      "source_label_sha256": "f87e116b7cc3601d001555c519c51e588b03e07f8b5246294c0dce1a59242fcf",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/10155a626dde283a5b05.png",
+      "originalfull_sha256": "9348b6490f0d7e36d3179bba30408753a6df90532557af3c4e6d35b70c01e195",
+      "field_quad_native": [
+        [
+          440.734,
+          313.345
+        ],
+        [
+          510.993,
+          327.007
+        ],
+        [
+          510.828,
+          334.212
+        ],
+        [
+          440.532,
+          320.339
+        ]
+      ],
+      "original_image_id": "10155a626dde283a5b05",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t00_s13_e000",
+      "rank_sha256": "09e7e37febe432babcef0604511ad302a19d2e172cf5b576ff4134e2f65d2b78",
+      "expected": "САМАРА",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t00_s13_e000.json",
+      "scene_sha256": "59cdec5e2b4d533b1f357f99f9b7bab8aa23d50a391caac0ac0639bc98ee65cd",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t00_s13_e000_match.png",
+      "source_label_sha256": "38a4f4a96994be15510a4c7421b808a2aa5d277edc27a5748efcc121341ca6e1",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/4a575389e1db7b95dbba.png",
+      "originalfull_sha256": "d808ea72c49b8fbc5346ec4d89f9e36a4791854b5da18f36ad670679c262159d",
+      "field_quad_native": [
+        [
+          463.617,
+          353.295
+        ],
+        [
+          553.884,
+          359.646
+        ],
+        [
+          554.176,
+          368.44
+        ],
+        [
+          463.758,
+          362.345
+        ]
+      ],
+      "original_image_id": "4a575389e1db7b95dbba",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t03_s11_e000",
+      "rank_sha256": "0a045078866e3b43a368862a32389f239cfb3b5153e8f5cb917b1c8dfe913ce4",
+      "expected": "ПЕРМЬ",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t03_s11_e000.json",
+      "scene_sha256": "d985cbe2e7aa7ace771aeb4300e8bb1babbf8db1c99438be43a0a4b3a31f25f6",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t03_s11_e000_match.png",
+      "source_label_sha256": "157db337feccd68b70669661c7755958500adb8992771f2008c6c1e5f5bcb4a9",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/294ad671bb87740d667a.png",
+      "originalfull_sha256": "33bf4df07b75a5d7c8aab99937acc7f2de72092fc1b5ea022e911fcc28cd92b0",
+      "field_quad_native": [
+        [
+          561.956,
+          284.653
+        ],
+        [
+          531.562,
+          412.257
+        ],
+        [
+          516.994,
+          415.008
+        ],
+        [
+          546.893,
+          287.297
+        ]
+      ],
+      "original_image_id": "294ad671bb87740d667a",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t00_s19_e000",
+      "rank_sha256": "0a77b896aa942c1015415657f35c274f24a299e227685701ca2263e599734fb8",
+      "expected": "ОМСК",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t00_s19_e000.json",
+      "scene_sha256": "85beac1ca5ad11a8c15c910b347ec0a76e402e6689aa8c733a10ee9bbd00a443",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t00_s19_e000_match.png",
+      "source_label_sha256": "744fcd256e0717307760f73d5a0506762e49435e7c9b5f1d22c51f25766c5781",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/538c4965a7e02d66038b.png",
+      "originalfull_sha256": "26a18a2f7232a2356a26de328e651f2ba422108acdeb2f25bc2fce327a19aed4",
+      "field_quad_native": [
+        [
+          173.017,
+          285.253
+        ],
+        [
+          159.016,
+          393.752
+        ],
+        [
+          147.263,
+          391.976
+        ],
+        [
+          162.035,
+          283.998
+        ]
+      ],
+      "original_image_id": "538c4965a7e02d66038b",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t04_s17_e000",
+      "rank_sha256": "0b55a8111c05ef57c6b35078938e489a8d32e3b4135f1a97dee4ce90159d9e7c",
+      "expected": "САМАРА",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t04_s17_e000.json",
+      "scene_sha256": "bdb362e3a8324bf287cd2dc552d7ab41bc2247817035bd4f938c49e49ca82473",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t04_s17_e000_match.png",
+      "source_label_sha256": "80244caf8f2e386fd4b102101ef2d9076c43c532df66e6fe6a4e231aafdfa42b",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/69940a25ae2f14dfede1.png",
+      "originalfull_sha256": "d326a3f02404b66acd9b043abda5761a69904ee616a3da5a9effb8789805086c",
+      "field_quad_native": [
+        [
+          318.573,
+          129.933
+        ],
+        [
+          332.363,
+          163.949
+        ],
+        [
+          324.458,
+          164.9
+        ],
+        [
+          311.014,
+          130.779
+        ]
+      ],
+      "original_image_id": "69940a25ae2f14dfede1",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t03_s00_e000",
+      "rank_sha256": "0b90cde0ef44d06db3543c2e7927a6d7cb32cac16fe5366056d1c583d91dcfff",
+      "expected": "ТОМСК",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t03_s00_e000.json",
+      "scene_sha256": "1af750b9d2a35407ffa802c5fd4a6b8d0d6077446b79dacb475760f71f4c74d1",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t03_s00_e000_match.png",
+      "source_label_sha256": "48a3d8a68c6b90be067021ffc03407556cea51a924b6c937f65f6cf9106f75bc",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/f27d028952836b030741.png",
+      "originalfull_sha256": "bc01906745c3660094785a1391f5f9dba6be25857edeb0536f429e1dd77619d2",
+      "field_quad_native": [
+        [
+          281.136,
+          129.866
+        ],
+        [
+          351.223,
+          146.388
+        ],
+        [
+          348.738,
+          151.773
+        ],
+        [
+          278.33,
+          134.503
+        ]
+      ],
+      "original_image_id": "f27d028952836b030741",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t04_s12_e000",
+      "rank_sha256": "0d19146cf767434082782955bba04f9a49696d3dbe1fcf799b3731737f3908cd",
+      "expected": "САМАРА",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t04_s12_e000.json",
+      "scene_sha256": "545ccdd30387a7de9c851f9901bb26fe604b200983c36b3f27248926cce01523",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t04_s12_e000_match.png",
+      "source_label_sha256": "cbb73aa10e038d5b4b9de261b222f1114eeac63609ef4d5f13c8ae8022b62a33",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/4ecea38413e33a0cfdac.png",
+      "originalfull_sha256": "fb811a626da0de13e15e41a3acf03dc4e9a910c30c31c22874b621fc8f17e8ea",
+      "field_quad_native": [
+        [
+          116.765,
+          392.288
+        ],
+        [
+          273.698,
+          400.876
+        ],
+        [
+          274.411,
+          416.465
+        ],
+        [
+          118.467,
+          407.702
+        ]
+      ],
+      "original_image_id": "4ecea38413e33a0cfdac",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t03_s10_e000",
+      "rank_sha256": "0e45260ef5c874c90f36a4fedcf1a06f7b0f10e8943973f2508f7211e0a4b909",
+      "expected": "ТОМСК",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t03_s10_e000.json",
+      "scene_sha256": "7f677ccfb14f8685c1dfdef9c8cd1bf2d4a225c8865c5638e27898f55783e56e",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t03_s10_e000_match.png",
+      "source_label_sha256": "507f0818d43349094a0421e0e72793a6d22889d6c96a899fd5904300bb19f763",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/280fe0cca47107b355c8.png",
+      "originalfull_sha256": "dd8265e1e5c57e190615ed9dd7d64888b2313c2ecf315dafb7f8c72729c8c2f5",
+      "field_quad_native": [
+        [
+          268.831,
+          376.912
+        ],
+        [
+          410.861,
+          411.565
+        ],
+        [
+          411.045,
+          429.258
+        ],
+        [
+          269.418,
+          393.843
+        ]
+      ],
+      "original_image_id": "280fe0cca47107b355c8",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t00_s15_e000",
+      "rank_sha256": "112800c27ee4880c1729d21bb2ebd43f2cbce953106c45841e40a96e9a844654",
+      "expected": "КАЗАНЬ",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t00_s15_e000.json",
+      "scene_sha256": "b3282467a06a5bb889333bd9620c55863a9057bf2a3959b2a18bab56c5456716",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t00_s15_e000_match.png",
+      "source_label_sha256": "b119e6a76963d462dcb1fc7c1a75819e81c41f1763cd70ecd42487a2d5901639",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/8a53a181e8204e3f9edb.png",
+      "originalfull_sha256": "23ca86cfa1def0d872d99d75092658676b151408be75bfa8fc1a93c1f5294196",
+      "field_quad_native": [
+        [
+          475.242,
+          163.504
+        ],
+        [
+          568.849,
+          196.25
+        ],
+        [
+          560.134,
+          203.016
+        ],
+        [
+          466.494,
+          171.793
+        ]
+      ],
+      "original_image_id": "8a53a181e8204e3f9edb",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t07_s05_e000",
+      "rank_sha256": "114830565a35e205aabc9d0ac2ee9445751231d55822de4e45ed2c3cc91fd69f",
+      "expected": "САМАРА",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t07_s05_e000.json",
+      "scene_sha256": "03ce2640a6a1f647f2f6fb03ce2e2cdbd0dcf248d8a9c6d9be0b98081599caff",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t07_s05_e000_match.png",
+      "source_label_sha256": "cb623c7fc9b6e5e50bdd40ed83d3035c42722b476159dfc760b628b0ba0a0557",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/2e92c420b4cb076cdbdb.png",
+      "originalfull_sha256": "c84359f76658fca22b34b28064d20ad469e2b445c8fe756a8e368fbab39bcddb",
+      "field_quad_native": [
+        [
+          359.45,
+          240.659
+        ],
+        [
+          381.648,
+          312.732
+        ],
+        [
+          367.783,
+          314.406
+        ],
+        [
+          346.709,
+          242.064
+        ]
+      ],
+      "original_image_id": "2e92c420b4cb076cdbdb",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t02_s12_e000",
+      "rank_sha256": "130440914a0492de41f2baba883ff81d1ba9b873d8fdf22864d4ac381e7d9884",
+      "expected": "ОМСК",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t02_s12_e000.json",
+      "scene_sha256": "904a79abb69116b3131cd40abd60a7f876eea7929d2176e9d1c5bf4e243ca96b",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t02_s12_e000_match.png",
+      "source_label_sha256": "0b986f67bbc91a073193f52ae533a7da5c2e634bd17891ce11c92fea3ebe24f4",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/05ca0aafecb1a7f332b9.png",
+      "originalfull_sha256": "f3b1b430fcb3a61f79935a713319d5257667b23f5e7977f63979409343debea1",
+      "field_quad_native": [
+        [
+          448.729,
+          357.133
+        ],
+        [
+          445.416,
+          524.448
+        ],
+        [
+          426.685,
+          521.192
+        ],
+        [
+          428.974,
+          354.654
+        ]
+      ],
+      "original_image_id": "05ca0aafecb1a7f332b9",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t03_s19_e000",
+      "rank_sha256": "14357c5be64a6d663f785773b02fd548f2544ffbd8c082661e7ade3b91f0e020",
+      "expected": "ПЕРМЬ",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t03_s19_e000.json",
+      "scene_sha256": "56ca35f9766ccec38101c44d37cea7c874376e1cb2e29cd71c4fa3502000e7a9",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t03_s19_e000_match.png",
+      "source_label_sha256": "7ddaa575be7b659fa9e383fed187f3a3f951fe386d10cd1f67691eba81226d39",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/ee0b6f6f06513c808fdb.png",
+      "originalfull_sha256": "9b77407ffe1984a3ab79a421e82fad5172b5de60785d5e6348d1b28d9f3123f1",
+      "field_quad_native": [
+        [
+          644.167,
+          342.546
+        ],
+        [
+          631.321,
+          486.257
+        ],
+        [
+          614.876,
+          487.32
+        ],
+        [
+          626.891,
+          343.393
+        ]
+      ],
+      "original_image_id": "ee0b6f6f06513c808fdb",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t01_s00_e000",
+      "rank_sha256": "16ced8d91e94b0d28e3e81d4a1516df3923a0d467de322b84721159a6cd40f9f",
+      "expected": "ТОМСК",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t01_s00_e000.json",
+      "scene_sha256": "546ca88918c7852e504e64cc8edcc79eed4aa75caf8d586aed9ff75e6bab0e55",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t01_s00_e000_match.png",
+      "source_label_sha256": "abf7b1328d48a02f6f7be68890a9241f44051ade5d97b12daf1c82199ecbe9a7",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/2e1c9836019fab3ff08a.png",
+      "originalfull_sha256": "79e3120eb1aeacc65520317d341f38d99ed1be2e98b9cde2fa19498561917db1",
+      "field_quad_native": [
+        [
+          619.133,
+          304.553
+        ],
+        [
+          614.008,
+          372.325
+        ],
+        [
+          607.462,
+          373.736
+        ],
+        [
+          612.565,
+          305.779
+        ]
+      ],
+      "original_image_id": "2e1c9836019fab3ff08a",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t03_s05_e000",
+      "rank_sha256": "16f807200c7fa8fe7d9e9de029f07127950b38fa3100eec72ecb1a1f6e1658e8",
+      "expected": "ТОМСК",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t03_s05_e000.json",
+      "scene_sha256": "1bfeb9de60d60d5bfb8d39159b2e730a5a9f0dab794882f5b27bb833e7257df5",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t03_s05_e000_match.png",
+      "source_label_sha256": "3c3dbd0a0bdf695776658d8b311fe9657b47dccd281d9d73391eb1df850b7c98",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/d2a488aac0df4dfc9207.png",
+      "originalfull_sha256": "f2dd42ce2f12395576fdf74ef15687bae611d0ae3cb30afd338966dc5e7723f2",
+      "field_quad_native": [
+        [
+          520.2,
+          436.352
+        ],
+        [
+          597.618,
+          413.571
+        ],
+        [
+          596.893,
+          423.051
+        ],
+        [
+          519.719,
+          446.146
+        ]
+      ],
+      "original_image_id": "d2a488aac0df4dfc9207",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t03_s14_e000",
+      "rank_sha256": "1b3ecc5089ebf2cead3526df386e099ee175511265cadfc90e2bf52cbcd3334a",
+      "expected": "ПЕРМЬ",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t03_s14_e000.json",
+      "scene_sha256": "c42f6b343ae3470978a27d71f56e5d57b97e55bab2cabff53b92c01e25f6730c",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t03_s14_e000_match.png",
+      "source_label_sha256": "199667814d4be2323cf80ebd3e6c8dab808c8baca92addc18064bb2d537763ef",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/d195b24aee0d9eff9758.png",
+      "originalfull_sha256": "bda9b73a9500aca811326624a2dd8666ba42a68b16aa952a5ef4042d01bb50f5",
+      "field_quad_native": [
+        [
+          237.929,
+          367.66
+        ],
+        [
+          241.907,
+          437.245
+        ],
+        [
+          234.002,
+          436.282
+        ],
+        [
+          229.808,
+          366.792
+        ]
+      ],
+      "original_image_id": "d195b24aee0d9eff9758",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t01_s12_e000",
+      "rank_sha256": "1b5c3d6023684bec81caec1fe1e6b68de0de59a9dcac8d27cd2495c3a31c6c79",
+      "expected": "КАЗАНЬ",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t01_s12_e000.json",
+      "scene_sha256": "21819de93fbe3c969664f2a11135ed3d85867aedb2f1a3465b9712cdcf38fb75",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t01_s12_e000_match.png",
+      "source_label_sha256": "420a783a9b8245b066bf6b013d0e0b6b3a2697f00d6922c18bba63840f01d433",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/415a68f4a197acb5df6d.png",
+      "originalfull_sha256": "b9ae6510cf4a5b7dac0f1e7cc333ec42789357ef1cd560756019942926ca9287",
+      "field_quad_native": [
+        [
+          284.958,
+          281.72
+        ],
+        [
+          317.362,
+          338.691
+        ],
+        [
+          308.632,
+          338.931
+        ],
+        [
+          275.943,
+          281.753
+        ]
+      ],
+      "original_image_id": "415a68f4a197acb5df6d",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t00_s10_e000",
+      "rank_sha256": "1cde552ef3468f6a92749e7447297d46a129abf2bcaf7036e29e5eea8b074b91",
+      "expected": "КАЗАНЬ",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t00_s10_e000.json",
+      "scene_sha256": "05fe7f77a30ed086aae675f6e6dce4b89674040d9ede1c8e7c4a651130eeffbc",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t00_s10_e000_match.png",
+      "source_label_sha256": "f41e53c4ecfdf43be4c9ade2375f50398f065a74da804adc3a3977ea45eda1ee",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/a266a4942deb51ed611f.png",
+      "originalfull_sha256": "8f00acab1464e038db9fff934a29d73bebd37d9cea2df084d4cb5c0260776e04",
+      "field_quad_native": [
+        [
+          504.995,
+          286.498
+        ],
+        [
+          502.239,
+          364.159
+        ],
+        [
+          493.755,
+          364.748
+        ],
+        [
+          496.318,
+          286.974
+        ]
+      ],
+      "original_image_id": "a266a4942deb51ed611f",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t05_s21_e000",
+      "rank_sha256": "1f74e3f5aa048a820ec5f7210a2d4c8af0a728f851aa7317b08c6b22c5d83b9f",
+      "expected": "САМАРА",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t05_s21_e000.json",
+      "scene_sha256": "9d2ba6a67ebe81d385bcd0afe83c0d8aea4b26f099ef926c42da3e3547e78200",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t05_s21_e000_match.png",
+      "source_label_sha256": "cc5009773b01314adedbafaed0da7ae5b9e42964880a42c8794a4d67472e1a5b",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/e60e0994a1a7e2b749c2.png",
+      "originalfull_sha256": "61508eb4bc72c3154c354cb905a7ff8a036e06864b3735892341162f59d4ff8d",
+      "field_quad_native": [
+        [
+          112.325,
+          401.865
+        ],
+        [
+          248.538,
+          415.274
+        ],
+        [
+          249.235,
+          429.736
+        ],
+        [
+          113.687,
+          416.025
+        ]
+      ],
+      "original_image_id": "e60e0994a1a7e2b749c2",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    },
+    {
+      "family": "train_t06_s19_e000",
+      "rank_sha256": "1fd1564b6955dec03544fa52f8b3abee1ee2c6dd40fcd92ae23e7d2df7b07269",
+      "expected": "БАРНАУЛ",
+      "scene_path": "../hybrid_logistics_dataset_v04/scenes/train_t06_s19_e000.json",
+      "scene_sha256": "b0f1ee472b30490935a1d9210ac1b1173702e0c6ba178047f76502c50096560e",
+      "source_label_path": "../hybrid_logistics_dataset_v04/labels/train_t06_s19_e000_match.png",
+      "source_label_sha256": "66f7c5813a6c0429bf62133cc08f28678a7a843669afc86e83d4207ae3c56fdf",
+      "originalfull_path": "../hybrid_logistics_dataset_v04/images/54e5f42acfb2130e572e.png",
+      "originalfull_sha256": "639294281753d03155790b784cc9f5e124857e92969ee563f44976ffded388a4",
+      "field_quad_native": [
+        [
+          261.583,
+          441.104
+        ],
+        [
+          398.881,
+          482.62
+        ],
+        [
+          399.073,
+          498.218
+        ],
+        [
+          262.366,
+          456.094
+        ]
+      ],
+      "original_image_id": "54e5f42acfb2130e572e",
+      "source_split": "train",
+      "target_visibility_fraction": 1.0
+    }
+  ],
+  "ocr_scores_consulted": false,
+  "paid_api_calls": 0
+}

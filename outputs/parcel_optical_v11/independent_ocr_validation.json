@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "method": "Independent full-matrix Levenshtein, exact Fraction micro/macro CER, Counter paired transitions, independent ray casting and weight-matrix family bootstrap. No OCR/fit/scorer imports.",
+  "checked_jobs": 180,
+  "checked_family_cases": 30,
+  "source_selection_reconstructed": true,
+  "all_input_render_and_model_hashes_verified": true,
+  "protocol_precedes_target_ocr": true,
+  "expected_text_not_in_ocr_jobs": true,
+  "field_summary": [
+    {
+      "condition": "sourcefield",
+      "n": 30,
+      "correct": 30,
+      "edits": 0,
+      "reference_characters": 160,
+      "exact_match": 1.0,
+      "micro_cer": 0.0,
+      "macro_cer": 0.0
+    },
+    {
+      "condition": "originalfield",
+      "n": 30,
+      "correct": 2,
+      "edits": 115,
+      "reference_characters": 160,
+      "exact_match": 0.06666666666666667,
+      "micro_cer": 0.71875,
+      "macro_cer": 0.724920634920635
+    },
+    {
+      "condition": "upsampled_controlfield",
+      "n": 30,
+      "correct": 2,
+      "edits": 121,
+      "reference_characters": 160,
+      "exact_match": 0.06666666666666667,
+      "micro_cer": 0.75625,
+      "macro_cer": 0.7701587301587302
+    },
+    {
+      "condition": "highfield",
+      "n": 30,
+      "correct": 7,
+      "edits": 52,
+      "reference_characters": 160,
+      "exact_match": 0.23333333333333334,
+      "micro_cer": 0.325,
+      "macro_cer": 0.35119047619047616
+    }
+  ],
+  "full_frame_auxiliary": [
+    {
+      "condition": "originalfull",
+      "n": 30,
+      "city_found_anywhere": 0,
+      "city_found_in_target": 0,
+      "total_ocr_words": 251,
+      "frames_with_words": 24
+    },
+    {
+      "condition": "highfull",
+      "n": 30,
+      "city_found_anywhere": 2,
+      "city_found_in_target": 2,
+      "total_ocr_words": 1095,
+      "frames_with_words": 29
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "comparison": "highfield - originalfield",
+      "n": 30,
+      "both_correct": 0,
+      "corrected": 7,
+      "regressed": 2,
+      "both_wrong": 21,
+      "exact_match_difference": 0.16666666666666666,
+      "paired_bootstrap_percentile95": [
+        -0.03333333333333333,
+        0.36666666666666664
+      ]
+    },
+    {
+      "comparison": "highfield - upsampled_controlfield",
+      "n": 30,
+      "both_correct": 0,
+      "corrected": 7,
+      "regressed": 2,
+      "both_wrong": 21,
+      "exact_match_difference": 0.16666666666666666,
+      "paired_bootstrap_percentile95": [
+        -0.03333333333333333,
+        0.36666666666666664
+      ]
+    }
+  ],
+  "diagnostic_categories": {
+    "source_ok_both_renders_fail": 21,
+    "source_ok_native_fail_high_recovers": 7,
+    "source_native_ok_high_regresses": 2
+  },
+  "metrics_sha256": "4b25cd6618dbf751210980897ab2aed6ec6768c84283eb4d731f6092c9ec095b",
+  "raw_results_sha256": "44087ecdd40353945da446548a549f0f0ff7233256f082a53850a8d11caf179a",
+  "limits": [
+    "Known synthetic training cases, not unseen real data or a model-training benefit experiment.",
+    "OCR mismatch is not proof of human unreadability; 3x exact-match interval includes zero.",
+    "Full-frame zero recall applies to fixed PSM11 at orientation0 and is not isolated localization failure.",
+    "Original/native byte identity is asserted by the renderer run and inspected code; this audit independently checks stored source hashes and projection/camera metadata rather than re-rendering again."
+  ]
+}

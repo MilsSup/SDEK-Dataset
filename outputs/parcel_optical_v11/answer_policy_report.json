@@ -1,0 +1,43 @@
+{
+  "version": "visual-answer-policy-1.1",
+  "created_utc": "2026-11-11T08:53:26.424947+00:00",
+  "scope": "Annotation correction only; no OCR inference, human review fabrication, model fitting or old dataset mutation.",
+  "source_rows": 1728,
+  "source_unique_images": 864,
+  "answerability_counts": {
+    "unknown": 1152,
+    "insufficient_visual_evidence": 576
+  },
+  "by_split": {
+    "train:unknown": 768,
+    "train:insufficient_visual_evidence": 384,
+    "validation:unknown": 192,
+    "validation:insufficient_visual_evidence": 96,
+    "test:unknown": 192,
+    "test:insufficient_visual_evidence": 96
+  },
+  "human_review_images_supplied": 0,
+  "ocr_evidence_images_supplied": 0,
+  "concrete_text_answers": 0,
+  "refusal_answers": 576,
+  "null_unknown_or_conflicting_answers": 1152,
+  "source_unverified_concrete_answers_withheld": 1152,
+  "release_readiness": "NOT_A_COMPLETE_TRAINING_SET: without readable reviews, eligible examples are only verified occlusion refusals. Do not train an always-refuse model from this subset.",
+  "checks": {
+    "old_annotation_files_sha256_unchanged": true,
+    "unknown_not_mapped_to_refusal": true,
+    "ocr_does_not_determine_legibility": true,
+    "all864_final_image_hashes_verified": true,
+    "source_opaque_covers_pixel_checked": 288
+  },
+  "source_sha256": {
+    "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\hybrid_logistics_dataset_v04\\train.jsonl": "a42d29d5e05cab67339f519f276860e2fa8947db86419dfb14fcc4bcecb73849",
+    "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\hybrid_logistics_dataset_v04\\validation.jsonl": "291d8a0527573e3838184f39a05028b0da7805a5a7241d632a43e15c50fa7ec7",
+    "C:\\Users\\lirea\\Documents\\Codex\\2026-11-10\\new-chat\\outputs\\hybrid_logistics_dataset_v04\\test.jsonl": "12571899f667202afb84f57d78bed8eb6142d8505762f7a7fdb88ccb5aff4a95"
+  },
+  "output_sha256": "4a722748e6944850fdc178aac919dfa7354bf957278a43a33f67fd1f88e6490c",
+  "policy_code_sha256": "d3936bbf6a0b7c7481e43c94810d6ef314ad4e64e7b5183b4f559408a83bc507",
+  "known_renderer_code_sha256": "7c816c2908ff807643ff15b797bff4d87f0ef12ca2b9c6f0f86337e603f2b7af",
+  "reviews_source_sha256": null,
+  "ocr_source_sha256": null
+}

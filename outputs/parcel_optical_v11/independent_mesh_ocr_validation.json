@@ -1,0 +1,112 @@
+{
+  "status": "PASS",
+  "scope": "Independent arithmetic/provenance validation of explicitly post-hoc90-job mesh-crop diagnostic. No inference or training.",
+  "jobs_checked": 90,
+  "families": 30,
+  "raw_and_input_hashes_verified": true,
+  "same_fixed_model_and_preprocessing_verified": true,
+  "sampling_grids_and_native_high_pixel_center_alignment_verified": true,
+  "no_source_label_rgb_copy_code_reviewed": true,
+  "field_summary": [
+    {
+      "condition": "originalfield_mesh",
+      "n": 30,
+      "correct": 1,
+      "edits": 112,
+      "reference_characters": 160,
+      "exact_match": 0.03333333333333333,
+      "micro_cer": 0.7,
+      "macro_cer": 0.7126984126984127
+    },
+    {
+      "condition": "upsampled_controlfield_mesh",
+      "n": 30,
+      "correct": 1,
+      "edits": 114,
+      "reference_characters": 160,
+      "exact_match": 0.03333333333333333,
+      "micro_cer": 0.7125,
+      "macro_cer": 0.7329365079365079
+    },
+    {
+      "condition": "highfield_mesh",
+      "n": 30,
+      "correct": 11,
+      "edits": 32,
+      "reference_characters": 160,
+      "exact_match": 0.36666666666666664,
+      "micro_cer": 0.2,
+      "macro_cer": 0.22341269841269842
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "comparison": "originalfield_mesh - originalfield",
+      "both_correct": 0,
+      "corrected": 1,
+      "regressed": 2,
+      "both_wrong": 27,
+      "exact_match_difference": -0.03333333333333333,
+      "paired_bootstrap_percentile95": [
+        -0.16666666666666666,
+        0.06666666666666667
+      ]
+    },
+    {
+      "comparison": "highfield_mesh - highfield",
+      "both_correct": 6,
+      "corrected": 5,
+      "regressed": 1,
+      "both_wrong": 18,
+      "exact_match_difference": 0.13333333333333333,
+      "paired_bootstrap_percentile95": [
+        0.0,
+        0.3
+      ]
+    },
+    {
+      "comparison": "highfield_mesh - originalfield_mesh",
+      "both_correct": 1,
+      "corrected": 10,
+      "regressed": 0,
+      "both_wrong": 19,
+      "exact_match_difference": 0.3333333333333333,
+      "paired_bootstrap_percentile95": [
+        0.16666666666666666,
+        0.5
+      ]
+    },
+    {
+      "comparison": "highfield_mesh - upsampled_controlfield_mesh",
+      "both_correct": 1,
+      "corrected": 10,
+      "regressed": 0,
+      "both_wrong": 19,
+      "exact_match_difference": 0.3333333333333333,
+      "paired_bootstrap_percentile95": [
+        0.16666666666666666,
+        0.5
+      ]
+    },
+    {
+      "comparison": "highfield_mesh - originalfield",
+      "both_correct": 1,
+      "corrected": 10,
+      "regressed": 1,
+      "both_wrong": 18,
+      "exact_match_difference": 0.3,
+      "paired_bootstrap_percentile95": [
+        0.13333333333333333,
+        0.5
+      ]
+    }
+  ],
+  "metrics_sha256": "188477d863d2265f5d9daa2136ee5dcb49919286358f61e8ae22be11c956078b",
+  "raw_results_sha256": "f7a99b058ff249eb9be2b66db4647752743e2f031e59dd3184d5b880a5e29039",
+  "limits": [
+    "Post-hoc branch on the same known synthetic training scenes, not an independent confirmation.",
+    "Mesh control jointly corrects curved sampling, texture coordinate convention and pixel-center alignment; its effects are not separately identified.",
+    "Oracle synthetic geometry is used, not an automatic real-photo rectifier or a training benefit result.",
+    "OCR recognition is machine recoverability evidence, not a human legibility annotation."
+  ]
+}

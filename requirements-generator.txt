@@ -1,0 +1,5 @@
+# Versions already present in the Python runtime used for the migration check.
+# Local generator only; historical experiments have their own saved runtimes.
+numpy==2.3.5
+Pillow==13.0.0
+reportlab==4.4.9

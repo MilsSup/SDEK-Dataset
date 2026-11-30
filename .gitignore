@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+npm_cache/
+private/
+photo/
+work/partner_request/
+work/blender_runtime/
+**/deps/
+**/hf_cache/
+outputs/my_*/
+outputs/_smoke*/
+outputs/submission_*/
+*.log
+*.pt

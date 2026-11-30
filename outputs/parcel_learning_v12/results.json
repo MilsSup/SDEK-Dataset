@@ -1,0 +1,166 @@
+{
+  "scope": "Exploratory grouped 3-fold OCR transfer on manually located and oriented four-digit label suffixes. Not end-to-end image reading, a blind final test, a VLM study or office efficiency measurement.",
+  "real_images": 25,
+  "provisional_parcels": 25,
+  "split_units": 24,
+  "local_training_fits": 18,
+  "training_seeds": [
+    1301,
+    1302,
+    1303
+  ],
+  "software": {
+    "python": "3.13.7",
+    "torch": "2.14.0+cpu",
+    "numpy": "2.3.2",
+    "pillow": "11.3.0",
+    "threads": 2,
+    "cuda": false
+  },
+  "trainable_parameters": 1208929,
+  "total_parameters": 3781345,
+  "summaries": {
+    "pretrained": {
+      "primary_mean": 0.7083333333333334,
+      "image_exact_match_mean": 0.68,
+      "cer_mean": 0.08,
+      "seed_min": 0.7083333333333334,
+      "seed_max": 0.7083333333333334,
+      "fits": [
+        {
+          "seed": null,
+          "images": 25,
+          "exact_correct": 17,
+          "image_exact_match": 0.68,
+          "character_errors": 8,
+          "target_characters": 100,
+          "cer": 0.08,
+          "group_macro_exact_match": 0.7083333333333334
+        }
+      ]
+    },
+    "real_aug": {
+      "primary_mean": 1.0,
+      "image_exact_match_mean": 1.0,
+      "cer_mean": 0.0,
+      "seed_min": 1.0,
+      "seed_max": 1.0,
+      "fits": [
+        {
+          "seed": 1301,
+          "images": 25,
+          "exact_correct": 25,
+          "image_exact_match": 1.0,
+          "character_errors": 0,
+          "target_characters": 100,
+          "cer": 0.0,
+          "group_macro_exact_match": 1.0
+        },
+        {
+          "seed": 1302,
+          "images": 25,
+          "exact_correct": 25,
+          "image_exact_match": 1.0,
+          "character_errors": 0,
+          "target_characters": 100,
+          "cer": 0.0,
+          "group_macro_exact_match": 1.0
+        },
+        {
+          "seed": 1303,
+          "images": 25,
+          "exact_correct": 25,
+          "image_exact_match": 1.0,
+          "character_errors": 0,
+          "target_characters": 100,
+          "cer": 0.0,
+          "group_macro_exact_match": 1.0
+        }
+      ]
+    },
+    "real_plus_synthetic": {
+      "primary_mean": 1.0,
+      "image_exact_match_mean": 1.0,
+      "cer_mean": 0.0,
+      "seed_min": 1.0,
+      "seed_max": 1.0,
+      "fits": [
+        {
+          "seed": 1301,
+          "images": 25,
+          "exact_correct": 25,
+          "image_exact_match": 1.0,
+          "character_errors": 0,
+          "target_characters": 100,
+          "cer": 0.0,
+          "group_macro_exact_match": 1.0
+        },
+        {
+          "seed": 1302,
+          "images": 25,
+          "exact_correct": 25,
+          "image_exact_match": 1.0,
+          "character_errors": 0,
+          "target_characters": 100,
+          "cer": 0.0,
+          "group_macro_exact_match": 1.0
+        },
+        {
+          "seed": 1303,
+          "images": 25,
+          "exact_correct": 25,
+          "image_exact_match": 1.0,
+          "character_errors": 0,
+          "target_characters": 100,
+          "cer": 0.0,
+          "group_macro_exact_match": 1.0
+        }
+      ]
+    }
+  },
+  "contrasts": {
+    "real_plus_synthetic_minus_pretrained": {
+      "primary_difference": 0.2916666666666667,
+      "paired_group_bootstrap_95": [
+        0.125,
+        0.5
+      ],
+      "per_seed_difference": [
+        0.2916666666666667,
+        0.2916666666666667,
+        0.2916666666666667
+      ],
+      "groups_improved": 7,
+      "groups_regressed": 0,
+      "groups_tied": 17
+    },
+    "real_plus_synthetic_minus_real_aug": {
+      "primary_difference": 0.0,
+      "paired_group_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "per_seed_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "groups_improved": 0,
+      "groups_regressed": 0,
+      "groups_tied": 24
+    }
+  },
+  "predeclared_success_rule_met": false,
+  "conclusion": "The predeclared rule for established benefit was not met. Report condition-level results and uncertainty without claiming proven transfer.",
+  "protocol_sha256": "d6077a4bc905952487ea6d403b06864ff8c5cf39e6d43b476cebd913eb9f6034",
+  "raw_predictions_sha256": "95720b0fe7a03ce14f28ed24b6f51ff075db366eda2dc6dba645f14e4947f97f",
+  "annotations_sha256": "03732167d529bedd6bb5394abfcee335cceb69d2a49d9dc365ff6cae31bda628",
+  "evaluation_code_sha256": "08ee0336df6cf4265ee392f75b34720fdeef00f7f5d3df8a947deafdb1981f1d",
+  "limits": [
+    "Small convenience sample from one office and photographer, mixed resolutions and selected visible suffix fields.",
+    "Manual field location and orientation are supplied to every model; localization was not learned or evaluated.",
+    "All source photographs had been viewed before protocol freeze; this is not an independently collected blind test.",
+    "Annotations and physical grouping were made by the assistant, without independent expert verification.",
+    "No conclusion about all label fields, full photographs, staff scanners, throughput or company-wide deployment."
+  ]
+}
